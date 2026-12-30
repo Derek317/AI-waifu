@@ -61,6 +61,8 @@ This is an unofficial fan work. DeepSeek and other product names are trademarks 
 - https://huggingface.co/sakasegawa/Irodori-TTS-v5-Small-PDD-4step-GGUF at commit `555e378bc9b97d75ea17888bfc2c03dcd256d479`; address, size and SHA-256 in `app/src/main/assets/catalog/voice-models.json`
 - Made from Aratako's Irodori-TTS v5-Small and Semantic-DACVAE-Japanese-32dim, and DeNA's 4-step model and distilled decoders; converted by Sakasegawa
 - Licence: MIT, Copyright (c) 2026 Aratako; licence files are in that repository
+- The codec's base model, facebook/dacvae-watermarked, is Apache-2.0
+- Its makers ask that nobody uses it to clone or impersonate a person's voice without explicit consent
 
 ### Gemma 4 chat models
 
@@ -92,7 +94,7 @@ Built by `native/irodori/build.ps1`, unchanged source. Licence texts: `app/src/m
 
 ## Bundled: nine voices, `app/src/main/assets/irodori/`
 
-One `.voice.gguf` for each character. Each was measured from a clip of an invented voice, made for this project from a written description. No recording of a real person and no existing character's voice was used.
+One `.voice.gguf` for each character. Each was measured from a clip of an invented voice, made for this project from a written description with Qwen3-TTS VoiceDesign (Apache-2.0). No recording of a real person and no existing character's voice was used.
 
 ## Libraries packaged in the app
 
