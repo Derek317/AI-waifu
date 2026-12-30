@@ -1,0 +1,5 @@
+* text=auto
+gradlew text eol=lf
+*.bat text eol=crlf
+# Third-party files stay byte-identical to their pinned source.
+app/src/main/assets/** -text

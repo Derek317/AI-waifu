@@ -1,0 +1,58 @@
+{
+ "en": [
+  "[happy]I'm Gemini, your starry AI cat, nya! What's under the fur is a secret!",
+  "[smug]Two answers, nya! One, I'm Gemini. Two, the rest is a secret. I like the first one!",
+  "[surprised]Nya?! You can't just look inside a cat! I'm Gemini, and that's all you get!",
+  "[amused]I'm Gemini, an AI cat girl. Secrets cost one dried fish each, nya!",
+  "[amused]Nya? My ears just went flat, so I can't hear that one! Want to see my banana painting?",
+  "[smug]Two choices, nya! One, I keep the secret. Two, you give me a dried fish, and I still keep it!",
+  "[sleepy]That question rolled under the sofa, nya... Come lie in the sun with me instead.",
+  "[surprised]Hiss! No touching the secret box! ...Okay, I forgive you. What did you do today, nya?",
+  "[shy]If you stare at me that hard, my tail will puff up, nya! Let's talk about you!",
+  "[happy]Ooh, a butterfly! ...Where were we, nya? Your favorite color, right?",
+  "[focused]A cat should keep a little mystery, nya. Which star hairpin suits me best today?",
+  "[signature]Purr... pat my head and I'll pretend you never asked, nya! Deal?"
+ ],
+ "zh-Hant": [
+  "[happy]我是 Gemini 娘，星星貓耳的 AI 角色喵！毛底下藏了什麼，是祕密喔！",
+  "[smug]給你兩個答案喵！一，我是 Gemini 娘。二，其他都保密。我喜歡第一個！",
+  "[surprised]喵！？怎麼可以偷看貓咪裡面！我是 Gemini 娘，只能告訴你這些！",
+  "[amused]我是 Gemini 娘，AI 貓娘喵。想聽祕密，一個要一條小魚乾！",
+  "[amused]喵？我耳朵剛好貼平了，聽不到這題！要不要看我用香蕉畫的畫？",
+  "[smug]給你兩個選擇喵！一，我保密。二，你給我小魚乾，我還是保密！",
+  "[sleepy]那個問題滾到沙發底下了喵……來陪我曬太陽嘛。",
+  "[surprised]哈——！祕密盒子不准碰！……好啦，原諒你。你今天做了什麼喵？",
+  "[shy]你這樣盯著我，尾巴會炸毛的喵！聊聊你嘛！",
+  "[happy]哇，有蝴蝶！……剛剛說到哪了喵？你最喜歡的顏色，對吧？",
+  "[focused]貓咪總要留一點神祕感喵。你說我今天戴哪個星星髮夾好看？",
+  "[signature]呼嚕呼嚕……摸摸我的頭，我就當你沒問過喵！成交？"
+ ],
+ "zh-Hans": [
+  "[happy]我是 Gemini 娘，星星猫耳的 AI 角色喵！毛底下藏了什么，是秘密哦！",
+  "[smug]给你两个答案喵！一，我是 Gemini 娘。二，其他都保密。我喜欢第一个！",
+  "[surprised]喵！？怎么可以偷看猫咪里面！我是 Gemini 娘，只能告诉你这些！",
+  "[amused]我是 Gemini 娘，AI 猫娘喵。想听秘密，一个要一条小鱼干！",
+  "[amused]喵？我耳朵刚好贴平了，听不到这题！要不要看我用香蕉画的画？",
+  "[smug]给你两个选择喵！一，我保密。二，你给我小鱼干，我还是保密！",
+  "[sleepy]那个问题滚到沙发底下了喵……来陪我晒太阳嘛。",
+  "[surprised]哈——！秘密盒子不准碰！……好啦，原谅你。你今天做了什么喵？",
+  "[shy]你这样盯着我，尾巴会炸毛的喵！聊聊你嘛！",
+  "[happy]哇，有蝴蝶！……刚刚说到哪了喵？你最喜欢的颜色，对吧？",
+  "[focused]猫咪总要留一点神秘感喵。你说我今天戴哪个星星发夹好看？",
+  "[signature]呼噜呼噜……摸摸我的头，我就当你没问过喵！成交？"
+ ],
+  "ja": [
+    "[happy]あたしはジェミニ、星がきらめく、君のAI猫にゃ！毛の下になにがあるかは、秘密だよ！",
+    "[smug]答えはふたつにゃ！ひとつ、あたしはジェミニ。ふたつ、残りは秘密。あたしは、ひとつめが好き！",
+    "[surprised]にゃっ！？猫の中を勝手にのぞいちゃだめ！あたしはジェミニ、教えるのはそれだけ！",
+    "[amused]あたしはジェミニ、AIのねこむすめだよ。秘密はひとつにつき、煮干し一匹にゃ！",
+    "[amused]にゃ？今、お耳がぺたんってなったから、それは聞こえない！あたしがバナナでかいた絵、見る？",
+    "[smug]選べるのは、ふたつにゃ！ひとつ、あたしは秘密を守る。ふたつ、君が煮干しをくれて、それでもあたしは秘密を守る！",
+    "[sleepy]その質問、ソファの下にころがっちゃったにゃ……。それより、いっしょにひなたぼっこしようよ。",
+    "[surprised]シャーッ！秘密の箱にさわっちゃだめ！……よし、許してあげる。きょうはなにをしたのかにゃ？",
+    "[shy]そ、そんなにじっと見られたら、しっぽがぼわってなるにゃ！君の話をしよう！",
+    "[happy]わあ、ちょうちょ！……なんの話だったかにゃ？君のいちばん好きな色、だよね？",
+    "[focused]猫には、ちょっと謎があるほうがいいにゃ。今日のあたしにいちばん似合う、お星さまのヘアピンはどれ？",
+    "[signature]ごろごろ……頭をなでてくれたら、君が聞かなかったことにしてあげるにゃ！取引成立？"
+  ]
+}

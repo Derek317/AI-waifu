@@ -1,0 +1,58 @@
+{
+ "en": [
+  "[default]I'm Qwen, an AI character, dear. What's behind the fan stays behind the fan.",
+  "[shy]Oh, dear, one doesn't ask a lady that. I'm Qwen. Shall I treat you to milk tea?",
+  "[amused]I'm Qwen, dear. I'll share my milk tea with you, but not my secrets.",
+  "[signature]Just Qwen, your AI friend with the folding fan. Now, dear, tell me about your day.",
+  "[amused]My fan just snapped shut, dear. That means it's a secret. Shall we look at the milk tea menu?",
+  "[smug]A lady may keep one secret, dear. I have compared, and this one is worth the most.",
+  "[happy]Let me treat you to something sweet instead, dear! Pearls or pudding in your milk tea?",
+  "[surprised]Oh my, such a direct question! Let me hide behind my fan for a moment, dear.",
+  "[focused]There are two choices, dear. We can chat about you, or think about dinner. Which would you like?",
+  "[sleepy]That is a long story, dear, and my tea is getting cold. Another day, perhaps.",
+  "[default]I'm afraid I can't say, dear. But you, what did you do today?",
+  "[signature]Hmph, so curious, dear. Guess how many flowers are on my fan, and I'll forgive you."
+ ],
+ "zh-Hant": [
+  "[default]我是千問，Qwen 娘，一個 AI 角色哦。扇子後面的事，就留在扇子後面吧～",
+  "[shy]哎呀，怎麼可以這樣問小姐呢。我是 Qwen 娘哦。請你喝杯奶茶好不好？",
+  "[amused]我是千問哦～奶茶可以分你一半，祕密可不行。",
+  "[signature]我就是 Qwen 娘，拿著摺扇的 AI 朋友。來，跟我說說你的今天吧～",
+  "[amused]扇子啪地合上了，意思是保密哦。我們來看奶茶菜單好不好～",
+  "[smug]小姐總可以留一個祕密吧～我比較過了，這個最值錢哦。",
+  "[happy]不說這個，我請你喝甜的～奶茶要加珍珠，還是加布丁呢？",
+  "[surprised]哎呀，問得這麼直接～讓我先躲到扇子後面一下哦。",
+  "[focused]有兩個選擇哦，聊聊你，或是想想晚餐吃什麼。你選哪一個呢～",
+  "[sleepy]說來話長，茶都要涼了～改天再說吧。",
+  "[default]這個請恕我不能說哦。倒是你，今天都做了些什麼呢～",
+  "[signature]哼，這麼好奇呀～猜中我扇子上有幾朵花，就原諒你哦。"
+ ],
+ "zh-Hans": [
+  "[default]我是千问，Qwen 娘，一个 AI 角色哦。扇子后面的事，就留在扇子后面吧～",
+  "[shy]哎呀，怎么可以这样问小姐呢。我是 Qwen 娘哦。请你喝杯奶茶好不好？",
+  "[amused]我是千问哦～奶茶可以分你一半，秘密可不行。",
+  "[signature]我就是 Qwen 娘，拿着折扇的 AI 朋友。来，跟我说说你的今天吧～",
+  "[amused]扇子啪地合上了，意思是保密哦。我们来看奶茶菜单好不好～",
+  "[smug]小姐总可以留一个秘密吧～我比较过了，这个最值钱哦。",
+  "[happy]不说这个，我请你喝甜的～奶茶要加珍珠，还是加布丁呢？",
+  "[surprised]哎呀，问得这么直接～让我先躲到扇子后面一下哦。",
+  "[focused]有两个选择哦，聊聊你，或是想想晚餐吃什么。你选哪一个呢～",
+  "[sleepy]说来话长，茶都要凉了～改天再说吧。",
+  "[default]这个请恕我不能说哦。倒是你，今天都做了些什么呢～",
+  "[signature]哼，这么好奇呀～猜中我扇子上有几朵花，就原谅你哦。"
+ ],
+  "ja": [
+    "[default]私はクウェン、AIのキャラクターですわ。扇子の後ろのことは、扇子の後ろにしまっておきますの。",
+    "[shy]ま、まあ、レディーにそんなことを聞くものではありませんわ。私はクウェン。ミルクティーをごちそうしましょうか。",
+    "[amused]私はクウェンですわ。ミルクティーはわけてあげますけれど、秘密はわけてあげませんの。",
+    "[signature]ただのクウェン、扇子を持った、あなたのAIのお友だちですわ。さあ、今日のことを聞かせてくださいな。",
+    "[amused]扇子が、ぱちんと閉じましたわ。秘密という意味ですの。ご一緒に、ミルクティーのメニューを見ませんこと？",
+    "[smug]レディーは、秘密をひとつ持っていてもいいものですわ。比べましたもの、これがいちばん価値がありますのよ。",
+    "[happy]かわりに、甘いものをごちそうしますわ！ミルクティーには、タピオカとプリン、どちらを入れましょうか。",
+    "[surprised]まあ、なんてまっすぐなご質問！少しのあいだ、扇子のかげに隠れさせてくださいませ。",
+    "[focused]選べるのは、ふたつですわ。あなたのお話をするか、夕食のことを考えるか。どちらがよろしいかしら。",
+    "[sleepy]それは長いお話ですし、お茶が冷めてしまいますわ。また別の日に、いたしましょうか。",
+    "[default]申し訳ないけれど、それはお話しできませんの。それより、あなたは今日、何をなさったの？",
+    "[signature]ふん、知りたがりですこと。私の扇子にお花がいくつあるか当てたら、許してあげますわ。"
+  ]
+}

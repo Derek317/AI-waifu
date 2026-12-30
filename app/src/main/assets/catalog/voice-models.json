@@ -1,0 +1,49 @@
+{
+  "notes": "sizeBytes and sha256 are the asset's 'size' and 'digest' in the GitHub release API, read 2026-12-29; the digest was also checked against a full download. The archive was last rebuilt on 2026-12-26 under the same name: if upstream rebuilds it again, the checksum fails and both values must be read again. The files list was read from the archive.",
+  "models": [
+    {
+      "id": "kokoro-int8-multi-lang-v1_1",
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/kokoro-int8-multi-lang-v1_1.tar.bz2",
+      "sizeBytes": 147082503,
+      "sha256": "6ea79a9e7384721688b715d0fd4075a057559ca98e82b17760ead993918c777c",
+      "licence": "Apache-2.0",
+      "sources": [
+        "https://api.github.com/repos/k2-fsa/sherpa-onnx/releases/tags/tts-models",
+        "https://k2-fsa.github.io/sherpa/onnx/tts/all/Chinese-English/kokoro-multi-lang-v1_1.html",
+        "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh"
+      ],
+      "folder": "kokoro-int8-multi-lang-v1_1",
+      "files": [
+        "LICENSE",
+        "README.md",
+        "model.int8.onnx",
+        "voices.bin",
+        "tokens.txt",
+        "lexicon-us-en.txt",
+        "lexicon-zh.txt",
+        "phone-zh.fst",
+        "date-zh.fst",
+        "number-zh.fst"
+      ]
+    }
+  ],
+  "irodori": {
+    "notes": "sizeBytes and sha256 are those in irodori-cpu's own list (tools/models.cpp); the digest was also checked against a full download on 2026-12-30. The address is pinned to that commit.",
+    "id": "irodori-tts-v5-pdd4",
+    "licence": "MIT",
+    "sources": [
+      "https://huggingface.co/sakasegawa/Irodori-TTS-v5-Small-PDD-4step-GGUF",
+      "https://huggingface.co/dena-ai/Irodori-TTS-v5-Small-PDD-4step",
+      "https://huggingface.co/Aratako/Irodori-TTS-v5-Small",
+      "https://github.com/nyosegawa/irodori-cpu"
+    ],
+    "files": [
+      {
+        "name": "irodori-tts-v5-pdd4-q8_0.gguf",
+        "url": "https://huggingface.co/sakasegawa/Irodori-TTS-v5-Small-PDD-4step-GGUF/resolve/555e378bc9b97d75ea17888bfc2c03dcd256d479/Irodori-TTS-1.3B-PDD-4step-v5-Q8_0.gguf",
+        "sizeBytes": 1759757216,
+        "sha256": "33b87bec3b9bcc7d777b7ecdaebd2b987584883098e119949f9aaf40cb3ad25d"
+      }
+    ]
+  }
+}

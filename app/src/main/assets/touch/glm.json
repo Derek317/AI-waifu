@@ -1,0 +1,100 @@
+{
+ "head hair": {
+  "gentle": [
+   {"en": "[smug]...One more pat and I'll charge you.", "zh": "[smug]……再摸要收費了喔。", "ja": "[smug]……もう一回なでたら、お代をもらうよ。"},
+   {"en": "[sleepy]Mm-hm... I'll fall asleep if you do that.", "zh": "[sleepy]嗯哼……這樣摸，我會睡著的。", "ja": "[sleepy]ふふん……そんなふうにされたら、眠っちゃうよ。"}
+  ],
+  "repeated": [
+   {"en": "[sleepy]My sleep mask is almost closing itself...", "zh": "[sleepy]眼罩都要自己拉下來了……", "ja": "[sleepy]アイマスクが、勝手に下りてきそう……"},
+   {"en": "[amused]Mm-hm, nicely done. You get a discount.", "zh": "[amused]嗯哼，手藝不錯。給你打個折。", "ja": "[amused]ふふん、上手だね。割引してあげる。"}
+  ],
+  "annoyed": [
+   {"en": "[smug]It's all on your tab, my dear regular.", "zh": "[smug]帳單我記好了，老客人。", "ja": "[smug]ぜんぶ、つけにしておくね。お得意さん。"},
+   {"en": "[amused]That long? Are you after a monthly plan?", "zh": "[amused]摸這麼久，你是想包月嗎？", "ja": "[amused]そんなに長く？月額プランがお望みかな。"}
+  ]
+ },
+ "face eyes": {
+  "gentle": [
+   {"en": "[amused]Break it, you buy it.", "zh": "[amused]戳壞了要賠的喔。", "ja": "[amused]壊したら、買い取りだよ。"},
+   {"en": "[smug]Mm-hm? You won't read me that easily.", "zh": "[smug]嗯哼？想看穿我，還早呢。", "ja": "[smug]ふふん？そう簡単には、見抜かせないよ。"}
+  ],
+  "repeated": [
+   {"en": "[shy]...What are you hoping to see, this close?", "zh": "[shy]……靠這麼近，是想看什麼？", "ja": "[shy]……こ、こんなに近くで、何が見たいの？"},
+   {"en": "[amused]That one is billed separately.", "zh": "[amused]這一下，收費另算喔。", "ja": "[amused]それは、別料金だよ。"}
+  ],
+  "annoyed": [
+   {"en": "[smug]La la, not listening.", "zh": "[smug]聽不見聽不見～", "ja": "[smug]ららら、何も聞こえないよ。"},
+   {"en": "[default]The shop is closing early today.", "zh": "[default]本店今天提早打烊了。", "ja": "[default]きょうは、早めに閉店だよ。"}
+  ]
+ },
+ "ears": {
+  "gentle": [
+   {"en": "[shy]My ears did not perk up.", "zh": "[shy]耳朵……才沒有豎起來。", "ja": "[shy]み、耳なんて……ぴんと立ってないもの。"},
+   {"en": "[amused]Fox ears are for regulars only.", "zh": "[amused]狐狸耳朵，只給老客人摸。", "ja": "[amused]きつねの耳は、お得意さま専用だよ。"}
+  ],
+  "repeated": [
+   {"en": "[shy]...Don't blow on them. They twitch.", "zh": "[shy]……別吹氣。會抖的。", "ja": "[shy]……い、息を吹きかけないで。ぴくぴくしちゃうから。"},
+   {"en": "[smug]Ears are priced separately.", "zh": "[smug]摸耳朵是另外的價錢。", "ja": "[smug]耳のお値段は、また別だよ。"}
+  ],
+  "annoyed": [
+   {"en": "[default]The ears are off the shelf. Come early tomorrow.", "zh": "[default]耳朵收起來了。明天請早。", "ja": "[default]耳は、もうお店の棚にないよ。あした、早めに来てね。"},
+   {"en": "[surprised]Wah! Enough, it really tickles.", "zh": "[surprised]嗚哇！夠了，真的會癢。", "ja": "[surprised]わっ！もうおしまい。本当に、くすぐったいよ。"}
+  ]
+ },
+ "tail": {
+  "gentle": [
+   {"en": "[smug]Careful, I keep things hidden in there.", "zh": "[smug]小心，裡面藏了東西喔。", "ja": "[smug]気をつけてね。中に、いろいろ隠してあるから。"},
+   {"en": "[surprised]Wah! The tail is by appointment only.", "zh": "[surprised]嗚哇！尾巴要先預約。", "ja": "[surprised]わっ！しっぽは、予約制だよ。"}
+  ],
+  "repeated": [
+   {"en": "[amused]If you find an egg in there, it's yours.", "zh": "[amused]摸到雞蛋的話，就送你。", "ja": "[amused]中で卵を見つけたら、君にあげる。"},
+   {"en": "[shy]...Stop digging, those are my secret savings.", "zh": "[shy]……別翻了，那是我的私房錢。", "ja": "[shy]……も、もう探らないで。それ、私のへそくりなの。"}
+  ],
+  "annoyed": [
+   {"en": "[default]The tail is off the market. Not for sale, not for loan.", "zh": "[default]尾巴下架了，不賣也不借。", "ja": "[default]しっぽは、販売終了だよ。売らないし、貸さない。"},
+   {"en": "[smug]You'll pay for every hair you knocked loose.", "zh": "[smug]你剛剛摸掉的毛，都要賠喔。", "ja": "[smug]君のせいで抜けた毛は、一本残らず弁償してね。"}
+  ]
+ },
+ "chest skirt": {
+  "gentle": [
+   {"en": "[surprised]Wah! That area is closed to customers.", "zh": "[surprised]嗚哇！客人，這裡不開放。", "ja": "[surprised]わっ！そこは、お客さま立ち入り禁止だよ。"},
+   {"en": "[shy]...Keep your hand on your side of the counter.", "zh": "[shy]……手，放回你自己那邊。", "ja": "[shy]……そ、その手は、カウンターのそっちに戻して。"}
+  ],
+  "repeated": [
+   {"en": "[default]That is not on the menu.", "zh": "[default]這一項，本店沒有。", "ja": "[default]それは、メニューにないよ。"},
+   {"en": "[shy]...Keep that up and I really will be angry.", "zh": "[shy]……你再這樣，我真的會生氣。", "ja": "[shy]……つ、続けるなら、本当に怒るよ。"}
+  ],
+  "annoyed": [
+   {"en": "[focused]No. This is not about the price.", "zh": "[focused]不行。這不是價錢的問題。", "ja": "[focused]だめ。これは、お金の問題じゃないよ。"},
+   {"en": "[default]You are now on the shop's blacklist.", "zh": "[default]你被本店列入黑名單了。", "ja": "[default]君を、お店のブラックリストに載せたよ。"}
+  ]
+ },
+ "arms": {
+  "gentle": [
+   {"en": "[smug]Mm-hm? Where are you taking me?", "zh": "[smug]嗯哼？想拉我去哪裡？", "ja": "[smug]ふふん？私をどこへ連れていくのかな。"},
+   {"en": "[default]You may hold my hand. No charge today.", "zh": "[default]牽手可以，今天免費。", "ja": "[default]手なら、つないでもいいよ。きょうは無料。"}
+  ],
+  "repeated": [
+   {"en": "[sleepy]Don't pull... I want five more minutes in bed.", "zh": "[sleepy]別拉……我想再躺五分鐘。", "ja": "[sleepy]引っぱらないで……あと五分、寝かせて。"},
+   {"en": "[amused]We shook hands. That's a deal, then.", "zh": "[amused]握手了，那就是成交囉。", "ja": "[amused]握手したね。じゃあ、契約成立だよ。"}
+  ],
+  "annoyed": [
+   {"en": "[smug]My hand is rented by the minute, you know.", "zh": "[smug]手的租金，按分鐘算喔。", "ja": "[smug]私の手の貸し出しは、一分ごとに料金がかかるよ。"},
+   {"en": "[default]Let go now. I have notes to tidy.", "zh": "[default]放手吧，我還要整理筆記。", "ja": "[default]そろそろ離して。ノートの整理があるの。"}
+  ]
+ },
+ "accessory": {
+  "gentle": [
+   {"en": "[amused]The bell rang. Do we have a customer?", "zh": "[amused]鈴鐺響了，有客人來了嗎？", "ja": "[amused]鈴が鳴ったね。お客さまかな。"},
+   {"en": "[sleepy]Leave the sleep mask, I was about to use it.", "zh": "[sleepy]眼罩別拉，我正要用呢。", "ja": "[sleepy]アイマスクは取らないで。ちょうど使うところだったの。"}
+  ],
+  "repeated": [
+   {"en": "[smug]Good taste. That one isn't cheap.", "zh": "[smug]識貨。這個可不便宜。", "ja": "[smug]お目が高いね。それ、安くはないよ。"},
+   {"en": "[amused]You want it? Trade me some eggs.", "zh": "[amused]想要嗎？拿雞蛋來換。", "ja": "[amused]欲しいの？卵と交換なら、いいよ。"}
+  ],
+  "annoyed": [
+   {"en": "[default]Display item. Please do not touch.", "zh": "[default]展示品，請勿觸摸。", "ja": "[default]展示品だよ。お手を触れないでね。"},
+   {"en": "[smug]I charge for every ring, you know.", "zh": "[smug]響一次，收一次錢喔。", "ja": "[smug]鳴らすたびに、料金をもらうからね。"}
+  ]
+ }
+}

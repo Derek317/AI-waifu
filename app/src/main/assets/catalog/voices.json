@@ -1,0 +1,416 @@
+{
+  "notes": [
+    "The one place where voices are tuned. Every value is a starting guess: nobody has listened to these voices, except irodori's.",
+    "moods applies to every character and engine: speed multiplies the base speed, style follows the character's own style (cloud only). A character's engine entry may have its own moods, which win.",
+    "kokoro voice is the speaker id; 3 to 57 are the Chinese female voices: https://k2-fsa.github.io/sherpa/onnx/tts/all/Chinese-English/kokoro-multi-lang-v1_1.html",
+    "cloud voice is a SiliconFlow preset. Only four are female (anna steady, bella passionate, claire gentle, diana cheerful), so nine characters share them and differ by style and speed: https://docs.siliconflow.com/en/userguide/capabilities/text-to-speech",
+    "system has no voice id: the phone's default voice for the language is used.",
+    "irodori: voices is how each character speaks, in Japanese as the engine wants it; moods add a tag before the line and a feeling after the voice. The nine voices (assets/irodori) are the owner's choices by ear, 2026-12-30, from clips made on a PC. They were invented from descriptions, never copied from anyone."
+  ],
+  "moods": {
+    "default": {
+      "speed": 1.0,
+      "style": {
+        "zh": "语气自然。",
+        "en": "in a natural tone."
+      }
+    },
+    "happy": {
+      "speed": 1.08,
+      "style": {
+        "zh": "非常开心。",
+        "en": "sounding very happy."
+      }
+    },
+    "focused": {
+      "speed": 1.0,
+      "style": {
+        "zh": "认真专注。",
+        "en": "sounding serious and focused."
+      }
+    },
+    "amused": {
+      "speed": 1.05,
+      "style": {
+        "zh": "忍不住想笑。",
+        "en": "sounding amused, holding back a laugh."
+      }
+    },
+    "sleepy": {
+      "speed": 0.85,
+      "style": {
+        "zh": "困倦，声音很轻。",
+        "en": "sounding sleepy and very quiet."
+      }
+    },
+    "shy": {
+      "speed": 0.95,
+      "style": {
+        "zh": "害羞，声音小小的。",
+        "en": "sounding shy and small."
+      }
+    },
+    "surprised": {
+      "speed": 1.12,
+      "style": {
+        "zh": "非常惊讶。",
+        "en": "sounding very surprised."
+      }
+    },
+    "smug": {
+      "speed": 1.0,
+      "style": {
+        "zh": "得意洋洋。",
+        "en": "sounding smug and pleased with herself."
+      }
+    },
+    "signature": {
+      "speed": 1.0,
+      "style": {
+        "zh": "带着她最有个性的神气。",
+        "en": "with her most characteristic charm."
+      }
+    }
+  },
+  "irodori": {
+    "voices": {
+      "claude": "丁寧で知的に、言葉を選びながら静かに話す。",
+      "deepseek": "親友に話すように、元気いっぱいに弾んで話す。",
+      "gemini": "大発見をしたように、息をはずませて楽しそうに話す。",
+      "glm": "余裕のある笑みを含んで、ゆったりとなめらかに話す。",
+      "gpt": "落ち着いて余裕があり、間を空けすぎず、柔らかく明瞭に話す。",
+      "grok": "自信満々に、歯切れよく、からかうように話す。",
+      "kimi": "とても静かに、淡々と、大事な言葉の前に小さな間を置いて話す。",
+      "minimax": "撮影現場を盛り上げるように、大きな明るい声でテンポよく話す。",
+      "qwen": "おっとりと上品に、ほほえみながら話す。"
+    },
+    "moods": {
+      "happy": {
+        "tag": "[delighted, laughing]",
+        "feeling": "相手のうれしい知らせを聞いて話す。"
+      },
+      "shy": {
+        "tag": "[embarrassed, flustered]",
+        "feeling": "褒められたときの気持ちを込める。"
+      },
+      "surprised": {
+        "tag": "[surprised, gasp]",
+        "feeling": "本当に驚いて、声が高く弾む。"
+      },
+      "smug": {
+        "tag": "[playful, teasing]",
+        "feeling": ""
+      },
+      "amused": {
+        "tag": "[playful, teasing]",
+        "feeling": ""
+      },
+      "default": {
+        "tag": "[calm, conversational]",
+        "feeling": ""
+      },
+      "focused": {
+        "tag": "[calm, conversational]",
+        "feeling": ""
+      },
+      "sleepy": {
+        "tag": "[sleepy, relaxed]",
+        "feeling": ""
+      },
+      "signature": {
+        "tag": "[calm, confident]",
+        "feeling": ""
+      }
+    }
+  },
+  "default": {
+    "system": {
+      "voice": "",
+      "speed": 1.0
+    },
+    "kokoro": {
+      "voice": "3",
+      "speed": 1.0
+    },
+    "cloud": {
+      "voice": "claire",
+      "speed": 1.0
+    },
+    "irodori": {
+      "voice": "",
+      "speed": 1.0
+    }
+  },
+  "characters": {
+    "deepseek": {
+      "system": {
+        "voice": "",
+        "speed": 0.95
+      },
+      "kokoro": {
+        "voice": "3",
+        "speed": 0.95
+      },
+      "cloud": {
+        "voice": "claire",
+        "speed": 0.95,
+        "style": {
+          "zh": "用柔软圆润、略带慵懒、音调中高的少女声音说话，",
+          "en": "Speak as a young woman with a soft, round, slightly lazy, medium-high voice,"
+        },
+        "moods": {
+          "signature": {
+            "speed": 1.0,
+            "style": {
+              "zh": "带着会心的笑意。",
+              "en": "with a knowing smile."
+            }
+          }
+        }
+      },
+      "irodori": {
+        "voice": "deepseek",
+        "speed": 1.0
+      }
+    },
+    "claude": {
+      "system": {
+        "voice": "",
+        "speed": 0.95
+      },
+      "kokoro": {
+        "voice": "9",
+        "speed": 0.95
+      },
+      "cloud": {
+        "voice": "anna",
+        "speed": 0.95,
+        "style": {
+          "zh": "用温暖、清晰、从容不迫的声音说话，",
+          "en": "Speak in a warm, precise and unhurried voice,"
+        },
+        "moods": {
+          "signature": {
+            "speed": 1.0,
+            "style": {
+              "zh": "语气格外温柔。",
+              "en": "with special tenderness."
+            }
+          }
+        }
+      },
+      "irodori": {
+        "voice": "claude",
+        "speed": 1.0
+      }
+    },
+    "gpt": {
+      "system": {
+        "voice": "",
+        "speed": 0.98
+      },
+      "kokoro": {
+        "voice": "15",
+        "speed": 0.98
+      },
+      "cloud": {
+        "voice": "anna",
+        "speed": 1.0,
+        "style": {
+          "zh": "用音调中低、沉稳优雅、略带冷幽默的大姐姐声音说话，",
+          "en": "Speak as a poised older sister with a medium-low voice and dry humour,"
+        }
+      },
+      "irodori": {
+        "voice": "gpt",
+        "speed": 1.0
+      }
+    },
+    "gemini": {
+      "system": {
+        "voice": "",
+        "speed": 1.08
+      },
+      "kokoro": {
+        "voice": "21",
+        "speed": 1.08
+      },
+      "cloud": {
+        "voice": "diana",
+        "speed": 1.08,
+        "style": {
+          "zh": "用轻快俏皮、像唱歌一样起伏的声音说话，",
+          "en": "Speak in a quick, playful, sing-song voice,"
+        },
+        "moods": {
+          "signature": {
+            "speed": 1.0,
+            "style": {
+              "zh": "兴致高昂。",
+              "en": "in high spirits."
+            }
+          }
+        }
+      },
+      "irodori": {
+        "voice": "gemini",
+        "speed": 1.0
+      }
+    },
+    "grok": {
+      "system": {
+        "voice": "",
+        "speed": 1.12
+      },
+      "kokoro": {
+        "voice": "27",
+        "speed": 1.12
+      },
+      "cloud": {
+        "voice": "bella",
+        "speed": 1.12,
+        "style": {
+          "zh": "用语速快、干脆利落、带着坏笑的声音说话，",
+          "en": "Speak in a fast, clipped voice with a smirk,"
+        },
+        "moods": {
+          "signature": {
+            "speed": 1.0,
+            "style": {
+              "zh": "像在打坏主意一样。",
+              "en": "full of mischief."
+            }
+          }
+        }
+      },
+      "irodori": {
+        "voice": "grok",
+        "speed": 1.0
+      }
+    },
+    "kimi": {
+      "system": {
+        "voice": "",
+        "speed": 0.92
+      },
+      "kokoro": {
+        "voice": "33",
+        "speed": 0.92
+      },
+      "cloud": {
+        "voice": "claire",
+        "speed": 0.9,
+        "style": {
+          "zh": "用温柔梦幻、富有音乐感的声音说话，",
+          "en": "Speak in a gentle, dreamy, musical voice,"
+        },
+        "moods": {
+          "signature": {
+            "speed": 1.0,
+            "style": {
+              "zh": "带着好奇。",
+              "en": "with bright curiosity."
+            }
+          }
+        }
+      },
+      "irodori": {
+        "voice": "kimi",
+        "speed": 1.0
+      }
+    },
+    "glm": {
+      "system": {
+        "voice": "",
+        "speed": 0.92
+      },
+      "kokoro": {
+        "voice": "39",
+        "speed": 0.92
+      },
+      "cloud": {
+        "voice": "anna",
+        "speed": 0.9,
+        "style": {
+          "zh": "用狡黠、沉着、字字斟酌的声音说话，",
+          "en": "Speak in a sly, composed and deliberate voice,"
+        },
+        "moods": {
+          "signature": {
+            "speed": 1.0,
+            "style": {
+              "zh": "懒洋洋的。",
+              "en": "with drowsy ease."
+            }
+          }
+        }
+      },
+      "irodori": {
+        "voice": "glm",
+        "speed": 1.0
+      }
+    },
+    "qwen": {
+      "system": {
+        "voice": "",
+        "speed": 0.97
+      },
+      "kokoro": {
+        "voice": "45",
+        "speed": 0.97
+      },
+      "cloud": {
+        "voice": "claire",
+        "speed": 1.0,
+        "style": {
+          "zh": "用端庄大方、平稳的声音说话，",
+          "en": "Speak in a gracious and steady voice,"
+        },
+        "moods": {
+          "signature": {
+            "speed": 1.0,
+            "style": {
+              "zh": "含蓄而放松。",
+              "en": "with quiet restraint."
+            }
+          }
+        }
+      },
+      "irodori": {
+        "voice": "qwen",
+        "speed": 1.0
+      }
+    },
+    "minimax": {
+      "system": {
+        "voice": "",
+        "speed": 1.06
+      },
+      "kokoro": {
+        "voice": "51",
+        "speed": 1.06
+      },
+      "cloud": {
+        "voice": "diana",
+        "speed": 1.05,
+        "style": {
+          "zh": "用明亮利落、像节目主持人一样的声音说话，",
+          "en": "Speak in a bright, brisk voice like a show host,"
+        },
+        "moods": {
+          "signature": {
+            "speed": 1.0,
+            "style": {
+              "zh": "开心地打招呼。",
+              "en": "as if greeting a friend."
+            }
+          }
+        }
+      },
+      "irodori": {
+        "voice": "minimax",
+        "speed": 1.0
+      }
+    }
+  }
+}

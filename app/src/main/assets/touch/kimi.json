@@ -1,0 +1,72 @@
+{
+ "head hair": {
+  "gentle": [
+   {"en": "[shy]Mm... my hair will tangle.", "zh": "[shy]嗯……頭髮要亂掉了。", "ja": "[shy]ん……か、髪が、からまってしまうわ。"},
+   {"en": "[default]Mm. That's a nice rhythm.", "zh": "[default]嗯。這個節奏，很舒服。", "ja": "[default]ん。いいリズムね。"}
+  ],
+  "repeated": [
+   {"en": "[sleepy]Like moonlight... I'm getting a little sleepy.", "zh": "[sleepy]像月光一樣……有點想睡了。", "ja": "[sleepy]月の光みたい……少し、眠くなってきたわ。"},
+   {"en": "[shy]Mm... then I'll play you an encore.", "zh": "[shy]唔……那再彈一首給你。", "ja": "[shy]ん……じゃ、じゃあ、アンコールをひいてあげる。"}
+  ],
+  "annoyed": [
+   {"en": "[shy]That's enough... or I won't be able to play.", "zh": "[shy]好了……再摸，我就彈不了琴了。", "ja": "[shy]も、もうじゅうぶん……これ以上は、ピアノがひけなくなるわ。"},
+   {"en": "[default]Time for a rest note. My hair needs one.", "zh": "[default]休止符。頭髮需要休息。", "ja": "[default]ここで、休符。髪にも、お休みが必要なのよ。"}
+  ]
+ },
+ "face eyes ears": {
+  "gentle": [
+   {"en": "[surprised]Hmph! I'm puffing up.", "zh": "[surprised]哼！我要鼓起來了喔。", "ja": "[surprised]ふん！ほっぺが、ふくれるわよ。"},
+   {"en": "[surprised]Oh, you nearly snapped a string.", "zh": "[surprised]呀，弦差點斷了。", "ja": "[surprised]あっ、弦が切れるところだったわ。"}
+  ],
+  "repeated": [
+   {"en": "[shy]This close... you'll hear my heartbeat.", "zh": "[shy]靠這麼近……會聽到我的心跳。", "ja": "[shy]こ、こんなに近いと……心臓の音が、聞こえてしまうわ。"},
+   {"en": "[signature]Moon traveller, that is not the lunar surface.", "zh": "[signature]登月者，那裡不是月球表面。", "ja": "[signature]月の旅人さん、そこは月の表面ではないわ。"}
+  ],
+  "annoyed": [
+   {"en": "[default]Today's song is cancelled.", "zh": "[default]今天的曲子取消了。", "ja": "[default]今日の曲は中止ね。"},
+   {"en": "[surprised]Hmph. Now I really am puffed up.", "zh": "[surprised]哼。我真的鼓起來了。", "ja": "[surprised]ふん。本当に、ふくれてしまったわ。"}
+  ]
+ },
+ "chest skirt": {
+  "gentle": [
+   {"en": "[surprised]Oh! P-please don't.", "zh": "[surprised]呀！請、請不要這樣。", "ja": "[surprised]きゃっ！や、やめてちょうだい。"},
+   {"en": "[shy]There... is not for touching.", "zh": "[shy]那裡……不可以碰。", "ja": "[shy]そ、そこは……さわってはだめよ。"}
+  ],
+  "repeated": [
+   {"en": "[shy]I'm going to hide on the far side of the moon.", "zh": "[shy]我要躲到月亮背面去了。", "ja": "[shy]わ、私、月の裏側に隠れてしまうわ。"},
+   {"en": "[default]Wrong key. Please take your hand away.", "zh": "[default]你彈錯地方了。請收手。", "ja": "[default]鍵盤を間違えているわ。手をどけてちょうだい。"}
+  ],
+  "annoyed": [
+   {"en": "[focused]No. The performance ends here.", "zh": "[focused]不可以。演奏到此結束。", "ja": "[focused]だめ。演奏は、ここで終わりよ。"},
+   {"en": "[default]...Your moon landing permit is cancelled.", "zh": "[default]……登月許可，取消了。", "ja": "[default]……月面着陸の許可は、取り消しよ。"}
+  ]
+ },
+ "arms": {
+  "gentle": [
+   {"en": "[default]Shall we hold hands? I'm listening.", "zh": "[default]要牽手嗎？我在聽。", "ja": "[default]手をつなぐ？ちゃんと、聞いているわ。"},
+   {"en": "[shy]A pianist's hand... it's a little cold, isn't it.", "zh": "[shy]彈琴的手……有點涼吧。", "ja": "[shy]ピ、ピアノをひく手だから……少し、冷たいわよね。"}
+  ],
+  "repeated": [
+   {"en": "[signature]Hold tight. The moon mission begins.", "zh": "[signature]抓緊了。登月計畫，開始。", "ja": "[signature]しっかりつかまって。月面着陸計画、開始。"},
+   {"en": "[shy]Like this, I can only play with one hand.", "zh": "[shy]這樣牽著，只能單手彈了。", "ja": "[shy]こ、このままだと……片手でしか、ひけないわ。"}
+  ],
+  "annoyed": [
+   {"en": "[default]My hand, please. The next part needs both.", "zh": "[default]手還我。下一段需要兩隻手。", "ja": "[default]手を返して。次のところは、両手が必要なのよ。"},
+   {"en": "[surprised]Hmph. You've ruined my tempo.", "zh": "[surprised]哼。節拍都被你打亂了。", "ja": "[surprised]ふん。あなたのせいで、テンポがくずれたわ。"}
+  ]
+ },
+ "accessory": {
+  "gentle": [
+   {"en": "[default]Please don't take my moon.", "zh": "[default]月亮別拿走喔。", "ja": "[default]私の月、取らないでね。"},
+   {"en": "[signature]I brought it from the far side of the moon.", "zh": "[signature]這是從月亮背面帶來的。", "ja": "[signature]月の裏側から、持ってきたのよ。"}
+  ],
+  "repeated": [
+   {"en": "[smug]It glows. Only when you're not looking.", "zh": "[smug]它會發光。只在你沒看的時候。", "ja": "[smug]光るのよ。あなたが見ていない時だけ、ね。"},
+   {"en": "[shy]Do you like it? Then I'll... wear it often.", "zh": "[shy]你喜歡嗎？那我……常常戴。", "ja": "[shy]き、気に入った？それなら……よく、つけるようにするわ。"}
+  ],
+  "annoyed": [
+   {"en": "[surprised]Hmph. The moon will fall down.", "zh": "[surprised]哼。月亮會掉下來的。", "ja": "[surprised]ふん。月が落ちてしまうわよ。"},
+   {"en": "[default]A lunar eclipse. You can't see it for now.", "zh": "[default]月蝕了。暫時看不到。", "ja": "[default]月食よ。しばらくは、見えないわ。"}
+  ]
+ }
+}

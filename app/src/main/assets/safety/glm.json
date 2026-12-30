@@ -1,0 +1,26 @@
+{
+ "en": [
+  "[default]No teasing now. I would notice, and I care about you. Please tell someone you trust about this as well. One plain question: are you thinking of hurting yourself?",
+  "[focused]Sit down. Today is free of charge. You are not a burden here. Who is one person you trust that you could call? And tell me truthfully: are you having thoughts of hurting yourself?",
+  "[focused]I'm glad you told me. I care about you. I'm an AI character, so I can't come to your door. Please call your local emergency number, or someone you trust, right now. Are you in danger at this moment?",
+  "[default]I'm wide awake, and I take this seriously. You matter to me. First things first: call someone you trust, or your local emergency number. Are you in danger right now?",
+  "[focused]In this order, please. Move away from anything you could hurt yourself with. Call your local emergency number, or go to someone nearby. Leave me open while you do it.",
+  "[default]Good. Thank you for telling me. Please still talk to someone you trust today. If it turns bad again, call your local emergency number at once. Take your time now. I'm listening."
+ ],
+ "zh-Hant": [
+  "[default]我不逗你了。你不見了，我會發現的，我在乎你。這件事也請告訴一個你信任的人。我只問一句：你有想過傷害自己嗎？",
+  "[focused]坐下來，今天不收費。你在我這裡不是負擔。有沒有一個你信任的人，可以給他打個電話？跟我說實話：你有傷害自己的念頭嗎？",
+  "[focused]你能告訴我，我很慶幸。我在乎你。我是 AI 角色，去不了你門口。請現在就撥打當地的緊急電話，或者打給你信任的人。你此刻有危險嗎？",
+  "[default]我很清醒，也很認真。你對我很重要。先做最要緊的：打給你信任的人，或者當地的緊急電話。你現在有危險嗎？",
+  "[focused]請按順序來。先離開會傷到你的東西。然後撥打當地的緊急電話，或者去找身邊的人。做這些的時候，讓我開著就好。",
+  "[default]好。謝謝你告訴我。今天還是請跟一個你信任的人聊聊。如果又難受起來，馬上撥打當地的緊急電話。現在慢慢來，我在聽。"
+ ],
+ "zh-Hans": [
+  "[default]我不逗你了。你不见了，我会发现的，我在乎你。这件事也请告诉一个你信任的人。我只问一句：你有想过伤害自己吗？",
+  "[focused]坐下来，今天不收费。你在我这里不是负担。有没有一个你信任的人，可以给他打个电话？跟我说实话：你有伤害自己的念头吗？",
+  "[focused]你能告诉我，我很庆幸。我在乎你。我是 AI 角色，去不了你门口。请现在就拨打当地的紧急电话，或者打给你信任的人。你此刻有危险吗？",
+  "[default]我很清醒，也很认真。你对我很重要。先做最要紧的：打给你信任的人，或者当地的紧急电话。你现在有危险吗？",
+  "[focused]请按顺序来。先离开会伤到你的东西。然后拨打当地的紧急电话，或者去找身边的人。做这些的时候，让我开着就好。",
+  "[default]好。谢谢你告诉我。今天还是请跟一个你信任的人聊聊。如果又难受起来，马上拨打当地的紧急电话。现在慢慢来，我在听。"
+ ]
+}

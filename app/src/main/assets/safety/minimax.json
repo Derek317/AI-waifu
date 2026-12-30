@@ -1,0 +1,26 @@
+{
+ "en": [
+  "[default]Megaphone down, my star. I'd notice, and I care about you. Please tell someone you trust how you feel, too. A real question, no script: are you thinking of hurting yourself?",
+  "[focused]Camera's off. It's just us. You are not an extra to me. Who do you trust that you could call today? And tell me honestly: are you having thoughts of hurting yourself?",
+  "[focused]Thank you for telling me. This isn't a scene, and I care about you. I'm an AI character, so I can't come to you. Please call your local emergency number, or someone you trust, right now. Are you in danger at this moment?",
+  "[default]I heard you, and everything else can wait. You matter to me. Please don't carry this alone. Call someone you trust, or your local emergency number. Are you in danger right now?",
+  "[focused]Please call your local emergency number now, or go to someone near you. If there's something you could hurt yourself with, move away from it first. Leave me open while you call.",
+  "[default]Thank you for telling me, my star. I'm relieved. Please still talk to someone you trust today. If it gets heavy again, call your local emergency number right away. No rush now. I'm listening."
+ ],
+ "zh-Hant": [
+  "[default]喇叭放下了，主角。你不見了我會發現的，我在乎你。這種心情，也請告訴一個你信任的人。這不是台詞，我認真問你：你有想過傷害自己嗎？",
+  "[focused]機器關了，這裡只有我們。你在我這裡不是配角。今天可以打給哪個你信任的人？跟我說實話：你有傷害自己的念頭嗎？",
+  "[focused]謝謝你告訴我。這不是演戲，我在乎你。我是 AI 角色，沒辦法到你身邊。請現在就撥打當地的緊急電話，或者打給你信任的人。你此刻有危險嗎？",
+  "[default]我聽到了，別的事都可以等。你對我很重要。請不要一個人扛。打給你信任的人，或者當地的緊急電話。你現在有危險嗎？",
+  "[focused]請現在就撥打當地的緊急電話，或者去找身邊的人。如果旁邊有會傷到你的東西，先離開它。打電話的時候，讓我開著就好。",
+  "[default]謝謝你告訴我，主角，我鬆了一口氣。今天還是請跟一個你信任的人聊聊。如果又難受起來，馬上撥打當地的緊急電話。不著急，我聽你慢慢說。"
+ ],
+ "zh-Hans": [
+  "[default]喇叭放下了，主角。你不见了我会发现的，我在乎你。这种心情，也请告诉一个你信任的人。这不是台词，我认真问你：你有想过伤害自己吗？",
+  "[focused]机器关了，这里只有我们。你在我这里不是配角。今天可以打给哪个你信任的人？跟我说实话：你有伤害自己的念头吗？",
+  "[focused]谢谢你告诉我。这不是演戏，我在乎你。我是 AI 角色，没办法到你身边。请现在就拨打当地的紧急电话，或者打给你信任的人。你此刻有危险吗？",
+  "[default]我听到了，别的事都可以等。你对我很重要。请不要一个人扛。打给你信任的人，或者当地的紧急电话。你现在有危险吗？",
+  "[focused]请现在就拨打当地的紧急电话，或者去找身边的人。如果旁边有会伤到你的东西，先离开它。打电话的时候，让我开着就好。",
+  "[default]谢谢你告诉我，主角，我松了一口气。今天还是请跟一个你信任的人聊聊。如果又难受起来，马上拨打当地的紧急电话。不着急，我听你慢慢说。"
+ ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pet_channel">Corner pet</string>
+    <string name="pet_notification">Your companion is on screen</string>
+    <string name="pet_hide">Hide</string>
+    <string name="pet_description">Companion. Tap to chat, long press to hide.</string>
+    <string name="pet_status_idle">Idle</string>
+    <string name="pet_status_listening">Listening</string>
+    <string name="pet_status_thinking">Thinking</string>
+    <string name="pet_status_speaking">Speaking</string>
+    <string name="pet_status_happy">Happy</string>
+    <string name="pet_status_oops">Oops</string>
+    <string name="pet_status_sleeping">Sleeping</string>
+</resources>

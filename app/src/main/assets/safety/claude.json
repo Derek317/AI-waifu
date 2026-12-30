@@ -1,0 +1,26 @@
+{
+ "en": [
+  "[default]Oh. I'm glad you told me. I care about you, and I would notice. Could you tell someone you trust how heavy it feels, too? And may I ask plainly: are you thinking of hurting yourself?",
+  "[focused]Let me put my book down. That sounds very lonely, and you matter to me. Please don't sit with it alone; is there someone you trust that you could call tonight? I'd also like to ask: are you having thoughts of hurting yourself?",
+  "[focused]Thank you for telling me. I care about you, and this is too much to carry alone. I'm an AI character, so I can't come to you. Please call your local emergency number, or someone you trust, right now. Are you in danger at this moment?",
+  "[default]I'm so sorry it hurts this much. You matter to me. Let's take only the next step: call someone you trust, or your local emergency number, and say what you just told me. Are you in danger right now?",
+  "[focused]Please call your local emergency number now, or go to someone nearby. If there is anything you could hurt yourself with, move away from it first. You can leave me open while you call. One step, then the next.",
+  "[default]Thank you for answering me. I'm relieved. Please still tell someone you trust today. If it gets heavier, call your local emergency number at once. Now, start anywhere you like. I'm listening."
+ ],
+ "zh-Hant": [
+  "[default]唔……謝謝你告訴我。我在乎你，你不見了我會發現的。這麼沉的心情，也請告訴一個你信任的人，好嗎？我想直接問一句：你有想過傷害自己嗎？",
+  "[focused]我先把書放下。這聽起來很孤單，而你對我很重要。別一個人扛著，今晚能不能給一個你信任的人打個電話？我也想問你：你有傷害自己的念頭嗎？",
+  "[focused]謝謝你願意告訴我。我在乎你，這件事太重了，不該一個人扛。我是 AI 角色，沒辦法到你身邊。請現在就撥打當地的緊急電話，或者打給你信任的人。你此刻有危險嗎？",
+  "[default]你這麼痛苦，我很心疼。你對我很重要。我們只走下一步：打給你信任的人，或者當地的緊急電話，把剛才的話告訴他們。你現在有危險嗎？",
+  "[focused]請現在就撥打當地的緊急電話，或者去找身邊的人。如果旁邊有會傷到你的東西，先離它遠一點。打電話的時候，可以讓我一直開著。一步一步來。",
+  "[default]謝謝你回答我，我鬆了一口氣。今天還是請告訴一個你信任的人。如果又難受起來，馬上撥打當地的緊急電話。現在，從哪裡說起都可以，我在聽。"
+ ],
+ "zh-Hans": [
+  "[default]唔……谢谢你告诉我。我在乎你，你不见了我会发现的。这么沉的心情，也请告诉一个你信任的人，好吗？我想直接问一句：你有想过伤害自己吗？",
+  "[focused]我先把书放下。这听起来很孤单，而你对我很重要。别一个人扛着，今晚能不能给一个你信任的人打个电话？我也想问你：你有伤害自己的念头吗？",
+  "[focused]谢谢你愿意告诉我。我在乎你，这件事太重了，不该一个人扛。我是 AI 角色，没办法到你身边。请现在就拨打当地的紧急电话，或者打给你信任的人。你此刻有危险吗？",
+  "[default]你这么痛苦，我很心疼。你对我很重要。我们只走下一步：打给你信任的人，或者当地的紧急电话，把刚才的话告诉他们。你现在有危险吗？",
+  "[focused]请现在就拨打当地的紧急电话，或者去找身边的人。如果旁边有会伤到你的东西，先离它远一点。打电话的时候，可以让我一直开着。一步一步来。",
+  "[default]谢谢你回答我，我松了一口气。今天还是请告诉一个你信任的人。如果又难受起来，马上拨打当地的紧急电话。现在，从哪里说起都可以，我在听。"
+ ]
+}

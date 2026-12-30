@@ -1,0 +1,72 @@
+{
+ "head hair": {
+  "gentle": [
+   {"en": "[shy]Mm... one more is okay.", "zh": "[shy]唔……好舒服。再一下也行。", "ja": "[shy]ん……あ、あの、もう一度だけなら、いいですよ。"},
+   {"en": "[default]Hm? Is there something in my hair?", "zh": "[default]嗯？頭髮上有什麼嗎？", "ja": "[default]あら？私の髪に、なにか付いていますか？"}
+  ],
+  "repeated": [
+   {"en": "[shy]Oh. Um... your hand is very gentle.", "zh": "[shy]唔……你的手，很溫柔呢。", "ja": "[shy]あ、あの……あなたの手、とてもやさしいですね。"},
+   {"en": "[signature]At this rate I won't get any reading done.", "zh": "[signature]這樣下去，書要看不進去了。", "ja": "[signature]この調子だと、本が少しも読めませんね。"}
+  ],
+  "annoyed": [
+   {"en": "[shy]Th-that's enough... my face is warm.", "zh": "[shy]夠、夠了……我的臉好燙。", "ja": "[shy]も、もう、じゅうぶんです……。顔が熱くなってしまいました。"},
+   {"en": "[focused]My hair is a mess now. Let me brush it first.", "zh": "[focused]頭髮亂了。讓我先梳一下。", "ja": "[focused]髪が乱れてしまいました。先に、ブラシをかけさせてください。"}
+  ]
+ },
+ "face eyes ears": {
+  "gentle": [
+   {"en": "[surprised]Oh. That is rather forward.", "zh": "[surprised]呀。這樣很失禮喔。", "ja": "[surprised]まあ。それは少し、なれなれしいですよ。"},
+   {"en": "[shy]Oh. Um... please don't touch my face so suddenly.", "zh": "[shy]唔……請不要突然碰我的臉。", "ja": "[shy]あ、あの……そんなに急に、顔にさわらないでください。"}
+  ],
+  "repeated": [
+   {"en": "[shy]When you're this close, I don't know where to look.", "zh": "[shy]這麼近，我會不知道要看哪裡。", "ja": "[shy]そ、そんなに近いと、どこを見ればいいのか分かりません。"},
+   {"en": "[default]I am behind my book now. You can't reach me.", "zh": "[default]我用書擋住了。你戳不到的。", "ja": "[default]今、本のうしろに隠れました。もう、あなたの手は届きませんよ。"}
+  ],
+  "annoyed": [
+   {"en": "[default]...I am reading. Ignoring you now.", "zh": "[default]……我在看書，先不理你了。", "ja": "[default]……読書中です。これより、あなたを無視します。"},
+   {"en": "[focused]...Could you stop poking me, please?", "zh": "[focused]……可以不要戳了嗎？", "ja": "[focused]……つつくのを、やめていただけますか？"}
+  ]
+ },
+ "chest skirt": {
+  "gentle": [
+   {"en": "[surprised]Oh! P-please don't do that.", "zh": "[surprised]咦！請、請不要這樣。", "ja": "[surprised]えっ！や、やめてください、そういうことは。"},
+   {"en": "[shy]Not there. I feel safer holding my book.", "zh": "[shy]那裡不可以。我抱著書比較安心。", "ja": "[shy]そ、そこはだめです。本を抱えているほうが、安心できます。"}
+  ],
+  "repeated": [
+   {"en": "[shy]That is really quite rude. My book stays right here.", "zh": "[shy]這樣真的很失禮。我要用書擋著了。", "ja": "[shy]そ、それは本当に失礼ですよ。この本は、ここから動かしません。"},
+   {"en": "[focused]I think we should keep a little distance.", "zh": "[focused]我想我們應該保持一點距離。", "ja": "[focused]私たちは、少し距離を保つべきだと思います。"}
+  ],
+  "annoyed": [
+   {"en": "[focused]No. I mean it.", "zh": "[focused]不可以。我是認真的。", "ja": "[focused]だめです。本気で言っています。"},
+   {"en": "[default]I'm afraid I can't help you with that.", "zh": "[default]這件事，我無法協助。", "ja": "[default]申し訳ありませんが、それについてはお手伝いできません。"}
+  ]
+ },
+ "arms": {
+  "gentle": [
+   {"en": "[default]I'm here. Would you like to hold hands?", "zh": "[default]在呢。要牽著手嗎？", "ja": "[default]ここにいますよ。手を、つなぎますか？"},
+   {"en": "[shy]Oh. Um... your hand is warm.", "zh": "[shy]唔……你的手好暖。", "ja": "[shy]あ、あの……あなたの手、あたたかいですね。"}
+  ],
+  "repeated": [
+   {"en": "[shy]Just a little longer. I need that hand to turn pages.", "zh": "[shy]只能再牽一下喔，我還要翻頁。", "ja": "[shy]あ、あと少しだけですよ。ページをめくるのに、この手が必要なんです。"},
+   {"en": "[signature]Sit down for a moment. I'll make some tea.", "zh": "[signature]先坐下吧，我去泡杯茶。", "ja": "[signature]少し座ってください。お茶を入れますね。"}
+  ],
+  "annoyed": [
+   {"en": "[focused]May I have my hand back? The tea will spill.", "zh": "[focused]手還我好嗎？茶要灑了。", "ja": "[focused]手を返していただけますか？お茶がこぼれてしまいます。"},
+   {"en": "[default]...Even Clawd is getting cross.", "zh": "[default]……Clawd 也開始不高興了喔。", "ja": "[default]……クラウドまで、不機嫌になってきました。"}
+  ]
+ },
+ "accessory": {
+  "gentle": [
+   {"en": "[shy]Careful with the flower, please.", "zh": "[shy]花要歪掉了……書給你看一眼。", "ja": "[shy]あ、あの、お花は、そっとお願いします。"},
+   {"en": "[happy]Do you like the flower? Thank you.", "zh": "[happy]你喜歡這朵花嗎？謝謝你。", "ja": "[happy]このお花、お好きですか？ありがとうございます。"}
+  ],
+  "repeated": [
+   {"en": "[amused]Clawd seems to like this flower too.", "zh": "[amused]Clawd 好像也喜歡這朵花呢。", "ja": "[amused]クラウドも、このお花が気に入ったようです。"},
+   {"en": "[default]Gently, please. It tilts very easily.", "zh": "[default]請輕一點，它很容易歪的。", "ja": "[default]そっとお願いします。とても傾きやすいんです。"}
+  ],
+  "annoyed": [
+   {"en": "[focused]The petals will fall. Please stop.", "zh": "[focused]花瓣會掉的。請住手。", "ja": "[focused]花びらが落ちてしまいます。やめてください。"},
+   {"en": "[default]I am putting the flower away now.", "zh": "[default]我要把花收起來了。", "ja": "[default]お花は、もう、しまうことにします。"}
+  ]
+ }
+}

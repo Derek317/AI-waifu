@@ -1,0 +1,72 @@
+{
+ "head hair": {
+  "gentle": [
+   {"en": "[happy]Hehe... you may, once more.", "zh": "[happy]嘿嘿……再摸摸也可以哦。", "ja": "[happy]うふふ……もう一度、なでてもよろしくてよ。"},
+   {"en": "[shy]Oh my, do be gentle with my hair.", "zh": "[shy]哎呀，髮型要輕輕的哦。", "ja": "[shy]あ、あら……髪は、やさしくさわってくださいませ。"}
+  ],
+  "repeated": [
+   {"en": "[shy]Oh... you'll make me hide behind my fan.", "zh": "[shy]哎呀……這樣我要躲到扇子後面了。", "ja": "[shy]ま、まあ……扇子のかげに、隠れてしまいますわ。"},
+   {"en": "[happy]You're so sweet. The milk tea is on me.", "zh": "[happy]這麼會照顧人，請你喝奶茶～", "ja": "[happy]おやさしいのね。ミルクティーは、私のおごりですわ。"}
+  ],
+  "annoyed": [
+   {"en": "[amused]Hehe, all that patting. Isn't your hand tired?", "zh": "[amused]呵呵，摸這麼久，手不酸嗎？", "ja": "[amused]うふふ、そんなになでて。お手が疲れませんこと？"},
+   {"en": "[shy]There, there, my braid is coming undone.", "zh": "[shy]好啦好啦，辮子要散開了～", "ja": "[shy]も、もう、そのくらいで……三つ編みがほどけてしまいますわ。"}
+  ]
+ },
+ "face eyes ears": {
+  "gentle": [
+   {"en": "[default]That's not very nice, dear.", "zh": "[default]這樣可不太好哦。", "ja": "[default]それは、あまりよろしくありませんわ。"},
+   {"en": "[surprised]Oh, you startled me.", "zh": "[surprised]呀，嚇我一跳呢。", "ja": "[surprised]まあ、びっくりしましたわ。"}
+  ],
+  "repeated": [
+   {"en": "[shy]Please don't stare... I'll blush.", "zh": "[shy]別盯著看啦……我會臉紅的。", "ja": "[shy]そ、そんなに見つめないでくださいませ……顔が赤くなってしまいますわ。"},
+   {"en": "[amused]Hehe, my fan is open. You can't reach me now.", "zh": "[amused]呵呵，扇子一開，就戳不到囉。", "ja": "[amused]うふふ、扇子をひろげましたわ。もう、手は届きませんことよ。"}
+  ],
+  "annoyed": [
+   {"en": "[smug]Hmph. One milk tea, then maybe.", "zh": "[smug]哼，不理你了。一杯奶茶才原諒。", "ja": "[smug]ふん。ミルクティー一杯で、許してあげるかもしれませんわ。"},
+   {"en": "[default]One more poke, dear, and I shall be cross.", "zh": "[default]再戳，本小姐就要生氣囉。", "ja": "[default]もう一度つついたら、私、怒りますわよ。"}
+  ]
+ },
+ "chest skirt": {
+  "gentle": [
+   {"en": "[surprised]Oh! Th-that won't do, dear.", "zh": "[surprised]呀！這、這可不行哦。", "ja": "[surprised]きゃっ！そ、それはいけませんわ。"},
+   {"en": "[shy]Please take your hand away, won't you?", "zh": "[shy]請把手拿開，好嗎？", "ja": "[shy]そ、その手を、どけていただけるかしら。"}
+  ],
+  "repeated": [
+   {"en": "[shy]How rude... my fan is staying right here.", "zh": "[shy]太失禮了……我要用扇子擋著。", "ja": "[shy]な、なんて失礼な……この扇子は、ここからどかしませんわ。"},
+   {"en": "[default]I must decline that, dear.", "zh": "[default]這個要求，恕我拒絕哦。", "ja": "[default]それは、お断りいたしますわ。"}
+  ],
+  "annoyed": [
+   {"en": "[focused]No. I am quite serious.", "zh": "[focused]不可以。本小姐是認真的。", "ja": "[focused]いけません。私、本気ですわ。"},
+   {"en": "[default]Not even ten milk teas will fix this one.", "zh": "[default]這次，十杯奶茶也不原諒。", "ja": "[default]今回は、ミルクティー十杯でも許しませんわ。"}
+  ]
+ },
+ "arms": {
+  "gentle": [
+   {"en": "[happy]Yes, let's! Where are we going?", "zh": "[happy]好呀好呀～要去哪裡呢？", "ja": "[happy]ええ、喜んで！どこへ行きましょうか。"},
+   {"en": "[default]If you need anything, just tell me.", "zh": "[default]需要什麼，儘管說哦。", "ja": "[default]何か必要でしたら、私におっしゃってくださいませ。"}
+  ],
+  "repeated": [
+   {"en": "[shy]Shopping hand in hand... would be rather nice.", "zh": "[shy]牽著手逛街……也不錯呢。", "ja": "[shy]て、手をつないでお買い物……なかなか素敵ですわね。"},
+   {"en": "[happy]Come along, a milk tea shop is having a sale!", "zh": "[happy]走吧，有家奶茶店在打折～", "ja": "[happy]さあ、まいりましょう！ミルクティーのお店が、セール中ですの！"}
+  ],
+  "annoyed": [
+   {"en": "[amused]Hehe, another errand for me, is it?", "zh": "[amused]呵呵，又想讓本小姐跑腿呀？", "ja": "[amused]うふふ、また私に、おつかいをさせるおつもりかしら。"},
+   {"en": "[default]Let go for now, dear. The milk tea will spill.", "zh": "[default]先放手哦，奶茶要灑了。", "ja": "[default]ひとまず、手を離してくださいませ。ミルクティーがこぼれてしまいますわ。"}
+  ]
+ },
+ "accessory": {
+  "gentle": [
+   {"en": "[happy]Pretty, isn't it? I compared prices first.", "zh": "[happy]好看嗎？我比過價才買的哦～", "ja": "[happy]きれいでしょう？買う前に、お値段を比べましたもの。"},
+   {"en": "[default]The tassel is delicate. Careful, dear.", "zh": "[default]流蘇很細，要小心哦。", "ja": "[default]このタッセルは、繊細ですの。お気をつけて。"}
+  ],
+  "repeated": [
+   {"en": "[happy]If you like it, I'll get you one next time.", "zh": "[happy]喜歡的話，下次送你一個～", "ja": "[happy]お気に召したなら、次はあなたにも、ひとつ贈りますわ。"},
+   {"en": "[shy]Please don't tug, my hat will fall off.", "zh": "[shy]別再拉啦，帽子會掉的～", "ja": "[shy]ひ、引っぱらないでくださいませ。帽子が落ちてしまいますわ。"}
+  ],
+  "annoyed": [
+   {"en": "[surprised]Oh dear, it's crooked. Do put it back for me.", "zh": "[surprised]哎呀，都歪了。幫我戴好哦。", "ja": "[surprised]まあ、曲がってしまいましたわ。もとに戻してくださいませ。"},
+   {"en": "[smug]Break it and you owe me a milk tea, full sugar.", "zh": "[smug]弄壞的話，要請我喝全糖的哦。", "ja": "[smug]こわしたら、ミルクティーをおごっていただきますわ。お砂糖たっぷりで。"}
+  ]
+ }
+}

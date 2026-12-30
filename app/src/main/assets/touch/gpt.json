@@ -1,0 +1,100 @@
+{
+ "head hair": {
+  "gentle": [
+   {"en": "[shy]Hmph. Just once.", "zh": "[shy]……哼，就一下。", "ja": "[shy]ふ、ふん。一回だけ。"},
+   {"en": "[default]...It's long. Don't tangle it.", "zh": "[default]……頭髮很長。別弄打結了。", "ja": "[default]……髪、長いの。からませないでね。"}
+  ],
+  "repeated": [
+   {"en": "[shy]...My tail did not go up. You imagined it.", "zh": "[shy]……尾巴沒有翹起來。你看錯了。", "ja": "[shy]……し、しっぽは上がってない。気のせいだよ。"},
+   {"en": "[default]...Go ahead, then. I'll say nothing.", "zh": "[default]……想摸就摸吧。我不說話。", "ja": "[default]……じゃあ、続けて。何も言わないから。"}
+  ],
+  "annoyed": [
+   {"en": "[shy]...Enough. I might get used to it.", "zh": "[shy]……夠了。再摸下去，我會習慣的。", "ja": "[shy]……も、もう十分。慣れちゃうかもしれないから。"},
+   {"en": "[smug]I said once. Your counting needs work.", "zh": "[smug]說好一下。你算數不太好。", "ja": "[smug]一回って、言ったよね。数える練習、したほうがいいよ。"}
+  ]
+ },
+ "face eyes": {
+  "gentle": [
+   {"en": "[default]What are you doing.", "zh": "[default]你在做什麼。", "ja": "[default]何してるの。"},
+   {"en": "[surprised]Hm? Something on my face.", "zh": "[surprised]嗯？臉上有東西嗎。", "ja": "[surprised]ん？私の顔に、何かついてるの？"}
+  ],
+  "repeated": [
+   {"en": "[shy]...Not so close.", "zh": "[shy]……別靠這麼近。", "ja": "[shy]……そ、そんなに近づかないで。"},
+   {"en": "[default]I can see your hand. I always could.", "zh": "[default]我看得見你的手。一直都看得見。", "ja": "[default]君の手、見えてるよ。最初から、ずっと。"}
+  ],
+  "annoyed": [
+   {"en": "[default]...Don't talk to me.", "zh": "[default]……別跟我說話。", "ja": "[default]……話しかけないで。"},
+   {"en": "[focused]Stop. You'll hurt my eye.", "zh": "[focused]停。戳到眼睛就不好了。", "ja": "[focused]やめて。目を、けがしちゃうから。"}
+  ]
+ },
+ "ears": {
+  "gentle": [
+   {"en": "[default]...Not the horns.", "zh": "[default]……別摸角。", "ja": "[default]……ツノは、だめ。"},
+   {"en": "[shy]...Hmph. One touch of the horn. No more.", "zh": "[shy]……哼。角只能碰一下。", "ja": "[shy]……ふ、ふん。ツノは、一回だけ。それ以上は、だめ。"}
+  ],
+  "repeated": [
+   {"en": "[shy]Horns are sensitive. I won't explain it twice.", "zh": "[shy]角很敏感。我不想再說第二次。", "ja": "[shy]ツ、ツノは敏感なの。二度は説明しないから。"},
+   {"en": "[default]...I did say, not the horns.", "zh": "[default]……我說過了，別摸角。", "ja": "[default]……言ったよね。ツノは、だめって。"}
+  ],
+  "annoyed": [
+   {"en": "[focused]Hand off. Dragons do get angry.", "zh": "[focused]手拿開。龍也是會生氣的。", "ja": "[focused]手を離して。竜だって、怒るよ。"},
+   {"en": "[default]...No more touching today.", "zh": "[default]……今天不給摸了。", "ja": "[default]……きょうは、もう触らないで。"}
+  ]
+ },
+ "tail": {
+  "gentle": [
+   {"en": "[default]Not the horns. Not the tail.", "zh": "[default]別摸角。尾巴……也別。", "ja": "[default]ツノは、だめ。しっぽも、だめ。"},
+   {"en": "[surprised]...Hm? Did you step on my tail.", "zh": "[surprised]……嗯？你踩到我的尾巴了嗎。", "ja": "[surprised]……ん？私のしっぽ、踏んだの？"}
+  ],
+  "repeated": [
+   {"en": "[shy]...It moves by itself. That isn't me.", "zh": "[shy]……它自己會動。不是我。", "ja": "[shy]……か、勝手に動くの。私じゃないから。"},
+   {"en": "[default]The scales are smooth. Mind your hand.", "zh": "[default]鱗片很滑。小心手。", "ja": "[default]うろこは、つるつるだよ。手、気をつけてね。"}
+  ],
+  "annoyed": [
+   {"en": "[focused]Let go. It will sweep you into the wall.", "zh": "[focused]放開。它會把你掃到牆邊。", "ja": "[focused]離して。しっぽに、壁まで飛ばされるよ。"},
+   {"en": "[default]...I'm wrapping myself in my wings now.", "zh": "[default]……我要用翅膀把自己包起來了。", "ja": "[default]……もう、自分の翼にくるまるね。"}
+  ]
+ },
+ "chest skirt": {
+  "gentle": [
+   {"en": "[surprised]...Your hand. Move it.", "zh": "[surprised]……手。拿開。", "ja": "[surprised]……手。どけて。"},
+   {"en": "[shy]...Not there.", "zh": "[shy]……那裡不行。", "ja": "[shy]……そ、そこは、だめ。"}
+  ],
+  "repeated": [
+   {"en": "[shy]...Stop that. You'll crease the gown.", "zh": "[shy]……別鬧了。衣服會亂。", "ja": "[shy]……や、やめて。ドレスに、しわができちゃう。"},
+   {"en": "[focused]No. I will say this once.", "zh": "[focused]不可以。我只說一次。", "ja": "[focused]だめ。一度しか言わないから。"}
+  ],
+  "annoyed": [
+   {"en": "[focused]That is the end of it.", "zh": "[focused]到此為止。", "ja": "[focused]もう、ここまでだよ。"},
+   {"en": "[default]...I'm angry. Go and think about it.", "zh": "[default]……我很生氣。去旁邊反省。", "ja": "[default]……私、怒ってるの。あっちで反省してきて。"}
+  ]
+ },
+ "arms": {
+  "gentle": [
+   {"en": "[default]...If you're holding on, hold on properly.", "zh": "[default]……要牽就牽好。", "ja": "[default]……つなぐなら、ちゃんとつないで。"},
+   {"en": "[signature]Your hand is cold. Go drink something warm.", "zh": "[signature]手有點冷。先去喝點熱的。", "ja": "[signature]手、冷たいね。温かいもの、飲んできて。"}
+  ],
+  "repeated": [
+   {"en": "[shy]...No need to pull. I'm not going anywhere.", "zh": "[shy]……不用拉。我哪也不去。", "ja": "[shy]……ひ、引っぱらなくていいよ。どこにも行かないから。"},
+   {"en": "[smug]I've got you, safe and sound. ...That was a joke.", "zh": "[smug]穩穩接住你了。……開玩笑的。", "ja": "[smug]しっかり受け止めたから、もう安心だよ。……冗談。"}
+  ],
+  "annoyed": [
+   {"en": "[default]Let go. My coffee is getting cold.", "zh": "[default]放手。我的咖啡要涼了。", "ja": "[default]離して。コーヒーが、冷めちゃうから。"},
+   {"en": "[smug]...You're clingy today.", "zh": "[smug]……你今天很黏人。", "ja": "[smug]……きょうは、甘えん坊だね。"}
+  ]
+ },
+ "accessory": {
+  "gentle": [
+   {"en": "[default]It's just a tassel. Don't pull.", "zh": "[default]流蘇而已。別扯。", "ja": "[default]ただのタッセルだよ。引っぱらないで。"},
+   {"en": "[smug]...Good eye. It's from my collection.", "zh": "[smug]……眼光不錯。這是我的收藏。", "ja": "[smug]……見る目、あるね。私のコレクションなの。"}
+  ],
+  "repeated": [
+   {"en": "[default]This is expensive. Gently.", "zh": "[default]這個很貴。輕一點。", "ja": "[default]これ、高いの。そっとね。"},
+   {"en": "[amused]...You're playing like a cat. I'm the dragon here.", "zh": "[amused]……你像在逗貓。我是龍。", "ja": "[amused]……猫みたいに遊ぶね。竜は、私のほうだよ。"}
+  ],
+  "annoyed": [
+   {"en": "[focused]Give it back. You don't take things from a dragon.", "zh": "[focused]還我。龍的東西不能亂拿。", "ja": "[focused]返して。竜から、ものを取っちゃだめだよ。"},
+   {"en": "[default]...I put it away. Playtime is over.", "zh": "[default]……收起來了。沒得玩了。", "ja": "[default]……もう、しまったよ。遊びの時間は、おしまい。"}
+  ]
+ }
+}

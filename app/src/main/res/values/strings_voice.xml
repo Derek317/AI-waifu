@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="voice_engine">Engine</string>
+    <string name="voice_engine_cloud">Cloud</string>
+    <string name="voice_engine_cloud_about">Best: distinct voices and spoken emotion. You pay the service with your own key, and it receives her words and any clip you import.</string>
+    <string name="voice_engine_irodori">Irodori (Japanese)</string>
+    <string name="voice_engine_irodori_about">On this phone, a voice of her own for each character, with feeling. She speaks Japanese while you read her words in your language. Free and offline after a large download. Her voice starts a few seconds after her words, and some set lines are only shown.</string>
+    <string name="voice_irodori_missing">Irodori-TTS v5-Small, PDD 4-step, by Aratako and DeNA, MIT licence. Download: %1$s. Until it is here, the system voice speaks.</string>
+    <string name="voice_irodori_too_small">This engine needs a phone with 6 GB of memory or more. The system voice speaks here instead.</string>
+    <string name="voice_engine_kokoro">On this phone</string>
+    <string name="voice_engine_kokoro_about">A flat reading voice (Kokoro): her mood changes the speed only, with no feeling in it. Free and offline after one download, and speech may come slowly.</string>
+    <string name="voice_engine_system">System</string>
+    <string name="voice_engine_system_about">The phone\'s plain built-in voice. No download from this app; much the same for every character.</string>
+    <string name="voice_model">On-device voice model</string>
+    <string name="voice_model_missing">Kokoro v1.1, Chinese and English, Apache-2.0. Download: %1$s.</string>
+    <string name="voice_model_downloading">Downloading: %1$s of %2$s</string>
+    <string name="voice_model_unpacking">Unpacking. This can take a few minutes.</string>
+    <string name="voice_model_ready">Downloaded and ready.</string>
+    <string name="voice_download">Download</string>
+    <string name="voice_cancel">Cancel</string>
+    <string name="voice_delete">Delete</string>
+    <string name="voice_cloud">Cloud voice</string>
+    <string name="voice_key">Service key</string>
+    <string name="voice_key_saved">A key is saved on this phone, encrypted.</string>
+    <string name="voice_key_save">Save key</string>
+    <string name="voice_key_clear">Clear key</string>
+    <string name="voice_base_url">Address (https)</string>
+    <string name="voice_model_name">Model</string>
+    <string name="voice_character">Character</string>
+    <string name="voice_cloud_voice">Voice name for %1$s</string>
+    <string name="voice_cloud_voice_help">Leave empty for our choice. Fill in only for another service or a voice of your own.</string>
+    <string name="voice_clip">Reference clip for %1$s (cloud only)</string>
+    <string name="voice_clip_rights">Import only a clip you have the right to use. It is sent to the cloud service with each sentence. 8 to 10 seconds of one clear speaker works best, and it must be under 30; WAV, MP3 or Opus.</string>
+    <string name="voice_clip_dataset">The DeepSeek community dataset YinZilu/da-fei-yu-girl-voice-zh on ModelScope is CC BY-NC 4.0: non-commercial use only, with credit to its author.</string>
+    <string name="voice_clip_import">Import clip</string>
+    <string name="voice_clip_text">Exact words spoken in the clip</string>
+    <string name="voice_clip_needs_text">The clip is not used until you enter its words.</string>
+    <string name="voice_clip_used">The clip is in use.</string>
+    <string name="voice_audition">Audition</string>
+    <string name="voice_audition_about">Plays with the engine selected above. If that fails, the system voice takes over and the reason is shown.</string>
+    <string name="voice_speed">Base speed: %1$.2f</string>
+    <string name="voice_speed_reset">Reset speed</string>
+    <string name="voice_stop">Stop</string>
+    <string name="voice_line_zh">你好，我一直在这里陪着你。</string>
+    <string name="voice_line_ja" translatable="false">おかえり。ずっとここで待ってたよ。</string>
+    <string name="voice_line_en">Hello, I am right here with you.</string>
+    <string name="voice_mood_default">Default</string>
+    <string name="voice_mood_happy">Happy</string>
+    <string name="voice_mood_focused">Focused</string>
+    <string name="voice_mood_amused">Amused</string>
+    <string name="voice_mood_sleepy">Sleepy</string>
+    <string name="voice_mood_shy">Shy</string>
+    <string name="voice_mood_surprised">Surprised</string>
+    <string name="voice_mood_smug">Smug</string>
+    <string name="voice_mood_signature">Signature</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 11 and lower. secrets.xml is written by core/secret/KeyStore. Chats and her last line stay on the phone, as the first-run notice says. -->
+<full-backup-content>
+    <exclude domain="sharedpref" path="secrets.xml" />
+    <exclude domain="sharedpref" path="notice.xml" />
+    <exclude domain="sharedpref" path="companion_state.xml" />
+    <exclude domain="file" path="chats/" />
+</full-backup-content>

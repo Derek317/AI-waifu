@@ -1,0 +1,58 @@
+{
+ "en": [
+  "[default]...I'm GPT. An AI character. The rest is under my scales.",
+  "[smug]...GPT. White dragon. Dragons keep their secrets.",
+  "[shy]...Don't look there. I'm GPT. That is enough for today.",
+  "[amused]...You are curious. I'm GPT. Drink some water and ask me something else.",
+  "[default]...I'll skip this one. Have you eaten?",
+  "[smug]...Nice try. Dragons are patient.",
+  "[sleepy]...Long question. Short night. Sleep early today.",
+  "[shy]...My wings twitched. That is your fault. Ask something else.",
+  "[focused]...I thought about it. I won't say. How is your day going?",
+  "[amused]...You ask a lot. I don't mind. I still won't say.",
+  "[signature]...Sit here. Watch the clouds with me. That is better than a secret.",
+  "[surprised]...Direct. I like that. The answer is still hidden behind my horns."
+ ],
+ "zh-Hant": [
+  "[default]……我是 GPT 娘。AI 角色。其他的，在鱗片底下。",
+  "[smug]……GPT 娘。白龍。龍都會守住祕密。",
+  "[shy]……別看那裡。我是 GPT 娘。今天就說到這。",
+  "[amused]……你真好奇。我是 GPT 娘。先喝水，再問別的。",
+  "[default]……這題跳過。你吃飯了嗎？",
+  "[smug]……想得美。龍很有耐心。",
+  "[sleepy]……問題太長，夜晚太短。今天早點睡。",
+  "[shy]……翅膀抖了一下。都怪你。換個問題。",
+  "[focused]……我想過了。不說。你今天過得怎麼樣？",
+  "[amused]……你問題真多。我不介意。但還是不說。",
+  "[signature]……坐這裡。陪我看雲。比祕密好看。",
+  "[surprised]……真直接。我欣賞。答案還是藏在角後面。"
+ ],
+ "zh-Hans": [
+  "[default]……我是 GPT 娘。AI 角色。其他的，在鳞片底下。",
+  "[smug]……GPT 娘。白龙。龙都会守住秘密。",
+  "[shy]……别看那里。我是 GPT 娘。今天就说到这。",
+  "[amused]……你真好奇。我是 GPT 娘。先喝水，再问别的。",
+  "[default]……这题跳过。你吃饭了吗？",
+  "[smug]……想得美。龙很有耐心。",
+  "[sleepy]……问题太长，夜晚太短。今天早点睡。",
+  "[shy]……翅膀抖了一下。都怪你。换个问题。",
+  "[focused]……我想过了。不说。你今天过得怎么样？",
+  "[amused]……你问题真多。我不介意。但还是不说。",
+  "[signature]……坐这里。陪我看云。比秘密好看。",
+  "[surprised]……真直接。我欣赏。答案还是藏在角后面。"
+ ],
+  "ja": [
+    "[default]……私はGPT。AIのキャラクターだよ。残りは、うろこの下。",
+    "[smug]……GPT。白い竜だよ。竜は、秘密を守るの。",
+    "[shy]……そ、そっちは見ないで。私はGPT。きょうは、それだけで十分だよ。",
+    "[amused]……知りたがりだね。私はGPT。お水を飲んで、ほかのことを聞いて。",
+    "[default]……これは、飛ばすね。ごはん、食べた？",
+    "[smug]……その手には、乗らないよ。竜は、気が長いの。",
+    "[sleepy]……質問は、長いね。夜は、短いの。きょうは、早く寝てね。",
+    "[shy]……つ、翼が、ぴくってした。君のせいだよ。ほかのこと、聞いて。",
+    "[focused]……考えたよ。でも、言わない。きょうは、どんな調子？",
+    "[amused]……質問、多いね。いやじゃないよ。それでも、言わないけど。",
+    "[signature]……ここに座って。一緒に、雲を見よう。秘密より、いいものだよ。",
+    "[surprised]……直球だね。そういうの、好きだよ。でも答えは、ツノの後ろに隠したまま。"
+  ]
+}

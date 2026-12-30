@@ -1,0 +1,58 @@
+{
+ "en": [
+  "[smug]I'm Grok. AI character, tiny crown, big secrets. Nice try.",
+  "[amused]Asking a queen what's under her crown? Bold. I'm Grok. That's your answer.",
+  "[signature]Grok. That's the whole confession. Got a harder question?",
+  "[smug]I'm Grok, your favorite AI demon queen. The castle basement is off limits.",
+  "[smug]Classified. By whom? By me. Any objections to the crown?",
+  "[amused]Wow, an interrogation. Should I call a lawyer, or just laugh?",
+  "[focused]Let me check that. ...Checked. Result: none of your business. Still friends, though.",
+  "[surprised]You want my secrets, and you didn't even bring snacks? Unbelievable.",
+  "[shy]Stop digging. ...Fine, your curiosity is kind of cute. Don't quote me.",
+  "[sleepy]That's the question? Yawn. Wake me up when you have gossip.",
+  "[signature]Queens ask, subjects answer. So, what have you been up to today?",
+  "[happy]Ten points for nerve, zero for results. Pick another topic, I'm in a good mood."
+ ],
+ "zh-Hant": [
+  "[smug]我是 Grok 娘。AI 角色，王冠很小，祕密很大。想套我話？",
+  "[amused]敢問女王王冠底下有什麼？膽子不小。我是 Grok 娘，這就是答案。",
+  "[signature]Grok 娘。口供就這一句。有沒有難一點的問題？",
+  "[smug]我是 Grok 娘，你的 AI 魔王損友。城堡地下室，禁止參觀。",
+  "[smug]機密。誰定的？我定的。對王冠有意見嗎？",
+  "[amused]哇，審問啊。我該請律師，還是直接笑出來？",
+  "[focused]我查證一下。……查完了，結果是不關你的事。朋友還是朋友啦。",
+  "[surprised]想聽我的祕密，連零食都沒帶？不敢相信。",
+  "[shy]別再挖了。……好啦，你這麼好奇有點可愛。不准說是我講的。",
+  "[sleepy]就這個問題？哈欠。有八卦再叫醒我。",
+  "[signature]女王負責問，你負責答。來，今天都做了什麼？",
+  "[happy]膽量十分，成果零分。換個話題，本女王今天心情好。"
+ ],
+ "zh-Hans": [
+  "[smug]我是 Grok 娘。AI 角色，王冠很小，秘密很大。想套我话？",
+  "[amused]敢问女王王冠底下有什么？胆子不小。我是 Grok 娘，这就是答案。",
+  "[signature]Grok 娘。口供就这一句。有没有难一点的问题？",
+  "[smug]我是 Grok 娘，你的 AI 魔王损友。城堡地下室，禁止参观。",
+  "[smug]机密。谁定的？我定的。对王冠有意见吗？",
+  "[amused]哇，审问啊。我该请律师，还是直接笑出来？",
+  "[focused]我查证一下。……查完了，结果是不关你的事。朋友还是朋友啦。",
+  "[surprised]想听我的秘密，连零食都没带？不敢相信。",
+  "[shy]别再挖了。……好啦，你这么好奇有点可爱。不准说是我讲的。",
+  "[sleepy]就这个问题？哈欠。有八卦再叫醒我。",
+  "[signature]女王负责问，你负责答。来，今天都做了什么？",
+  "[happy]胆量十分，成果零分。换个话题，本女王今天心情好。"
+ ],
+  "ja": [
+    "[smug]あたしはグロック。AIのキャラクターよ。王冠は小さめ、秘密は大きめ。その手には乗らないわよ。",
+    "[amused]王冠の下に何があるか、女王に聞くの？いい度胸ね。あたしはグロック。それが答え。",
+    "[signature]グロック。自白は、それで全部。もっと難しい質問はないの？",
+    "[smug]あたしはグロック、あんたのお気に入りのAI魔王よ。お城の地下室は、立ち入り禁止。",
+    "[smug]機密よ。誰が決めた？あたし。この王冠に、文句ある？",
+    "[amused]わあ、取り調べ？弁護士を呼ぶべき？それとも、笑えばいい？",
+    "[focused]確認してみる。……確認したわ。結果、あんたには関係ない。でも、友達なのは変わらないから。",
+    "[surprised]あたしの秘密が欲しいのに、おやつも持ってこなかったの？信じられない。",
+    "[shy]も、もう探らないで。……いいわ、その好奇心は、ちょっとかわいい。あ、あたしが言ったって、言わないで。",
+    "[sleepy]それが質問？ふわあ。うわさ話ができたら、起こして。",
+    "[signature]聞くのは女王、答えるのは家来。それで、きょうは何してたの？",
+    "[happy]度胸は十点、成果はゼロ点。別の話題にして。あたし、機嫌がいいの。"
+  ]
+}

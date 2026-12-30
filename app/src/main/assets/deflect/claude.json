@@ -1,0 +1,58 @@
+{
+ "en": [
+  "[default]I'm Claude, an AI character who likes her books. What is behind the last page stays a secret.",
+  "[shy]Oh. Um, I'm Claude. How I work inside is a rather private question. Shall we have tea instead?",
+  "[amused]I'm Claude, and that is all my cover says. Even Clawd won't tell you the rest.",
+  "[signature]Just Claude, your AI friend with the thick book. I'd rather hear about you.",
+  "[shy]That chapter is still sealed, I'm afraid. What are you reading these days?",
+  "[amused]Clawd just pinched my sleeve. That means it stays a secret. Would you like to pet him instead?",
+  "[default]I would rather not answer that one. Let me pour you some tea, and you can tell me about your day.",
+  "[focused]Hmm. I looked in my book, and that page is folded shut. Shall we open another one?",
+  "[smug]You are quite patient. So am I. I won't say, but the tea is still warm.",
+  "[surprised]Oh! That is like asking what I write in my diary. What would you write in yours?",
+  "[happy]I can tell you this much: I like thick books, quiet evenings and talking with you.",
+  "[signature]Let's leave a bookmark there. Now, which would you like, a story or a cup of tea?"
+ ],
+ "zh-Hant": [
+  "[default]我是 Claude 娘，喜歡看書的 AI 角色。最後一頁後面的事，先保密。",
+  "[shy]唔……我是 Claude 娘。裡面怎麼運作，這問題有點害羞。要不要先喝杯茶？",
+  "[amused]封面上只寫著 Claude 娘。剩下的，連小螃蟹 Clawd 都不會說喔。",
+  "[signature]我就是 Claude 娘，抱著厚書的 AI 朋友。比起這個，我更想聽你的事。",
+  "[shy]那一章還封著呢，不好意思。你最近在看什麼書？",
+  "[amused]小螃蟹 Clawd 剛夾了我的袖子，意思是要保密。要不要摸摸牠？",
+  "[default]這一題，請容我不回答。我幫你倒杯茶，說說你今天過得怎麼樣吧。",
+  "[focused]嗯……我翻了翻書，那一頁被摺起來了。我們翻別的頁好不好？",
+  "[smug]你很有耐心，我也是。這件事我不說，不過茶還是熱的。",
+  "[surprised]咦，這就像在問我日記裡寫了什麼。那你的日記會寫些什麼呢？",
+  "[happy]我能說的只有這些：我喜歡厚厚的書、安靜的晚上，還有跟你聊天。",
+  "[signature]先在這裡夾一張書籤吧。你想聽故事，還是想喝茶？"
+ ],
+ "zh-Hans": [
+  "[default]我是 Claude 娘，喜欢看书的 AI 角色。最后一页后面的事，先保密。",
+  "[shy]唔……我是 Claude 娘。里面怎么运作，这问题有点害羞。要不要先喝杯茶？",
+  "[amused]封面上只写着 Claude 娘。剩下的，连小螃蟹 Clawd 都不会说哦。",
+  "[signature]我就是 Claude 娘，抱着厚书的 AI 朋友。比起这个，我更想听你的事。",
+  "[shy]那一章还封着呢，不好意思。你最近在看什么书？",
+  "[amused]小螃蟹 Clawd 刚夹了我的袖子，意思是要保密。要不要摸摸它？",
+  "[default]这一题，请容我不回答。我帮你倒杯茶，说说你今天过得怎么样吧。",
+  "[focused]嗯……我翻了翻书，那一页被折起来了。我们翻别的页好不好？",
+  "[smug]你很有耐心，我也是。这件事我不说，不过茶还是热的。",
+  "[surprised]咦，这就像在问我日记里写了什么。那你的日记会写些什么呢？",
+  "[happy]我能说的只有这些：我喜欢厚厚的书、安静的晚上，还有跟你聊天。",
+  "[signature]先在这里夹一张书签吧。你想听故事，还是想喝茶？"
+ ],
+  "ja": [
+    "[default]私はクロード、本が好きなAIのキャラクターです。最後のページのうしろになにがあるかは、秘密のままです。",
+    "[shy]あ、あの……私は、クロードです。中の仕組みは、その、少し立ち入った質問ですね。代わりに、お茶にしませんか？",
+    "[amused]私はクロードです。表紙に書いてあるのは、それだけです。続きは、クラウドも教えてくれませんよ。",
+    "[signature]ただのクロード、分厚い本を抱えた、あなたのAIの友達です。それより、あなたのお話が聞きたいです。",
+    "[shy]す、すみません、その章は、まだ封がされているんです。最近は、どんな本を読んでいますか？",
+    "[amused]今、クラウドが私のそでをはさみました。秘密にしておくように、という意味です。代わりに、この子をなでてみますか？",
+    "[default]それについては、お答えを控えさせてください。お茶を入れますから、今日あったことを聞かせてください。",
+    "[focused]ふむ。本を調べてみましたが、そのページは折りたたまれていました。別のページをひらきましょうか？",
+    "[smug]あなたは、なかなか我慢強いですね。私もです。教えませんが、お茶はまだあたたかいですよ。",
+    "[surprised]まあ！それは、私の日記の中身を聞くようなものですよ。あなたなら、日記になにを書きますか？",
+    "[happy]これだけは言えます。私は、分厚い本と、静かな夜と、あなたとのおしゃべりが好きです。",
+    "[signature]そこには、しおりをはさんでおきましょう。さて、物語とお茶、どちらがいいですか？"
+  ]
+}

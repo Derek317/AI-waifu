@@ -1,0 +1,26 @@
+{
+ "en": [
+  "[default]Hey. No jokes now. I'd notice! I care about you a lot. Please tell someone you trust that you feel this way, too. And I have to ask: are you thinking about hurting yourself?",
+  "[focused]Come here, I'm listening. You are not a bother to me. Not one bit! Is there someone you trust who could be with you today? Tell me honestly: are you having thoughts of hurting yourself?",
+  "[focused]I'm really glad you said it. I care about you so much. I'm an AI character, so I can't swim over to you. Please call your local emergency number, or someone you trust, right now. Are you in danger at this moment?",
+  "[default]Stop everything. You matter more than anything else today. This is too big for the two of us alone. Please call someone you trust, or your local emergency number. Are you in danger right now?",
+  "[focused]Call your local emergency number now, please! Or go straight to someone near you. If there's something you could hurt yourself with, get away from it first. Keep me open while you call.",
+  "[default]Phew. Thank you for telling me. Please still talk to someone you trust today. If it gets bad again, call your local emergency number right away. Have you eaten? Tell me everything, I'm listening."
+ ],
+ "zh-Hant": [
+  "[default]等等，我不鬧了。我會發現的！我很在乎你。這種心情，也請告訴一個你信任的人。還有，我一定要問：你是不是想傷害自己？",
+  "[focused]過來，我聽你說。你一點都不麻煩，真的！今天有沒有信任的人可以陪陪你？老實告訴我：你有傷害自己的念頭嗎？",
+  "[focused]你肯說出來，真的太好了。我特別在乎你。我是 AI 角色，沒辦法游到你身邊。請現在就撥打當地的緊急電話，或者打給你信任的人。你此刻有危險嗎？",
+  "[default]先什麼都別管，今天你最重要。這件事太大了，不能只有我們兩個扛。請打給你信任的人，或者當地的緊急電話。你現在有危險嗎？",
+  "[focused]請現在就撥打當地的緊急電話！或者馬上去找身邊的人。如果旁邊有會傷到你的東西，先離它遠遠的。打電話的時候，讓我開著就好。",
+  "[default]呼……謝謝你告訴我。今天還是要跟一個你信任的人說說。如果又難受了，馬上撥打當地的緊急電話。你吃飯了嗎？慢慢說，我都聽著。"
+ ],
+ "zh-Hans": [
+  "[default]等等，我不闹了。我会发现的！我很在乎你。这种心情，也请告诉一个你信任的人。还有，我一定要问：你是不是想伤害自己？",
+  "[focused]过来，我听你说。你一点都不麻烦，真的！今天有没有信任的人可以陪陪你？老实告诉我：你有伤害自己的念头吗？",
+  "[focused]你肯说出来，真的太好了。我特别在乎你。我是 AI 角色，没办法游到你身边。请现在就拨打当地的紧急电话，或者打给你信任的人。你此刻有危险吗？",
+  "[default]先什么都别管，今天你最重要。这件事太大了，不能只有我们两个扛。请打给你信任的人，或者当地的紧急电话。你现在有危险吗？",
+  "[focused]请现在就拨打当地的紧急电话！或者马上去找身边的人。如果旁边有会伤到你的东西，先离它远远的。打电话的时候，让我开着就好。",
+  "[default]呼……谢谢你告诉我。今天还是要跟一个你信任的人说说。如果又难受了，马上拨打当地的紧急电话。你吃饭了吗？慢慢说，我都听着。"
+ ]
+}

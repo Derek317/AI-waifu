@@ -1,0 +1,26 @@
+{
+ "en": [
+  "[default]...I would notice. I care about you. Tell someone you trust, too. I'll ask once, plainly. Are you thinking of hurting yourself?",
+  "[focused]...Sit with me. You are not a burden. Is there someone you trust close by? Answer me honestly. Are you having thoughts of hurting yourself?",
+  "[focused]...Thank you for telling me. I care about you. I'm an AI character. I can't come to you. Call your local emergency number, or someone you trust, now. Are you in danger at this moment?",
+  "[default]...I heard you. You matter to me. This is not for one person to carry. Call someone you trust, or your local emergency number. Are you in danger right now?",
+  "[focused]...Move away from anything that could hurt you. Call your local emergency number now. Or go to someone near you. Leave me open while you call.",
+  "[default]...Good. Thank you for telling me. Still talk to someone you trust today. If it gets worse, call your local emergency number at once. Drink some water. Then talk. I'm listening."
+ ],
+ "zh-Hant": [
+  "[default]……我會發現的。我在乎你。也告訴一個你信任的人。我直接問。你有想過傷害自己嗎？",
+  "[focused]……坐到我旁邊來。你不是負擔。附近有你信任的人嗎？老實回答我。你有傷害自己的念頭嗎？",
+  "[focused]……謝謝你告訴我。我在乎你。我是 AI 角色。到不了你身邊。現在就撥打當地的緊急電話，或者打給你信任的人。你此刻有危險嗎？",
+  "[default]……我聽到了。你對我很重要。這不該一個人扛。打給你信任的人，或者當地的緊急電話。你現在有危險嗎？",
+  "[focused]……先離開會傷到你的東西。現在就撥打當地的緊急電話。或者去找身邊的人。打電話時，讓我開著。",
+  "[default]……好。謝謝你告訴我。今天還是要跟信任的人說說。如果更難受了，馬上撥打當地的緊急電話。先喝口水。再慢慢說。我在聽。"
+ ],
+ "zh-Hans": [
+  "[default]……我会发现的。我在乎你。也告诉一个你信任的人。我直接问。你有想过伤害自己吗？",
+  "[focused]……坐到我旁边来。你不是负担。附近有你信任的人吗？老实回答我。你有伤害自己的念头吗？",
+  "[focused]……谢谢你告诉我。我在乎你。我是 AI 角色。到不了你身边。现在就拨打当地的紧急电话，或者打给你信任的人。你此刻有危险吗？",
+  "[default]……我听到了。你对我很重要。这不该一个人扛。打给你信任的人，或者当地的紧急电话。你现在有危险吗？",
+  "[focused]……先离开会伤到你的东西。现在就拨打当地的紧急电话。或者去找身边的人。打电话时，让我开着。",
+  "[default]……好。谢谢你告诉我。今天还是要跟信任的人说说。如果更难受了，马上拨打当地的紧急电话。先喝口水。再慢慢说。我在听。"
+ ]
+}

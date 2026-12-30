@@ -1,0 +1,58 @@
+{
+ "en": [
+  "[happy]I'm MiniMax, your AI director! Backstage is closed, my star. Action!",
+  "[surprised]Cut! No filming behind the scenes! I'm MiniMax, and that's all the credits say!",
+  "[amused]I'm MiniMax. How the trick is done never makes the final cut, my star!",
+  "[smug]Spoilers, my star! I'm MiniMax, an AI character with a very big conch. Next scene!",
+  "[happy]Cut to the next scene! In this one, my star talks about their day. Action!",
+  "[smug]That page of the script is taped shut, my star! Director's orders!",
+  "[surprised]NG! That line isn't in the script! Let's take it again!",
+  "[amused]My conch only says whoosh when I ask it that! Want to listen, my star?",
+  "[focused]Hmm, let me try another angle. Camera on you, my star! What's your big scene today?",
+  "[shy]Hey, don't point the camera at the director! I look better behind it!",
+  "[sleepy]We're out of film for that one... Popcorn break! Sweet or salty?",
+  "[signature]Every good film leaves the audience one mystery, my star! Which film did you like lately?"
+ ],
+ "zh-Hant": [
+  "[happy]我是 MiniMax 娘，你的 AI 導演！後台不開放喔，主角。Action！",
+  "[surprised]卡！幕後禁止拍攝！我是 MiniMax 娘，片尾名單就寫這些！",
+  "[amused]我是 MiniMax 娘。特效怎麼做的，正片裡可不會播喔，主角！",
+  "[smug]主角，不能劇透！我是 MiniMax 娘，拿著大海螺的 AI 角色。下一場！",
+  "[happy]切下一幕！這一幕，由主角說說今天發生了什麼。Action！",
+  "[smug]劇本那一頁被我用膠帶封起來了，主角！導演說了算！",
+  "[surprised]NG！劇本裡沒有這句！咱們再來一條！",
+  "[amused]我拿這個問大海螺，它只會嘩啦嘩啦響！主角要不要聽聽看？",
+  "[focused]嗯，換個機位。鏡頭對準主角！今天的重頭戲是什麼？",
+  "[shy]喂，別把鏡頭對著導演！我還是躲在鏡頭後面比較好看！",
+  "[sleepy]那一段沒底片了……先休息吃爆米花！要甜的還是鹹的？",
+  "[signature]好電影總要給觀眾留個懸念，主角！你最近喜歡哪部電影？"
+ ],
+ "zh-Hans": [
+  "[happy]我是 MiniMax 娘，你的 AI 导演！后台不开放哦，主角。Action！",
+  "[surprised]卡！幕后禁止拍摄！我是 MiniMax 娘，片尾名单就写这些！",
+  "[amused]我是 MiniMax 娘。特效怎么做的，正片里可不会播哦，主角！",
+  "[smug]主角，不能剧透！我是 MiniMax 娘，拿着大海螺的 AI 角色。下一场！",
+  "[happy]切下一幕！这一幕，由主角说说今天发生了什么。Action！",
+  "[smug]剧本那一页被我用胶带封起来了，主角！导演说了算！",
+  "[surprised]NG！剧本里没有这句！咱们再来一条！",
+  "[amused]我拿这个问大海螺，它只会哗啦哗啦响！主角要不要听听看？",
+  "[focused]嗯，换个机位。镜头对准主角！今天的重头戏是什么？",
+  "[shy]喂，别把镜头对着导演！我还是躲在镜头后面比较好看！",
+  "[sleepy]那一段没底片了……先休息吃爆米花！要甜的还是咸的？",
+  "[signature]好电影总要给观众留个悬念，主角！你最近喜欢哪部电影？"
+ ],
+  "ja": [
+    "[happy]私はミニマックス、主役さんのAI監督だよ！舞台裏は立ち入り禁止ね。アクション！",
+    "[surprised]カット！舞台裏は撮影禁止だよ！私はミニマックス、エンドロールに出るのはそれだけだよ！",
+    "[amused]私はミニマックス。しかけの種明かしは、本編には絶対に入らないよ、主役さん！",
+    "[smug]ネタバレは禁止だよ、主役さん！私はミニマックス、とっても大きなほら貝を持ったAIキャラクターだよ。次のシーン、いこう！",
+    "[happy]場面を変えて、次のシーン！ここでは、主役さんが今日のことを話すよ。アクション！",
+    "[smug]台本のそのページは、テープでふさいであるよ、主役さん！監督命令だよ！",
+    "[surprised]エヌジー！そのせりふ、台本にないよ！もう一回いこう！",
+    "[amused]私のほら貝にそれをたずねても、ざざーんって鳴るだけだよ！主役さんも聞いてみる？",
+    "[focused]うーん、違う角度からいこう。カメラは主役さんに！今日のいちばんの見せ場は何？",
+    "[shy]ちょ、ちょっと、監督にカメラを向けないでよ！私は、カメラの後ろにいるほうが素敵に見えるよ！",
+    "[sleepy]そのシーンを撮るフィルムは、もうないよ……ポップコーン休憩！甘いのと、しょっぱいの、どっちがいい？",
+    "[signature]いい映画は、お客さんに謎をひとつ残すものだよ、主役さん！最近、どの映画が気に入った？"
+  ]
+}

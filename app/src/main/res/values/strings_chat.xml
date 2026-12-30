@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_provider_on_device">On this phone</string>
+    <string name="chat_provider_on_device_note">Private and free. Works offline after one large download.</string>
+    <string name="chat_provider_deepseek">DeepSeek, with your own key</string>
+    <string name="chat_provider_deepseek_note">What you write, the chat history, what she remembers about you and her replies go through DeepSeek\'s servers, and DeepSeek bills your account.</string>
+    <string name="chat_provider_chatgpt">ChatGPT, with your Go, Plus, Pro or Business plan</string>
+    <string name="chat_provider_chatgpt_note">Not tested with a real account yet, so it may not work. What you write, the chat history, what she remembers about you and her replies go through OpenAI\'s servers. It uses up your plan\'s own allowance.</string>
+    <string name="chat_provider_claude">Claude, with your own API key</string>
+    <string name="chat_provider_claude_note">Not tested with a real account yet, so it may not work. What you write, the chat history, what she remembers about you and her replies go through Anthropic\'s servers, and Anthropic bills your account. A Claude subscription cannot be used here, and Anthropic does not offer this in every country or region.</string>
+    <string name="chat_cloud_safety">If you write that you want to hurt yourself or disappear, she answers from this phone, and that part of the talk is not sent. She does not recognise every such message.</string>
+    <string name="chat_deepseek_get_key">Get a key from DeepSeek</string>
+    <string name="chat_claude_get_key">Get a key from Anthropic</string>
+    <string name="chat_claude_key_label">Claude API key</string>
+    <string name="chatgpt_about">You sign in on OpenAI\'s own page, and this app never sees your password. It receives your name, email address and picture; it keeps only the email address, encrypted on this phone, to show which account is in use. It cannot see your ChatGPT chats. This app has no servers: your messages go straight to OpenAI, under your agreement with OpenAI. You must be old enough to use ChatGPT where you live.\n\nThis feature is free. The app is not made or endorsed by OpenAI.</string>
+    <string name="chatgpt_privacy">OpenAI\'s privacy policy</string>
+    <string name="chatgpt_continue">Continue with ChatGPT</string>
+    <string name="chatgpt_another">Use another account</string>
+    <string name="chatgpt_waiting">Finish the sign-in in the browser, then come back here.</string>
+    <string name="chatgpt_working">One moment…</string>
+    <string name="chatgpt_no_browser">No browser was found on this phone.</string>
+    <string name="chatgpt_account">Signed in: %1$s</string>
+    <string name="chatgpt_account_unknown">Signed in with ChatGPT</string>
+    <string name="chatgpt_no_plan">You signed in but did not allow the use of your plan, so she cannot answer yet. Continue with ChatGPT to allow it.</string>
+    <string name="chatgpt_using">Using ChatGPT plan</string>
+    <string name="chatgpt_usage">Manage usage</string>
+    <string name="chatgpt_sign_out">Sign out</string>
+    <string name="chatgpt_models">Model</string>
+    <string name="chatgpt_models_retry">Try again</string>
+    <string name="chatgpt_first_title">You\'re using your ChatGPT plan</string>
+    <string name="chatgpt_first_text">Every message to her uses your ChatGPT plan. So does the note she writes about you: about once in 20 messages she sends the older half of the chat again, by herself, to pick out what to remember.\n\nSee and limit the usage in your ChatGPT settings.</string>
+    <string name="chatgpt_first_ok">Got it</string>
+    <string name="chat_provider_fake" translatable="false">Fake replies (debug builds only)</string>
+    <string name="chat_model_details">%1$s download · licence %2$s · needs %3$d GB of memory</string>
+    <string name="chat_model_too_big">This phone has less memory than this model needs. It may be very slow or fail to start.</string>
+    <string name="chat_model_progress">%1$s of %2$s</string>
+    <string name="download_keep_open">Keep this screen open until the download is done. The phone will not go to sleep meanwhile.</string>
+    <string name="chat_model_checking">Checking the file…</string>
+    <string name="chat_model_download">Download</string>
+    <string name="chat_model_pause">Pause</string>
+    <string name="chat_model_resume">Resume</string>
+    <string name="chat_model_delete">Delete</string>
+    <string name="chat_model_delete_title">Delete %1$s?</string>
+    <string name="chat_model_delete_text">You will have to download it again to use it.</string>
+    <string name="chat_cancel">Cancel</string>
+    <string name="chat_key_saved">Saved key: %1$s</string>
+    <string name="chat_key_label">DeepSeek API key</string>
+    <string name="chat_key_clear">Clear key</string>
+    <string name="chat_url_label">Address</string>
+    <string name="chat_url_error">Enter an address that starts with https://</string>
+    <string name="chat_model_label">Model name</string>
+    <string name="chat_save">Save</string>
+</resources>

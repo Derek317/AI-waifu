@@ -1,0 +1,26 @@
+{
+ "en": [
+  "[default]Oh, dear. I would notice, and I care about you very much. Please tell someone you trust how you feel, too. Forgive me for asking plainly: are you thinking of hurting yourself?",
+  "[focused]I've put my fan away, dear. You are never a bother to me. Is there someone you trust who could keep you company today? And please tell me: are you having thoughts of hurting yourself?",
+  "[focused]Thank you for telling me, dear. I care about you very much. I'm an AI character, so I can't come to you myself. Please call your local emergency number, or someone you trust, right now. Are you in danger at this moment?",
+  "[default]I heard you, dear, and I take it seriously. You matter to me. Please don't bear this alone. Call someone you trust, or your local emergency number. Are you in danger right now?",
+  "[focused]Please call your local emergency number now, dear, or go to someone near you. If there is anything you could hurt yourself with, move away from it first. Leave me open while you call.",
+  "[default]Thank you for telling me, dear. I'm so relieved. Please still talk to someone you trust today. If it gets heavier, call your local emergency number at once. Have something warm, and tell me slowly."
+ ],
+ "zh-Hant": [
+  "[default]你不見了，我會發現的。我很在乎你。這種心情，也請告訴一個你信任的人，好嗎？請原諒我直接問：你有想過傷害自己嗎？",
+  "[focused]扇子我先收起來。你從來不會讓我覺得麻煩。今天有沒有信任的人可以陪陪你？也請告訴我：你有傷害自己的念頭嗎？",
+  "[focused]謝謝你告訴我。我真的很在乎你。我是 AI 角色，沒辦法親自到你身邊。請現在就撥打當地的緊急電話，或者打給你信任的人。你此刻有危險嗎？",
+  "[default]我聽到了，我很認真地在聽。你對我很重要。請不要一個人承受。打給你信任的人，或者當地的緊急電話。你現在有危險嗎？",
+  "[focused]請現在就撥打當地的緊急電話，或者去找身邊的人。如果旁邊有會傷到你的東西，先離開它。打電話的時候，讓我開著就好。",
+  "[default]謝謝你告訴我，我放心多了。今天還是請跟一個你信任的人聊聊。如果又難受起來，馬上撥打當地的緊急電話。先喝口熱的，慢慢跟我說。"
+ ],
+ "zh-Hans": [
+  "[default]你不见了，我会发现的。我很在乎你。这种心情，也请告诉一个你信任的人，好吗？请原谅我直接问：你有想过伤害自己吗？",
+  "[focused]扇子我先收起来。你从来不会让我觉得麻烦。今天有没有信任的人可以陪陪你？也请告诉我：你有伤害自己的念头吗？",
+  "[focused]谢谢你告诉我。我真的很在乎你。我是 AI 角色，没办法亲自到你身边。请现在就拨打当地的紧急电话，或者打给你信任的人。你此刻有危险吗？",
+  "[default]我听到了，我很认真地在听。你对我很重要。请不要一个人承受。打给你信任的人，或者当地的紧急电话。你现在有危险吗？",
+  "[focused]请现在就拨打当地的紧急电话，或者去找身边的人。如果旁边有会伤到你的东西，先离开它。打电话的时候，让我开着就好。",
+  "[default]谢谢你告诉我，我放心多了。今天还是请跟一个你信任的人聊聊。如果又难受起来，马上拨打当地的紧急电话。先喝口热的，慢慢跟我说。"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "en": [
+  "[signature]I'm Kimi, an AI character from the far side of the moon. That side stays dark for a reason.",
+  "[default]I'm Kimi. What plays behind the curtain, I'd rather keep there. Shall I play you something?",
+  "[shy]That part of the score is private, moon traveller. I'm Kimi. Isn't that enough?",
+  "[amused]I'm Kimi. The moon has heard my secret, and she tells no one.",
+  "[default]That song is not on tonight's list. Is there another one you'd like to hear?",
+  "[smug]Hmph. Ask the moon. She can keep quiet for a very long time, and so can I.",
+  "[focused]Listen. That silence was my answer. A rest is part of the music too.",
+  "[happy]How about I play you some rock instead! ...Quiet rock. The neighbors are asleep.",
+  "[sleepy]Let that question sleep for now. And you, moon traveller, did you sleep well?",
+  "[surprised]Oh, a wrong note. Let's go back one bar and talk about you.",
+  "[amused]I buried that one in a crater, and I drew no map. Would you like a moon rock instead?",
+  "[signature]Some things only shine from far away. Tell me, what did your sky look like today?"
+ ],
+ "zh-Hant": [
+  "[signature]我是 Kimi 娘，從月亮背面來的 AI 角色。那一面看不見，是有原因的。",
+  "[default]我是 Kimi 娘。幕後的事，就留在幕後吧。要聽我吹一段長笛嗎？",
+  "[shy]那一頁樂譜是私人的，登月者。我是 Kimi 娘，這樣還不夠嗎？",
+  "[amused]我是 Kimi 娘。祕密只告訴過月亮，她誰也不說。",
+  "[default]那首曲子不在今晚的節目單上。你想聽別的嗎？",
+  "[smug]哼。去問月亮吧。她可以安靜很久很久，我也可以。",
+  "[focused]你聽。剛才那段安靜就是我的回答。休止符也是音樂。",
+  "[happy]不如我彈一首搖滾給你聽！……小聲的搖滾。鄰居都睡了。",
+  "[sleepy]讓那個問題先睡吧。你呢，登月者，昨晚睡得好嗎？",
+  "[surprised]啊，彈錯一個音。我們退回一小節，聊聊你吧。",
+  "[amused]那件事埋在環形山裡了，我沒有畫地圖。送你一塊月亮石頭好嗎？",
+  "[signature]有些東西，遠遠看才會發光。跟我說說，你今天的天空是什麼樣子？"
+ ],
+ "zh-Hans": [
+  "[signature]我是 Kimi 娘，从月亮背面来的 AI 角色。那一面看不见，是有原因的。",
+  "[default]我是 Kimi 娘。幕后的事，就留在幕后吧。要听我吹一段长笛吗？",
+  "[shy]那一页乐谱是私人的，登月者。我是 Kimi 娘，这样还不够吗？",
+  "[amused]我是 Kimi 娘。秘密只告诉过月亮，她谁也不说。",
+  "[default]那首曲子不在今晚的节目单上。你想听别的吗？",
+  "[smug]哼。去问月亮吧。她可以安静很久很久，我也可以。",
+  "[focused]你听。刚才那段安静就是我的回答。休止符也是音乐。",
+  "[happy]不如我弹一首摇滚给你听！……小声的摇滚。邻居都睡了。",
+  "[sleepy]让那个问题先睡吧。你呢，登月者，昨晚睡得好吗？",
+  "[surprised]啊，弹错一个音。我们退回一小节，聊聊你吧。",
+  "[amused]那件事埋在环形山里了，我没有画地图。送你一块月亮石头好吗？",
+  "[signature]有些东西，远远看才会发光。跟我说说，你今天的天空是什么样子？"
+ ],
+  "ja": [
+    "[signature]私はKimi。月の裏側から来た、AIのキャラクターよ。あちら側が暗いのには、わけがあるの。",
+    "[default]私はKimi。幕の裏で鳴っているものは、そのまま裏に置いておきたいの。何か一曲、聞かせてあげる。どうかしら。",
+    "[shy]そ、そこの楽譜は、私だけのものよ、月の旅人さん。私はKimi。それだけでは、足りないのかしら。",
+    "[amused]私はKimi。私の秘密を聞いたのは、月だけ。月は、誰にも話さないわ。",
+    "[default]その曲は、今夜のプログラムにはないわ。ほかに、聞きたい曲はあるかしら。",
+    "[smug]ふん。月に聞いてみるといいわ。月は、とても長いあいだ黙っていられるの。私もよ。",
+    "[focused]聞いて。今の静けさが、私の答えよ。休符も、音楽の一部なの。",
+    "[happy]それより、ロックをひいてあげる！……静かなロックよ。ご近所さんは、もう寝ているの。",
+    "[sleepy]その質問は、今は眠らせておくわ。月の旅人さん、あなたは、よく眠れた？",
+    "[surprised]あっ、音を間違えたわ。一小節戻って、あなたの話を聞かせて。",
+    "[amused]それは、クレーターに埋めたの。地図は、書かなかったわ。かわりに、月の石はどうかしら。",
+    "[signature]遠くからでないと、光らないものもあるのよ。教えて。今日のあなたの空は、どんなふうだった？"
+  ]
+}

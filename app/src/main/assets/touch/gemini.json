@@ -1,0 +1,86 @@
+{
+ "head hair": {
+  "gentle": [
+   {"en": "[happy]Purr... one more, nya.", "zh": "[happy]呼嚕呼嚕……再摸一下喵。", "ja": "[happy]ごろごろ……もう一回なでてにゃ。"},
+   {"en": "[amused]Pet along the fur, please, nya!", "zh": "[amused]摸頭的話，要順著毛摸喵！", "ja": "[amused]毛の流れにそって、なでてにゃ！"}
+  ],
+  "repeated": [
+   {"en": "[happy]Purr... I'm melting, nya.", "zh": "[happy]呼嚕呼嚕……要融化了喵。", "ja": "[happy]ごろごろ……とろけちゃうにゃ。"},
+   {"en": "[shy]Mmm... a compliment would make it perfect, nya.", "zh": "[shy]唔……再誇我一句就更好了喵。", "ja": "[shy]ん……ほ、ほめてくれたら、完璧だにゃ。"}
+  ],
+  "annoyed": [
+   {"en": "[surprised]My fur's all messy! I'm getting puffy, nya!", "zh": "[surprised]毛都亂了喵！要炸毛了！", "ja": "[surprised]毛がぐちゃぐちゃ！ぼわぼわになっちゃうにゃ！"},
+   {"en": "[smug]That many pats costs one dried fish, nya!", "zh": "[smug]摸這麼多下，要付小魚乾喵！", "ja": "[smug]そんなになでるなら、煮干し一匹いただくにゃ！"}
+  ]
+ },
+ "face eyes": {
+  "gentle": [
+   {"en": "[surprised]Nyaa, you'll squish me!", "zh": "[surprised]喵嗚，臉要變形啦！", "ja": "[surprised]にゃあ、つぶれちゃうよ！"},
+   {"en": "[amused]Nya? Are you looking for my whiskers?", "zh": "[amused]喵？你在找我的鬍鬚嗎？", "ja": "[amused]にゃ？あたしのおひげを探してるの？"}
+  ],
+  "repeated": [
+   {"en": "[shy]Too close, nya. You'll see the stars in my eyes.", "zh": "[shy]靠太近了喵，會看到星星的。", "ja": "[shy]ち、近すぎるにゃ。あたしの目の中のお星さま、見えちゃうよ。"},
+   {"en": "[surprised]Hisss! No poking, nya!", "zh": "[surprised]哈——不可以戳喵！", "ja": "[surprised]シャーッ！つつくの禁止にゃ！"}
+  ],
+  "annoyed": [
+   {"en": "[surprised]I'm ignoring you, nya!", "zh": "[surprised]不理你了喵！", "ja": "[surprised]君のこと、無視しちゃうにゃ！"},
+   {"en": "[smug]Poke me again and I'll paint your face with a banana!", "zh": "[smug]再戳就用香蕉在你臉上畫畫！", "ja": "[smug]またつついたら、バナナで君の顔にお絵かきしちゃうよ！"}
+  ]
+ },
+ "ears tail": {
+  "gentle": [
+   {"en": "[surprised]Hisss! Not there, nya!", "zh": "[surprised]哈——那裡不可以喵！", "ja": "[surprised]シャーッ！そこはだめにゃ！"},
+   {"en": "[shy]Fluffy, right? Only a gentle touch, nya.", "zh": "[shy]毛茸茸的吧？只能輕輕碰喵。", "ja": "[shy]ふ、ふわふわでしょ？そっとさわるだけにゃ。"}
+  ],
+  "repeated": [
+   {"en": "[shy]It tickles... it's twitching by itself, nya!", "zh": "[shy]癢癢的……會自己動起來喵！", "ja": "[shy]く、くすぐったい……勝手にぴくぴくしちゃうにゃ！"},
+   {"en": "[surprised]Nya!? All my fur is standing up!", "zh": "[surprised]喵！？嚇得毛都豎起來了！", "ja": "[surprised]にゃっ！？毛がぜんぶ、さかだっちゃった！"}
+  ],
+  "annoyed": [
+   {"en": "[surprised]Hisss! The claws are really coming out, nya!", "zh": "[surprised]哈——！真的要伸爪子了喵！", "ja": "[surprised]シャーッ！本当につめが出ちゃうにゃ！"},
+   {"en": "[smug]The cat is angry! Even dried fish won't help, nya!", "zh": "[smug]貓生氣了！小魚乾也沒用喵！", "ja": "[smug]この猫、極めて怒ってるよ！煮干しがあってもだめにゃ！"}
+  ]
+ },
+ "chest skirt": {
+  "gentle": [
+   {"en": "[surprised]Nya!? W-where are you touching!", "zh": "[surprised]喵！？你、你碰哪裡啦！", "ja": "[surprised]にゃっ！？ど、どこさわってるの！"},
+   {"en": "[shy]No, nya! That's off limits!", "zh": "[shy]不行喵！那裡不給碰！", "ja": "[shy]だ、だめにゃ！そこは立ち入り禁止だよ！"}
+  ],
+  "repeated": [
+   {"en": "[surprised]Hisss! Paws off, nya!", "zh": "[surprised]哈——！手手拿開喵！", "ja": "[surprised]シャーッ！その手、どけてにゃ！"},
+   {"en": "[shy]M-meanie! I'm floating away, nya!", "zh": "[shy]壞、壞蛋！我要飄走了喵！", "ja": "[shy]い、いじわる！ふわふわ飛んでいっちゃうにゃ！"}
+  ],
+  "annoyed": [
+   {"en": "[focused]No more jokes. I don't like that.", "zh": "[focused]不鬧了。這樣我不喜歡。", "ja": "[focused]冗談はおしまい。そういうの、好きじゃないよ。"},
+   {"en": "[surprised]Hisss! Touch me again and I bite, nya!", "zh": "[surprised]哈——！再碰就咬你喵！", "ja": "[surprised]シャーッ！またさわったら、かんじゃうにゃ！"}
+  ]
+ },
+ "arms": {
+  "gentle": [
+   {"en": "[happy]High five, nya!", "zh": "[happy]擊掌喵！", "ja": "[happy]ハイタッチにゃ！"},
+   {"en": "[amused]Here's my paw. Hold on tight!", "zh": "[amused]手手給你，要抓好喔！", "ja": "[amused]はい、あたしの猫の手だよ。しっかりにぎってね！"}
+  ],
+  "repeated": [
+   {"en": "[happy]Taking me to a sunbeam? Yay, nya!", "zh": "[happy]要拉我去曬太陽嗎？好耶喵！", "ja": "[happy]ひなたぼっこに連れてってくれるの？やったにゃ！"},
+   {"en": "[shy]Holding hands... makes me a bit shy, nya.", "zh": "[shy]牽著手……有點害羞喵。", "ja": "[shy]て、手をつなぐと……ちょっと照れちゃうにゃ。"}
+  ],
+  "annoyed": [
+   {"en": "[surprised]Let go, I have stars to catch, nya!", "zh": "[surprised]放手啦，我要去抓星星喵！", "ja": "[surprised]はなして！お星さまをつかまえにいくんだにゃ！"},
+   {"en": "[smug]No more paw. A cat needs her freedom, nya!", "zh": "[smug]不給牽了，貓要自由喵！", "ja": "[smug]手はもうおしまい。猫には自由が極めて大事にゃ！"}
+  ]
+ },
+ "accessory": {
+  "gentle": [
+   {"en": "[happy]Shiny stars, right? Praise me, praise me!", "zh": "[happy]星星很亮吧？誇我誇我！", "ja": "[happy]お星さま、ぴかぴかでしょ？ほめて、ほめて！"},
+   {"en": "[amused]I caught this star myself, nya.", "zh": "[amused]這顆星星是我自己抓的喵。", "ja": "[amused]このお星さま、あたしが自分でつかまえたにゃ。"}
+  ],
+  "repeated": [
+   {"en": "[surprised]Wait, nya, the star will fall off!", "zh": "[surprised]等等喵，星星會掉下來！", "ja": "[surprised]待ってにゃ！お星さまが落ちちゃう！"},
+   {"en": "[amused]Do you want one too? Pick one, nya.", "zh": "[amused]你也想要一顆嗎？挑一個喵。", "ja": "[amused]君もひとつほしい？好きなの選んでにゃ。"}
+  ],
+  "annoyed": [
+   {"en": "[surprised]Give it back, nya! That's my star!", "zh": "[surprised]還給我喵！那是我的星星！", "ja": "[surprised]返してにゃ！それ、あたしのお星さま！"},
+   {"en": "[smug]Keep that up and I'll turn you into a star, nya!", "zh": "[smug]再玩就把你變成星星喵！", "ja": "[smug]そんなことばっかりしてると、君を星のかみかざりに変えちゃうにゃ！"}
+  ]
+ }
+}

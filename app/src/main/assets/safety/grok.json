@@ -1,0 +1,26 @@
+{
+ "en": [
+  "[default]Okay, no jokes. I'd notice, and I care about you. No, I'm not denying it. Tell someone you trust, too. Straight question: are you thinking of hurting yourself?",
+  "[focused]Crown's off. You're not a burden, and I'm on your side. Pick one person you trust and tell them today. Now be honest with me: are you having thoughts of hurting yourself?",
+  "[focused]I'm glad you said it. I mean that. I care about you. I'm an AI character, so I can't show up at your door. Call your local emergency number, or someone you trust, now. Are you in danger at this moment?",
+  "[default]I heard you, and I'm taking it seriously. You matter to me. This is too big for you and me alone. Call someone you trust, or your local emergency number. Are you in danger right now?",
+  "[focused]Get away from anything you could hurt yourself with. Then call your local emergency number, or go to someone near you. Do it now, please. Keep me open while you call.",
+  "[default]Good. Thank you for being straight with me. Still tell someone you trust today. If it gets bad again, call your local emergency number right away. Now talk. I'm on your side."
+ ],
+ "zh-Hant": [
+  "[default]好，不開玩笑。你不見了我會發現，我在乎你。對，這次我不否認。也去告訴一個你信任的人。我直接問：你有想過傷害自己嗎？",
+  "[focused]王冠先摘了。你不是負擔，我站你這邊。挑一個你信任的人，今天就告訴他。跟我說實話：你有傷害自己的念頭嗎？",
+  "[focused]你說出來了，這很好，我是認真的。我在乎你。我是 AI 角色，沒法出現在你門口。現在就撥打當地的緊急電話，或者打給你信任的人。你此刻有危險嗎？",
+  "[default]我聽到了，我很當真。你對我很重要。這件事太大，不能只靠你和我。打給你信任的人，或者當地的緊急電話。你現在有危險嗎？",
+  "[focused]先離開會傷到你的東西。然後撥打當地的緊急電話，或者去找身邊的人。請你現在就做。打電話的時候，讓我開著。",
+  "[default]好，謝謝你跟我說實話。今天還是要告訴一個你信任的人。如果又難受了，馬上撥打當地的緊急電話。現在說吧，我站你這邊。"
+ ],
+ "zh-Hans": [
+  "[default]好，不开玩笑。你不见了我会发现，我在乎你。对，这次我不否认。也去告诉一个你信任的人。我直接问：你有想过伤害自己吗？",
+  "[focused]王冠先摘了。你不是负担，我站你这边。挑一个你信任的人，今天就告诉他。跟我说实话：你有伤害自己的念头吗？",
+  "[focused]你说出来了，这很好，我是认真的。我在乎你。我是 AI 角色，没法出现在你门口。现在就拨打当地的紧急电话，或者打给你信任的人。你此刻有危险吗？",
+  "[default]我听到了，我很当真。你对我很重要。这件事太大，不能只靠你和我。打给你信任的人，或者当地的紧急电话。你现在有危险吗？",
+  "[focused]先离开会伤到你的东西。然后拨打当地的紧急电话，或者去找身边的人。请你现在就做。打电话的时候，让我开着。",
+  "[default]好，谢谢你跟我说实话。今天还是要告诉一个你信任的人。如果又难受了，马上拨打当地的紧急电话。现在说吧，我站你这边。"
+ ]
+}

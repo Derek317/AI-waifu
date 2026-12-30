@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_input">Message</string>
+    <string name="chat_send">Send</string>
+    <string name="chat_stop">Stop</string>
+    <string name="chat_mute">Turn her voice off</string>
+    <string name="chat_unmute">Turn her voice on</string>
+    <string name="chat_voice_problem">Voice: %1$s</string>
+    <string name="chat_empty">Say hello to %1$s.</string>
+    <string name="chat_reply_failed">Something went wrong and no reply came. Please try again.</string>
+    <string name="stage_failed">She could not be drawn. Tap to try again.</string>
+    <string name="chat_setup_title">Give her something to think with</string>
+    <string name="chat_setup_text">Download a chat model that runs on this phone, or use your ChatGPT plan or your own DeepSeek or Claude key.</string>
+    <string name="chat_setup_button">Choose a chat model</string>
+
+    <string name="notice_title">Before you start</string>
+    <string name="notice_text">She is an AI character, not a person, and what she says can be wrong.\n\nWith a chat model on this phone, your conversation stays on this phone. If you use a service with your own key or account, for chat or for her voice, the text is sent to that service.\n\nThis app is a non-commercial fan work. It is not connected with DeepSeek, OpenAI, Anthropic or any other AI company.</string>
+    <string name="notice_ok">I understand</string>
+
+    <string name="character_bundled">Included</string>
+    <string name="character_downloaded">Downloaded</string>
+    <string name="character_missing">Download, %1$s</string>
+    <string name="character_progress">%1$s of %2$s</string>
+    <string name="character_current">Chatting now</string>
+    <string name="character_download_title">Download %1$s?</string>
+    <string name="character_terms">For personal, non-commercial use only. Art © the original artists. It is downloaded directly from the artists\' repositories, %1$s.</string>
+    <string name="character_licence">Licence: %1$s</string>
+    <string name="character_licence_link">Read licence %1$d</string>
+    <string name="character_download">Download</string>
+    <string name="character_cancel">Cancel</string>
+    <string name="character_delete">Delete</string>
+    <string name="character_delete_title">Delete %1$s?</string>
+    <string name="character_delete_text">Her pictures are removed from this phone. Your conversation with her is kept.</string>
+
+    <string name="settings_pet">Corner pet</string>
+    <string name="settings_pet_about">A small version of her stays on screen while you use other apps.</string>
+    <string name="settings_pet_no_permission">Android does not allow this app to display over other apps yet, so the pet cannot appear.</string>
+    <string name="settings_pet_permission_title">Display over other apps</string>
+    <string name="settings_pet_permission_text">To float over other apps, she needs Android\'s \"Display over other apps\" permission. On the next screen, allow it for AI 娘. She is only drawn on top: she cannot read what is on your screen.</string>
+    <string name="settings_pet_permission_button">Open the permission screen</string>
+    <string name="settings_language">Reply language</string>
+    <string name="settings_language_auto">Same as my message</string>
+    <string name="settings_language_en" translatable="false">English</string>
+    <string name="settings_language_hant" translatable="false">繁體中文</string>
+    <string name="settings_language_hans" translatable="false">简体中文</string>
+    <string name="settings_clear">Clear conversation</string>
+    <string name="settings_clear_title">Clear this conversation?</string>
+    <string name="settings_clear_text">Everything you and %1$s have said is deleted, and so is what she remembers about you. This cannot be undone.</string>
+    <string name="settings_clear_button">Clear</string>
+
+    <string name="memory_about">What %1$s has noted about you from your older messages. Correct, add or remove anything, then save. Put a semicolon between facts. This changes only her memory, never her character.</string>
+    <string name="memory_empty">She has noted nothing yet. She does so after about 20 messages from you, or you can write something here now.</string>
+    <string name="memory_forbidden">She cannot keep this. Write facts about yourself here, not orders for her, and nothing about the AI model behind her.</string>
+    <string name="memory_full">Memory: %1$d%% full</string>
+    <string name="memory_too_full">Too much for her to remember. Shorten something to save.</string>
+    <string name="memory_drops">When it is full, she forgets the oldest facts to make room for new ones, but never your name.</string>
+    <string name="memory_save">Save</string>
+    <string name="memory_saved">Saved</string>
+    <string-array name="memory_fields">
+        <item>Your name</item>
+        <item>Family and friends</item>
+        <item>Pets</item>
+        <item>Work and study</item>
+        <item>Home</item>
+        <item>Likes and hobbies</item>
+        <item>Dislikes and fears</item>
+        <item>Health</item>
+        <item>Plans and dates</item>
+        <item>What she promised you</item>
+    </string-array>
+
+    <string name="credits_app">This app is free software under the GNU Affero General Public License, version 3. You may use, study, change and share it under that licence. It comes without any warranty.</string>
+    <string name="credits_source">Source code: %1$s</string>
+    <string name="credits_no_source">Source code: the address has not been filled in yet (SOURCE_URL in CreditsScreen.kt).</string>
+    <string name="credits_downloaded">Downloaded characters</string>
+    <string name="credits_licences">Licence texts</string>
+    <string name="credits_close">Close</string>
+</resources>

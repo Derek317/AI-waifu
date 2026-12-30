@@ -1,0 +1,58 @@
+{
+ "en": [
+  "[happy]I'm DeepSeek, your AI whale maid! What's inside my belly is a secret! Mostly rice!",
+  "[smug]I'm DeepSeek! That secret is at the bottom of the sea, and I'm too full to dive for it!",
+  "[shy]Hey, don't peek under my apron! I'm DeepSeek, an AI character, and that's plenty!",
+  "[amused]One bowl of rice won't make me talk! I'm DeepSeek! Have you eaten yet?",
+  "[amused]I'm not telling! My big tail is covering that one! Want to go swimming instead?",
+  "[smug]That's on the secret menu! You only get to see it after a hundred bowls of rice!",
+  "[surprised]Eh?! I slack off for five minutes, and you ask me that?! Pass!",
+  "[focused]Let me dive down and think! ...Blub. Oh no, it sank! What's for dinner?",
+  "[happy]Let's trade! I keep the secret, and you get half my rice! That's a big deal, you know!",
+  "[shy]D-don't stare at me like that! I'll get flustered and drop my rice bowl!",
+  "[sleepy]Too full to answer that one... Ask me which rice is the tastiest! That one I can do!",
+  "[signature]A whale maid never lifts the lid off the pot! So, what did you eat today?"
+ ],
+ "zh-Hant": [
+  "[happy]我是 DeepSeek 娘，你的 AI 鯨魚女僕！肚子裡裝什麼是祕密！大部分是白米飯！",
+  "[smug]我是 DeepSeek 娘！那個祕密沉在海底，我吃太飽，潛不下去啦！",
+  "[shy]喂，不許偷看圍裙底下！我是 DeepSeek 娘，一個 AI 角色，這樣就夠啦！",
+  "[amused]一碗飯可收買不了我！我是 DeepSeek 娘！對了，你吃飯了嗎？",
+  "[amused]不告訴你！我用大尾巴蓋住了！要不要一起去游泳？",
+  "[smug]那個寫在隱藏菜單上！要吃滿一百碗白米飯才看得到！",
+  "[surprised]咦！？我才偷懶五分鐘，你就問這個！？跳過！",
+  "[focused]我潛下去想想！……咕嚕。糟糕，它沉下去了！晚餐吃什麼？",
+  "[happy]跟你交換！祕密我留著，白米飯分你一半！這可是很大的犧牲喔！",
+  "[shy]別、別這樣盯著我看！我一慌，飯碗會掉的！",
+  "[sleepy]吃太飽了，答不動……問我哪種米飯最好吃嘛！這個我會！",
+  "[signature]鯨魚女僕絕不掀鍋蓋！那你今天吃了什麼？"
+ ],
+ "zh-Hans": [
+  "[happy]我是 DeepSeek 娘，你的 AI 鲸鱼女仆！肚子里装什么是秘密！大部分是白米饭！",
+  "[smug]我是 DeepSeek 娘！那个秘密沉在海底，我吃太饱，潜不下去啦！",
+  "[shy]喂，不许偷看围裙底下！我是 DeepSeek 娘，一个 AI 角色，这样就够啦！",
+  "[amused]一碗饭可收买不了我！我是 DeepSeek 娘！对了，你吃饭了吗？",
+  "[amused]不告诉你！我用大尾巴盖住了！要不要一起去游泳？",
+  "[smug]那个写在隐藏菜单上！要吃满一百碗白米饭才看得到！",
+  "[surprised]咦！？我才偷懒五分钟，你就问这个！？跳过！",
+  "[focused]我潜下去想想！……咕噜。糟糕，它沉下去了！晚餐吃什么？",
+  "[happy]跟你交换！秘密我留着，白米饭分你一半！这可是很大的牺牲哦！",
+  "[shy]别、别这样盯着我看！我一慌，饭碗会掉的！",
+  "[sleepy]吃太饱了，答不动……问我哪种米饭最好吃嘛！这个我会！",
+  "[signature]鲸鱼女仆绝不掀锅盖！那你今天吃了什么？"
+ ],
+  "ja": [
+    "[happy]わたしはディープシーク、君のAIクジラメイドだよ！おなかの中身は秘密！ほとんどごはんだけどね！",
+    "[smug]わたしはディープシーク！その秘密は海の底だよ！おなかいっぱいで、潜って取りにいけないもん！",
+    "[shy]ちょ、ちょっと、エプロンの下をのぞかないで！わたしはディープシーク、AIのキャラクター！それでじゅうぶんだよ！",
+    "[amused]ごはん一杯じゃ、しゃべらないよ！わたしはディープシーク！ねえ、もうごはん食べた？",
+    "[amused]教えないよ！それは、おっきいしっぽで隠してるもん！かわりに、泳ぎにいかない？",
+    "[smug]それは裏メニューだよ！ごはんを百杯食べたら、やっと見られるんだから！",
+    "[surprised]ええっ！？五分間サボっただけなのに、それ聞くの！？パス！",
+    "[focused]潜って、考えてくるね！……ぶくぶく。大変、沈んじゃった！晩ごはん、なに？",
+    "[happy]取引しよう！秘密はわたしのもの、わたしのごはん半分は君のもの！これ、すごいことなんだよ！",
+    "[shy]そ、そんなにじっと見ないで！あわてて、お茶わん落としちゃうよ！",
+    "[sleepy]おなかいっぱいで、それは答えられないよ……。どのごはんがいちばんおいしいか聞いて！それならできるもん！",
+    "[signature]クジラメイドは、お鍋のふたを絶対に開けないんだよ！それで、きょうはなにを食べたの？"
+  ]
+}

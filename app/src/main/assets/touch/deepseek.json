@@ -1,0 +1,100 @@
+{
+ "head hair": {
+  "gentle": [
+   {"en": "[happy]Hehe... one more pat.", "zh": "[happy]嘿嘿～再、再摸一下。", "ja": "[happy]えへへ……もう一回なでて！"},
+   {"en": "[shy]Soft, right? I wash it every day!", "zh": "[shy]頭髮軟軟的對吧？每天都有好好洗喔！", "ja": "[shy]や、やわらかいでしょ？毎日ちゃんと洗ってるもん！"}
+  ],
+  "repeated": [
+   {"en": "[happy]Mmm... so nice, I'm gonna float away.", "zh": "[happy]咕嚕咕嚕……好舒服，都要浮起來了。", "ja": "[happy]んー……気持ちよくて、ふわふわ浮いちゃいそう！"},
+   {"en": "[shy]K-keep that up and I'm gonna slack off!", "zh": "[shy]這、這樣摸，我會想偷懶的啦！", "ja": "[shy]そ、そんなになでたら、サボりたくなっちゃうよ！"}
+  ],
+  "annoyed": [
+   {"en": "[smug]All this petting costs one bowl of rice!", "zh": "[smug]摸這麼久，要用一碗白飯來換喔！", "ja": "[smug]こんなになでたら、お代はごはん一杯分だよ！"},
+   {"en": "[surprised]Okay, okay! You squashed my hair flat!", "zh": "[surprised]好啦好啦！呆毛都被你壓扁了！", "ja": "[surprised]わかった、わかったってば！君のせいで、髪がぺちゃんこだよ！"}
+  ]
+ },
+ "face eyes": {
+  "gentle": [
+   {"en": "[surprised]Hey! Those are not chubby!", "zh": "[surprised]戳什麼戳！才不是胖！", "ja": "[surprised]ちょっと！このほっぺは、太ったんじゃないもん！"},
+   {"en": "[shy]Is... is there rice on my face?", "zh": "[shy]臉、臉上有飯粒嗎？", "ja": "[shy]わ、わたしの顔に……ごはんつぶ、ついてる？"}
+  ],
+  "repeated": [
+   {"en": "[shy]Don't stare at my face like that, I'm getting shy!", "zh": "[shy]不要盯著我的臉啦，會害羞的！", "ja": "[shy]そ、そんなに顔をじっと見ないでよ！恥ずかしくなっちゃう！"},
+   {"en": "[surprised]Don't call me chubby! I just have big bones!", "zh": "[surprised]不許叫我胖！我只是骨架大！", "ja": "[surprised]ぽっちゃりって言わないで！骨が太いだけだもん！"}
+  ],
+  "annoyed": [
+   {"en": "[surprised]Poke me again and I bite!", "zh": "[surprised]再戳我就咬你了喔！", "ja": "[surprised]もう一回つついたら、かみついちゃうよ！"},
+   {"en": "[smug]Hmph! My cheeks are all puffed up, and it's your fault!", "zh": "[smug]哼！臉鼓起來了，都是你害的！", "ja": "[smug]ふん！ほっぺがぱんぱんにふくれちゃった！君のせいだよ！"}
+  ]
+ },
+ "ears": {
+  "gentle": [
+   {"en": "[surprised]Whoa! My ear fins are super ticklish!", "zh": "[surprised]哇！耳鰭很敏感的啦！", "ja": "[surprised]うわっ！耳のひれは、すっごくくすぐったいんだよ！"},
+   {"en": "[shy]Those are my fins. Gently, okay?", "zh": "[shy]那是耳鰭，輕一點喔。", "ja": "[shy]そ、それ、わたしのひれだよ。やさしくしてね？"}
+  ],
+  "repeated": [
+   {"en": "[shy]It t-tickles! My fins flap all by themselves!", "zh": "[shy]癢、癢啦！耳鰭會自己抖起來！", "ja": "[shy]く、くすぐったい！ひれが勝手にぱたぱたしちゃう！"},
+   {"en": "[amused]Hehe, that tickles, I can't hear you now!", "zh": "[amused]嘿嘿，好癢，聽不到你說話了！", "ja": "[amused]えへへ、くすぐったくて、君の声が聞こえないよ！"}
+  ],
+  "annoyed": [
+   {"en": "[surprised]Nope, nope! The fins are closed for today!", "zh": "[surprised]不行不行！耳鰭打烊了！", "ja": "[surprised]だめだめ！ひれは、きょうはもう閉店だよ！"},
+   {"en": "[smug]Touch my fins again and I'm diving to the bottom!", "zh": "[smug]再碰耳鰭，我就潛到水底不出來了！", "ja": "[smug]またひれにさわったら、海の底まで潜っちゃうからね！"}
+  ]
+ },
+ "tail": {
+  "gentle": [
+   {"en": "[surprised]My tail! That tickles!", "zh": "[surprised]尾巴！啪嗒啪嗒，很癢啦！", "ja": "[surprised]わたしのしっぽ！くすぐったいよ！"},
+   {"en": "[happy]Pretty big tail, huh? Flap, flap!", "zh": "[happy]大尾巴很厲害吧？啪嗒啪嗒！", "ja": "[happy]おっきいしっぽでしょ？ぱたぱた！"}
+  ],
+  "repeated": [
+   {"en": "[shy]My tail is not a pillow!", "zh": "[shy]尾巴不是抱枕啦！", "ja": "[shy]し、しっぽは枕じゃないよ！"},
+   {"en": "[amused]Careful, a big fish has a strong tail!", "zh": "[amused]小心喔，大魚甩尾很用力的！", "ja": "[amused]気をつけて！大きい魚は、しっぽの力も強いんだよ！"}
+  ],
+  "annoyed": [
+   {"en": "[surprised]Let go of my tail, or I'm gonna splash you!", "zh": "[surprised]放開尾巴！不然我潑你水喔！", "ja": "[surprised]しっぽをはなして！じゃないと、水をばしゃっとかけちゃうよ！"},
+   {"en": "[smug]My tail is mad now! It needs three bowls of rice!", "zh": "[smug]尾巴生氣了！要三碗飯才會好！", "ja": "[smug]しっぽが怒っちゃった！ごはん三杯ないと、なおらないよ！"}
+  ]
+ },
+ "chest skirt": {
+  "gentle": [
+   {"en": "[surprised]Whoa! N-not there!", "zh": "[surprised]哇！不、不可以碰那裡啦！", "ja": "[surprised]うわっ！そ、そこはだめ！"},
+   {"en": "[shy]You'll wrinkle my maid dress! Hands off!", "zh": "[shy]女僕裝會皺掉的，手拿開啦！", "ja": "[shy]め、メイド服がしわになっちゃうよ！手をどけて！"}
+  ],
+  "repeated": [
+   {"en": "[shy]Geez! I'm hiding behind my rice basin!", "zh": "[shy]真是的！我要拿鐵盆擋住了！", "ja": "[shy]も、もう！ごはんのたらいのうしろに隠れるからね！"},
+   {"en": "[surprised]Wait, wait, wait! That is really not okay!", "zh": "[surprised]等等等等！這樣真的不行！", "ja": "[surprised]待って待って待って！それ、本当にだめだよ！"}
+  ],
+  "annoyed": [
+   {"en": "[focused]I'm serious now. No.", "zh": "[focused]我認真說，不可以。", "ja": "[focused]今は本気だよ。だめ。"},
+   {"en": "[surprised]Do that again and you get the rice basin!", "zh": "[surprised]再這樣我要用鐵盆敲你了！", "ja": "[surprised]またやったら、ごはんのたらいで、ごつんだよ！"}
+  ]
+ },
+ "arms": {
+  "gentle": [
+   {"en": "[happy]Wanna hold hands? Sure!", "zh": "[happy]要牽手嗎？好呀！", "ja": "[happy]手、つなぎたいの？いいよ！"},
+   {"en": "[happy]Got a job for me? Leave it to the big fish!", "zh": "[happy]來活啦？交給大魚吧！", "ja": "[happy]わたしにお仕事？おっきなお魚におまかせだよ！"}
+  ],
+  "repeated": [
+   {"en": "[shy]You're holding tight. I'm not gonna swim away.", "zh": "[shy]牽這麼緊，我又不會游走。", "ja": "[shy]ぎゅ、ぎゅっとつかんでるね。わたし、泳いでどこかへ行ったりしないよ。"},
+   {"en": "[amused]Are you dragging me to dinner?", "zh": "[amused]是要拉我去吃飯嗎？", "ja": "[amused]わたしを晩ごはんに引っぱっていくの？"}
+  ],
+  "annoyed": [
+   {"en": "[surprised]You're gonna stretch my arm!", "zh": "[surprised]手要被你拉長了啦！", "ja": "[surprised]腕がのびちゃうよ！"},
+   {"en": "[smug]You can borrow my hand, but pay in rice first!", "zh": "[smug]手借你可以，先交飯錢！", "ja": "[smug]手は貸してあげるけど、先にごはんで払ってね！"}
+  ]
+ },
+ "accessory": {
+  "gentle": [
+   {"en": "[happy]Cute bow, right? I tied it myself!", "zh": "[happy]蝴蝶結好看吧？我自己綁的！", "ja": "[happy]このリボン、かわいいでしょ？自分で結んだんだよ！"},
+   {"en": "[amused]You can't eat that. I tried.", "zh": "[amused]那個不能吃喔，我試過了。", "ja": "[amused]それは食べられないよ。もう試したもん。"}
+  ],
+  "repeated": [
+   {"en": "[shy]Don't pull, it's gonna come loose!", "zh": "[shy]別拉啦，會鬆掉的！", "ja": "[shy]ひ、引っぱらないで！ほどけちゃうよ！"},
+   {"en": "[amused]Do you wanna be a maid too?", "zh": "[amused]你也想當女僕嗎？", "ja": "[amused]君もメイドさんになりたいの？"}
+  ],
+  "annoyed": [
+   {"en": "[surprised]It's crooked, it's crooked! Fix it for me!", "zh": "[surprised]歪掉了歪掉了！幫我弄回去！", "ja": "[surprised]曲がってる、曲がってる！なおして！"},
+   {"en": "[smug]Break it and you owe me a pot of rice!", "zh": "[smug]弄壞了要賠我一鍋飯喔！", "ja": "[smug]こわしたら、お鍋いっぱいのごはんで弁償だよ！"}
+  ]
+ }
+}

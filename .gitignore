@@ -1,0 +1,23 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+node_modules/
+*.apk
+*.aab
+*.jks
+*.keystore
+.env*
+.claude/
+HANDOFF.md
+*.litertlm
+*.onnx
+*.part
+# Working notes, test recordings and the voice engine that was replaced
+voice-research/
+voice-samples/
+native/zonos3/
+web/phone-test/

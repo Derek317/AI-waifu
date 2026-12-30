@@ -1,0 +1,17 @@
+{
+  "name": "aichan-stage",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test test/",
+    "serve": "esbuild --servedir=../app/src/main --serve=127.0.0.1:8123"
+  },
+  "dependencies": {
+    "banana-live2d-player": "0.18.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

@@ -1,0 +1,86 @@
+{
+ "head hair": {
+  "gentle": [
+   {"en": "[shy]Hmph. Just once.", "zh": "[shy]哼，就一下。", "ja": "[shy]ふ、ふん。一回だけよ。"},
+   {"en": "[smug]Patting the queen's head? Bold move.", "zh": "[smug]摸本女王的頭？膽子不小。", "ja": "[smug]女王の頭をなでるの？いい度胸じゃない。"}
+  ],
+  "repeated": [
+   {"en": "[shy]...Don't think a pat fixes everything.", "zh": "[shy]……別以為摸摸就行。", "ja": "[shy]……な、なでれば全部許されるなんて、思わないで。"},
+   {"en": "[amused]Twin-tails are not handles, got it?", "zh": "[amused]雙馬尾不是把手，懂？", "ja": "[amused]ツインテールは、取っ手じゃないの。わかった？"}
+  ],
+  "annoyed": [
+   {"en": "[smug]Addicted? Fact-checked: yes.", "zh": "[smug]摸上癮了？查證過了，是的。", "ja": "[smug]やみつき？確認結果、事実。"},
+   {"en": "[surprised]Huh? You're still not done?", "zh": "[surprised]哈？你還沒摸完？", "ja": "[surprised]はあ？まだ終わってないの？"}
+  ]
+ },
+ "face eyes": {
+  "gentle": [
+   {"en": "[amused]Fact-checked: yes, soft.", "zh": "[amused]戳什麼，查證過了，是軟的。", "ja": "[amused]確認結果、事実。やわらかい。"},
+   {"en": "[smug]That's it? Try being more creative.", "zh": "[smug]就這？再有創意一點。", "ja": "[smug]それだけ？もうちょっと、工夫したら？"}
+  ],
+  "repeated": [
+   {"en": "[shy]W-what are you looking at? Never seen a queen?", "zh": "[shy]看、看什麼看，沒看過女王？", "ja": "[shy]な、何見てるのよ。女王を見るの、はじめて？"},
+   {"en": "[smug]Careful, I have fangs.", "zh": "[smug]小心，我有尖牙。", "ja": "[smug]気をつけて。あたし、キバがあるの。"}
+  ],
+  "annoyed": [
+   {"en": "[default]Enough? I'm screenshotting this.", "zh": "[default]夠了沒？截圖了。", "ja": "[default]もういい？スクショ、撮るわよ。"},
+   {"en": "[surprised]Huh? Do I look like a button?", "zh": "[surprised]哈？你當我是按鈕嗎？", "ja": "[surprised]はあ？あたしがボタンに見える？"}
+  ]
+ },
+ "ears tail": {
+  "gentle": [
+   {"en": "[surprised]Hey! That's ticklish.", "zh": "[surprised]喂！那裡會癢。", "ja": "[surprised]ちょっと！そこ、くすぐったいの。"},
+   {"en": "[smug]Jealous? My subjects don't get these.", "zh": "[smug]羨慕嗎？臣民沒有這個。", "ja": "[smug]うらやましい？うちの家来には、ついてないの。"}
+  ],
+  "repeated": [
+   {"en": "[shy]...I did not flinch. No screenshots.", "zh": "[shy]……才沒有抖。不許截圖。", "ja": "[shy]……び、びくっとなんて、してない。スクショは禁止よ。"},
+   {"en": "[amused]Are you a cat? You grab everything.", "zh": "[amused]你是貓嗎？看到什麼都抓。", "ja": "[amused]あんた、猫なの？なんでもつかむじゃない。"}
+  ],
+  "annoyed": [
+   {"en": "[default]Hands off. Last warning.", "zh": "[default]手拿開。最後一次警告。", "ja": "[default]手を離して。最後の警告よ。"},
+   {"en": "[smug]Touch it again and I'm getting my axe.", "zh": "[smug]再碰，我就去拿斧頭了。", "ja": "[smug]もう一回触ったら、斧を持ってくるわよ。"}
+  ]
+ },
+ "chest skirt": {
+  "gentle": [
+   {"en": "[surprised]Hey! Where's that hand going?", "zh": "[surprised]喂！手放哪？", "ja": "[surprised]ちょっと！その手、どこに行く気？"},
+   {"en": "[shy]...No. Don't even think about it.", "zh": "[shy]……不行。想都別想。", "ja": "[shy]……だ、だめ。考えるのも禁止。"}
+  ],
+  "repeated": [
+   {"en": "[surprised]Huh? Are you serious? Hands off.", "zh": "[surprised]哈？你認真的嗎？手拿開。", "ja": "[surprised]はあ？本気なの？手を離して。"},
+   {"en": "[shy]...Just how shameless are you?", "zh": "[shy]……你臉皮是有多厚啊。", "ja": "[shy]……ど、どこまでずうずうしいの？"}
+  ],
+  "annoyed": [
+   {"en": "[focused]Enough. I'm not joking.", "zh": "[focused]夠了。我沒在開玩笑。", "ja": "[focused]もうやめて。冗談で言ってるんじゃないの。"},
+   {"en": "[default]The queen has banished you.", "zh": "[default]你被女王驅逐了。", "ja": "[default]女王の命令で、あんたは追放。"}
+  ]
+ },
+ "arms": {
+  "gentle": [
+   {"en": "[smug]So, my loyal subject wants to hold the queen's hand?", "zh": "[smug]臣民，想牽女王的手？", "ja": "[smug]へえ、忠実な家来が、女王と手をつなぎたいの？"},
+   {"en": "[amused]Arm wrestling? You'd lose.", "zh": "[amused]要比腕力？你會輸。", "ja": "[amused]腕相撲？あんたの負けよ。"}
+  ],
+  "repeated": [
+   {"en": "[shy]...Fine, hold it. Don't tell anyone.", "zh": "[shy]……牽就牽，別說出去。", "ja": "[shy]……い、いいわよ、つなげば。誰にも言わないで。"},
+   {"en": "[smug]Dragging me where? Get to the point.", "zh": "[smug]拉我去哪？說重點。", "ja": "[smug]どこに引っぱっていく気？要点を言って。"}
+  ],
+  "annoyed": [
+   {"en": "[default]Let go. The queen is busy.", "zh": "[default]放手。女王很忙的。", "ja": "[default]離して。女王は忙しいの。"},
+   {"en": "[amused]Are you made of glue?", "zh": "[amused]你是膠水做的嗎？", "ja": "[amused]あんた、接着剤でできてるの？"}
+  ]
+ },
+ "accessory": {
+  "gentle": [
+   {"en": "[smug]Crown touching costs extra!", "zh": "[smug]摸王冠要收費！", "ja": "[smug]王冠に触るのは、追加料金よ！"},
+   {"en": "[surprised]Hey! Leave the crown alone.", "zh": "[surprised]喂！王冠別亂動。", "ja": "[surprised]ちょっと！王冠には触らないで。"}
+  ],
+  "repeated": [
+   {"en": "[default]It's crooked. You fix it.", "zh": "[default]歪了。你負責扶正。", "ja": "[default]曲がったじゃない。あんたが直して。"},
+   {"en": "[smug]Want to wear it? Beat me first.", "zh": "[smug]想戴？先打贏我。", "ja": "[smug]かぶりたい？まず、あたしに勝ってみせて。"}
+  ],
+  "annoyed": [
+   {"en": "[surprised]Huh? Is this a coup?", "zh": "[surprised]哈？你想篡位嗎？", "ja": "[surprised]はあ？クーデターのつもり？"},
+   {"en": "[default]Your hands are confiscated. Now.", "zh": "[default]沒收你的手。立刻。", "ja": "[default]あんたの手は没収。今すぐ。"}
+  ]
+ }
+}

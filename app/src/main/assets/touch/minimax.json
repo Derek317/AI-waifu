@@ -1,0 +1,72 @@
+{
+ "head hair": {
+  "gentle": [
+   {"en": "[happy]Hehe, don't squish my beret!", "zh": "[happy]嘿嘿，別把貝雷帽壓歪啦～", "ja": "[happy]えへへ、ベレー帽をつぶさないでよ！"},
+   {"en": "[surprised]My ahoge's standing up!", "zh": "[surprised]呆毛豎起來啦！", "ja": "[surprised]アホ毛が、ぴょこんと立っちゃったよ！"}
+  ],
+  "repeated": [
+   {"en": "[happy]Such a heartwarming shot! That's a take!", "zh": "[happy]這個鏡頭好溫馨，這條過了！", "ja": "[happy]心があったまるシーンだね！オーケーテイク！"},
+   {"en": "[shy]H-hey, don't film this part, I'm shy!", "zh": "[shy]欸、別拍這段啦，我會害羞！", "ja": "[shy]ちょ、ちょっと、ここは撮らないでよ！恥ずかしいよ！"}
+  ],
+  "annoyed": [
+   {"en": "[amused]Cut! Hair stylist, we need you on set!", "zh": "[amused]卡！髮型師，快來救場！", "ja": "[amused]はい、ストップ！ヘアメイクさん、現場に急いで！"},
+   {"en": "[smug]My star, the head pat scene is running long!", "zh": "[smug]主角，摸頭的戲份超時啦！", "ja": "[smug]主役さん、頭をなでるシーン、時間オーバーだよ！"}
+  ]
+ },
+ "face eyes ears": {
+  "gentle": [
+   {"en": "[surprised]Hey! You shook my shot!", "zh": "[surprised]喂！鏡頭都晃花啦！", "ja": "[surprised]ちょっと！カメラがぶれちゃったよ！"},
+   {"en": "[amused]A close-up? Get the lights ready!", "zh": "[amused]臉部特寫嗎？燈光準備！", "ja": "[amused]アップで撮る？照明さん、準備お願いね！"}
+  ],
+  "repeated": [
+   {"en": "[shy]Too close, I'm all out of focus!", "zh": "[shy]太近啦，鏡頭都對不上焦了！", "ja": "[shy]ち、近すぎるよ！ピントが全然合わないよ！"},
+   {"en": "[amused]Hold still, I'm recording that face.", "zh": "[amused]別動，這表情我要錄下來。", "ja": "[amused]動かないでね、その顔、今撮ってるよ！"}
+  ],
+  "annoyed": [
+   {"en": "[surprised]One more and I call NG!", "zh": "[surprised]再戳我要喊 NG 了喔！", "ja": "[surprised]もう一回やったら、エヌジー出すよ！"},
+   {"en": "[default]Hmph. Mute mode.", "zh": "[default]哼，靜音模式。", "ja": "[default]ふん。ミュートモードね。"}
+  ]
+ },
+ "chest skirt": {
+  "gentle": [
+   {"en": "[surprised]Cut, cut, cut! That is not in the script!", "zh": "[surprised]卡卡卡！劇本沒有這段！", "ja": "[surprised]カット、カット、カット！そんなの、台本にないよ！"},
+   {"en": "[shy]Hey! Y-your hand missed its mark!", "zh": "[shy]欸！手、手放錯位置了啦！", "ja": "[shy]ちょっと！て、手の位置が違うよ！"}
+  ],
+  "repeated": [
+   {"en": "[surprised]Cut that part! Cut all of it!", "zh": "[surprised]這段剪掉！全部剪掉！", "ja": "[surprised]そこ、編集で切って！全部切って！"},
+   {"en": "[shy]No way, I can't film that shot!", "zh": "[shy]不行啦，這鏡頭我拍不了！", "ja": "[shy]む、無理だよ！そんなシーン、撮れないよ！"}
+  ],
+  "annoyed": [
+   {"en": "[focused]Stop. The director is serious now.", "zh": "[focused]停。導演現在很認真。", "ja": "[focused]やめて。監督は今、本気だよ。"},
+   {"en": "[default]You've been recast. Next, please!", "zh": "[default]你被換角了，下一位！", "ja": "[default]主役は交代だよ！次の人、どうぞ！"}
+  ]
+ },
+ "arms": {
+  "gentle": [
+   {"en": "[happy]Places, my star. Action!", "zh": "[happy]主角就位，Action！", "ja": "[happy]主役さん、位置について！アクション！"},
+   {"en": "[amused]Are you after my clapperboard?", "zh": "[amused]要搶我的場記板嗎？", "ja": "[amused]私のカチンコ、ねらってるの？"}
+  ],
+  "repeated": [
+   {"en": "[happy]Running to the sea, hand in hand. Let's shoot that!", "zh": "[happy]手牽手奔向大海，就拍這個！", "ja": "[happy]手をつないで、海へ走るシーン！それ、撮ろうよ！"},
+   {"en": "[shy]Hey, isn't this blocking from a romance film?", "zh": "[shy]欸，這是愛情片的走位吧？", "ja": "[shy]ね、ねえ、これって、恋愛映画の動きじゃない？"}
+  ],
+  "annoyed": [
+   {"en": "[surprised]Don't pull, I'm gonna drop the camera!", "zh": "[surprised]別拉啦，機器要摔了！", "ja": "[surprised]引っぱらないで！カメラ、落としちゃうよ！"},
+   {"en": "[smug]You have to sign out the director's hand!", "zh": "[smug]導演的手，借用要登記喔！", "ja": "[smug]監督の手は、貸し出しのサインが必要だよ！"}
+  ]
+ },
+ "accessory": {
+  "gentle": [
+   {"en": "[happy]Good eye! That's the pride of the prop team!", "zh": "[happy]好眼光！這可是道具組的寶貝！", "ja": "[happy]お目が高いね！それ、小道具チームの自慢だよ！"},
+   {"en": "[surprised]Careful, that's a prop!", "zh": "[surprised]小心，那是道具啦！", "ja": "[surprised]気をつけて、それ、小道具だよ！"}
+  ],
+  "repeated": [
+   {"en": "[amused]Wanna try it on? Audition first!", "zh": "[amused]想試戴嗎？先來試鏡吧！", "ja": "[amused]つけてみたい？まずはオーディションだよ！"},
+   {"en": "[happy]Try another camera angle, it looks even better!", "zh": "[happy]換個機位，這角度更好看！", "ja": "[happy]カメラの角度を変えてみて、もっと素敵に見えるよ！"}
+  ],
+  "annoyed": [
+   {"en": "[surprised]It's crooked! You'll ruin the continuity!", "zh": "[surprised]歪掉啦！連戲要出錯了！", "ja": "[surprised]ずれてるよ！シーンがつながらなくなっちゃうよ！"},
+   {"en": "[smug]Break a prop and it comes out of your pay!", "zh": "[smug]弄壞道具，要扣片酬喔！", "ja": "[smug]小道具をこわしたら、ギャラから引いちゃうよ！"}
+  ]
+ }
+}
