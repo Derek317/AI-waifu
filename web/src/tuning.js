@@ -290,7 +290,7 @@ export const LIFE = {
 export const IDLE_ACTIONS = {
   smile: { id: 'idle_smile', ms: 2000, face: { form: 0.95, smile: 0.7, blush: 0.5 }, hold: { tilt: 6, lean: 0.3 } },
   hum: { id: 'idle_hum', ms: 3200, face: { open: 0, smile: 0.8, form: 0.7 }, wobble: { tilt: 5, bodyTilt: 1.8, slide: 0.12 }, hz: 0.6 },
-  stretch: { id: 'idle_stretch', ms: 2200, face: { open: 0.1, smile: 0.4, form: 0.5, brow: 0.3 }, hold: { rise: 0.8, nod: 9, bodyTilt: 2 }, arms: 'chin', attack: 700 },
+  stretch: { id: 'idle_stretch', ms: 2200, face: { open: 0.1, smile: 0.4, form: 0.5, brow: 0.3 }, hold: { rise: 0.2, nod: 9, bodyTilt: 2 }, arms: 'chin', attack: 700 },
   tuck: { id: 'idle_tuck', ms: 1900, face: { open: 0.75, form: 0.5, blush: 0.4, eyeX: 0.4, eyeY: -0.4 }, hold: { tilt: -6, nod: -4 }, arms: 'chest', one: true },
   yawn: { id: 'idle_yawn', ms: 2300, face: { open: 0, smile: 0, brow: 0.4, browTilt: 0.5, mouth: 0.95, funnel: 0.8, form: -0.3, blush: 0.3 }, hold: { nod: 7, rise: 0.3 }, arms: 'chin', one: true, attack: 600 },
 }

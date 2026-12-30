@@ -24,7 +24,7 @@ Nine, each with her own personality, voice, lines and artwork.
 | MiniMax 娘 | Coral-coloured nurse | Download in the app |
 | Qwen 娘 | Bookish young lady | Download in the app |
 
-The eight downloads come straight from the artists' own repositories, after you have seen their licence.
+The eight downloads come straight from the artists' own repositories, after you have seen their licence. Claude 娘's full character is then shown from a changed copy inside the app, whose head turns, looks up and looks down more naturally ([what was changed](NOTICE.md)).
 
 ## What it does
 
@@ -45,7 +45,7 @@ The eight downloads come straight from the artists' own repositories, after you 
 
 ## Install
 
-1. Download `AI-waifu-v0.1.apk` from [Releases](https://github.com/Derek317/AI-waifu/releases) and open it on your phone.
+1. Download `AI-waifu-v0.1.1.apk` from [Releases](https://github.com/Derek317/AI-waifu/releases) and open it on your phone.
 2. Allow your browser or file app to install unknown apps when Android asks. Play Protect may warn you, because the app is not from the Play Store.
 3. In the menu, open **Chat model** and download a model or choose a cloud service. For her Japanese voice, open **Voice**.
 

@@ -27,6 +27,7 @@ export function createActor({ random = Math.random, reducedMotion = () => false 
   let clock = 0 // ms, moved on by perform
   let state = 'idle'
   let table = REACTIONS
+  let nodUp = 1 // above 1, small looks up go further, for a rig whose whole range is a slight tilt
   let alive = true // the debug switch for idle life
   let playing = [] // { r, start, end, side, point }
   let lastId = null
@@ -234,6 +235,8 @@ export function createActor({ random = Math.random, reducedMotion = () => false 
       for (const [id, v] of Object.entries(mouth.shape)) params[id] += (v - params[id]) * mouth.loud
     }
     for (const [id, [lo, hi]] of Object.entries(RANGE)) params[id] = clamp(params[id], lo, hi)
+    const top = RANGE.ParamAngleY[1]
+    if (params.ParamAngleY > 0) params.ParamAngleY = top * (1 - (1 - params.ParamAngleY / top) ** nodUp)
   }
 
   /** Runs after the physics step, on its result. */
@@ -285,7 +288,8 @@ export function createActor({ random = Math.random, reducedMotion = () => false 
     setAlive: (on) => (alive = on),
     setFinger: (at) => (finger = at),
     /** Another character: her own table, and nothing left over from the last one. */
-    setPack(overrides) {
+    setPack(overrides, up = 1) {
+      nodUp = up
       table = { ...REACTIONS, ...overrides?.reactions }
       playing = []
       flush = 0

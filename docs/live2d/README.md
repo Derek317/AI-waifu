@@ -20,7 +20,7 @@ After a change run `npm run build` and `npm test` in `web/`. Open the page with 
 - **Reactions:** `REACTIONS[region]` has `tiers` (first touches, then the 2nd, then the 4th within 7 s), `double` and `long`. A reaction is picked at random from its pool, avoiding the last one. `face` is held, `hold` is a pose, `away` turns from the finger, `wobble` swings at `hz`, `jolt` is a short start, `arms` names a place in `HANDS`.
 - **Too many touches:** `ESCALATION`. Six in 3 s make her dizzy or annoyed until that reaction ends.
 - **Idle and speech:** `LIFE` has all amplitudes, `STATES` the pose of each state, `IDLE_ACTIONS` the yawn, stretch and so on.
-- **One character:** `PACKS[id] = { hands, reactions }`. Empty now, as no rig needs it.
+- **One character:** `PACKS[id] = { hands, reactions }`. Empty now, as no rig needs it. A pack.json may set `nodUp` above 1 to make small looks up go further (Claude 娘: 3).
 - **Framing:** `FRAMING.width` is how much of the rig a tall stage shows across, `minHeight` how little a short one may show.
 - **Cost:** `PIXELS` (at most 1 megapixel, 30 fps when calm, 60 during touch) and `MESH`.
 

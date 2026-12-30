@@ -286,7 +286,7 @@ async function loadCharacter(baseUrl) {
   }
   // The player keeps the last character's textures (60 to 80 MB); a phone needs that memory more.
   for (const old of player.renderer.rigCache.splice(1)) player.renderer.releaseParts(old.parts)
-  actor.setPack(PACKS[pack.id])
+  actor.setPack(PACKS[pack.id], pack.nodUp)
   frame = null
   run()
   document.getElementById('error').textContent = ''

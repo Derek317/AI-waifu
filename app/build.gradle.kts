@@ -13,8 +13,8 @@ android {
         applicationId = "dev.aichan.companion"
         minSdk = 29
         targetSdk = 36
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "0.1.1"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         // LiteRT-LM ships only these two.
         ndk { abiFilters += listOf("arm64-v8a", "x86_64") }

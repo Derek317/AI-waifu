@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
+import { PARAM_DEFINITIONS } from 'banana-live2d-player'
+import { createActor } from '../src/actor.js'
 import * as m from '../src/math.js'
 import { ARM_LIMITS, ESCALATION, FACE, FRAMING, GESTURE, PIXELS, RAPID, REACTIONS, SLEEPING } from '../src/tuning.js'
 
@@ -168,4 +170,20 @@ test('every reaction makes an event that StageEvent.kt accepts', () => {
     assert.match(id, /^[a-z][a-z0-9_]{0,31}$/)
     assert.ok(intensity >= 0 && intensity <= 1, `${id}: ${intensity}`)
   }
+})
+
+test('a pack can make looks up go further, never past the end, and leaves looks down alone', () => {
+  const nod = (y, up) => {
+    const actor = createActor({ reducedMotion: () => true })
+    actor.setPack(undefined, up)
+    const params = Object.fromEntries(PARAM_DEFINITIONS.map((d) => [d.id, d.default]))
+    params.ParamAngleY = y
+    actor.perform(params, 0.016, null)
+    return params.ParamAngleY
+  }
+  assert.ok(Math.abs(nod(9) - 9) < 1e-9)
+  assert.ok(nod(9, 3) > 18 && nod(9, 3) < 21)
+  assert.ok(nod(4, 3) < nod(9, 3) && nod(9, 3) < nod(20, 3))
+  assert.equal(nod(45, 3), 30)
+  assert.equal(nod(-14, 3), -14)
 })

@@ -27,6 +27,16 @@ This is an unofficial fan work. DeepSeek and other product names are trademarks 
 - Licence file beside the art: `LICENSE.md`
 - Changes: none
 
+### Claude 娘, full character, changed copy (Live2D-style pack)
+
+- Files: `app/src/main/assets/characters/claude/live2d/`; shown instead of the downloaded pack once she has been downloaded
+- Source: https://github.com/Sonata1015/aigirls-live2d-usmodels, folder `characters/claude/`
+- Commit: `13845c2d0b8988f794b0979861f77ff05f44cff9`
+- Licence: personal, non-commercial use with credit; the designer [states](https://www.bilibili.com/video/BV1bARXBYEZz/) that the images are open for sharing and re-creation. Any other use needs the artists' permission
+- Credits: character design by [ZipZipPipe](https://space.bilibili.com/4168597); model made and published by [@Sonata1015](https://github.com/Sonata1015)
+- Licence files beside the art: `LICENSE.md` (character, with the changes) and `LICENSE-REPOSITORY.md` (the repository's root `LICENSE.md`, renamed)
+- Changes: head motion rebuilt by `tools/rig_claude_turns.py`, soft shadows and a strip of hair added, the neck and a few drawings adjusted
+
 ## Character personas
 
 - Files: `app/src/main/assets/personas/`, `app/src/main/assets/touch/`, what she says when touched, and `app/src/main/assets/deflect/`, what she says instead of naming the model behind her (nine characters each)
