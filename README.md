@@ -46,7 +46,7 @@ The eight downloads come straight from the artists' own repositories, after you 
 
 ## Install
 
-1. Download `AI-waifu-v0.1.1.apk` from [Releases](https://github.com/Derek317/AI-waifu/releases) and open it on your phone.
+1. Download `AI-waifu-v0.1.2.apk` from [Releases](https://github.com/Derek317/AI-waifu/releases) and open it on your phone.
 2. Allow your browser or file app to install unknown apps when Android asks. Play Protect may warn you, because the app is not from the Play Store.
 3. Open the settings (top right), then **Chat model**, and download a model or choose a cloud service. For her Japanese voice, open **Voice**.
 
