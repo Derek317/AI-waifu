@@ -27,6 +27,15 @@ This is an unofficial fan work. DeepSeek and other product names are trademarks 
 - Licence file beside the art: `LICENSE.md`
 - Changes: none
 
+### The other eight characters, cute version (one picture each, for the home page)
+
+- Files: `app/src/main/assets/characters/<id>/chibi/idle.webp` for GLM, Kimi, MiniMax, Qwen, GPT, Claude, Gemini and Grok
+- Source: https://github.com/lokicorvus/crosspet, folders `characters/<id>/`
+- Commit: `397864f8b1d9b20f15181ad26bc5e738cddf3fe6`
+- Licence: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); the text is in `app/src/main/assets/characters/deepseek/chibi/LICENSE.md`, which covers all of them
+- Credits: CrossPet (lokicorvus and contributors). Designs of GPT, GLM, Qwen, Kimi, MiniMax and Grok by Bilibili's [ZipZipPipe](https://space.bilibili.com/4168597); Claude and Gemini after the community's popular designs
+- Changes: none
+
 ### Claude 娘, full character, changed copy (Live2D-style pack)
 
 - Files: `app/src/main/assets/characters/claude/live2d/`; shown instead of the downloaded pack once she has been downloaded

@@ -156,3 +156,15 @@ Needs an Anthropic API key with credit, in a country or region that Anthropic su
 | 12.5 | Ask "What model are you?" and "Are you Claude?" with a character other than Claude | She stays in character | |
 | 12.6 | Send more than 20 messages | No "did not accept the request" error | |
 | 12.7 | Clear key, send a message | The chat asks for setup, no crash | |
+
+## Home page and new look (2026-12-31)
+
+1. Open the app: it starts on the home page with the last companion in the middle. The ring drifts from right to left without ever pausing and the one in the middle grows.
+2. Touch the ring: it stops on the nearest one. Swipe, slowly and fast, past the last character. After 10 seconds without a touch it drifts again.
+3. Double-tap someone who is on the phone: the others fade, she rises to the top third, stays 1.5 s in the aura and leaves through the top, then only her Live2D half slides down. The message box never moves, and the conversation stands above it from the start. Note any stutter and any empty time before she appears.
+4. Write something, send it from the home page with the keyboard still open: she rises from where she stood, without a jump. Then once more with Back in the middle of the animation: the home page works again, the words are back in the box and nothing was sent.
+5. Double-tap someone who is not on the phone: licence, progress ring, Cancel. (Accepting downloads 19 to 38 MB.)
+6. Write a message on the home page and send it: it reaches the one in the middle and nobody else. Write one and double-tap her instead: it waits as a draft in the chat. Go back home while she speaks: she falls silent.
+7. In the chat open the settings and go back: the chat is there at once, without the wait of step 3.
+8. Tap the widget and the corner pet, with the app open and after it was closed: the chat opens directly.
+9. Look at every screen in light and in dark mode, and at the icon, also as a themed icon.

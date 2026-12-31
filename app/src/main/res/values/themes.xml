@@ -4,5 +4,6 @@
     <style name="Theme.Companion" parent="android:Theme.DeviceDefault.DayNight">
         <item name="android:windowActionBar">false</item>
         <item name="android:windowNoTitle">true</item>
+        <item name="android:colorAccent">@color/brand</item>
     </style>
 </resources>

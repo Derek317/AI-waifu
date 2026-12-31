@@ -1,8 +1,6 @@
 package dev.aichan.companion.stage
 
 import android.content.Context
-import android.graphics.Bitmap
-import android.graphics.ImageDecoder
 import dev.aichan.companion.core.state.CompanionBus
 import dev.aichan.companion.core.state.CompanionState
 import kotlinx.coroutines.CoroutineScope
@@ -83,21 +81,6 @@ class CharacterStore private constructor(private val context: Context) {
         }
     }
 
-    /** Null for a character that is not on this phone. */
-    suspend fun avatar(id: String): Bitmap? = withContext(Dispatchers.IO) {
-        runCatching {
-            val local = File(installer.folder(id), "avatar.png")
-            val source = if (local.isFile) {
-                ImageDecoder.createSource(local)
-            } else {
-                ImageDecoder.createSource(context.assets, "characters/$id/live2d/avatar.png")
-            }
-            ImageDecoder.decodeBitmap(source) { decoder, info, _ ->
-                decoder.setTargetSampleSize(maxOf(1, info.size.width / AVATAR_PIXELS))
-            }
-        }.getOrNull()
-    }
-
     /** The licence files that came with a character, by name. */
     suspend fun licences(id: String): Map<String, String> = withContext(Dispatchers.IO) {
         listOf("LICENSE.md", "LICENSE-REPOSITORY.md", "chibi/LICENSE.md").mapNotNull { name ->
@@ -107,7 +90,6 @@ class CharacterStore private constructor(private val context: Context) {
 
     companion object {
         const val DEFAULT = "deepseek"
-        private const val AVATAR_PIXELS = 256
 
         @Volatile private var instance: CharacterStore? = null
 

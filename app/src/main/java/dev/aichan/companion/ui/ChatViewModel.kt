@@ -4,6 +4,9 @@ import android.app.Application
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.LocalActivity
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import androidx.lifecycle.viewmodel.compose.viewModel
@@ -36,6 +39,9 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.io.File
+
+/** Words for [characterId]. Without [send] they only become the draft: she was called by a double tap. */
+data class FirstWords(val characterId: String, val text: String, val send: Boolean)
 
 /** Connects a [Conversation] to the app. It follows the character on the [CompanionBus]. */
 class ChatViewModel(app: Application) : AndroidViewModel(app) {
@@ -77,6 +83,9 @@ class ChatViewModel(app: Application) : AndroidViewModel(app) {
         muted = settings.muted,
         japanese = { japanese.takeIf { Voices.get(app).speaksJapanese } },
     )
+
+    /** What was written on the home page. The chat takes it once it is in front and she is there. */
+    var firstWords: FirstWords? by mutableStateOf(null)
 
     init {
         viewModelScope.launch {

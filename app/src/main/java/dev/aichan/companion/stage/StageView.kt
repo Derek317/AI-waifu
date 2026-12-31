@@ -25,6 +25,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.res.stringResource
@@ -68,7 +69,8 @@ fun StageView(controller: StageController, modifier: Modifier = Modifier, backgr
             onStopOrDispose { view?.onPause() }
         }
         AndroidView(
-            modifier = modifier,
+            // Until its page draws, a WebView paints its background over everything it is not clipped from.
+            modifier = modifier.clipToBounds(),
             factory = { context ->
                 stageWebView(context, controller) {
                     crashes = recentCrashes(crashes, SystemClock.elapsedRealtime())

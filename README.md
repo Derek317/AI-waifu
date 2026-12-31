@@ -28,6 +28,7 @@ The eight downloads come straight from the artists' own repositories, after you 
 
 ## What it does
 
+- **Choose your companion** on the home page: swipe through all nine and double-tap one to call her.
 - **Chat in character** in English, 繁體中文 or 简体中文. She can also read Japanese.
 - **Chat on your phone**, free, private and offline after one download: Gemma 4 E2B (2.5 GB) or E4B (3.5 GB).
 - **Or chat through the cloud** with your own DeepSeek key, ChatGPT plan or Claude API key.
@@ -47,7 +48,7 @@ The eight downloads come straight from the artists' own repositories, after you 
 
 1. Download `AI-waifu-v0.1.1.apk` from [Releases](https://github.com/Derek317/AI-waifu/releases) and open it on your phone.
 2. Allow your browser or file app to install unknown apps when Android asks. Play Protect may warn you, because the app is not from the Play Store.
-3. In the menu, open **Chat model** and download a model or choose a cloud service. For her Japanese voice, open **Voice**.
+3. Open the settings (top right), then **Chat model**, and download a model or choose a cloud service. For her Japanese voice, open **Voice**.
 
 ## Known limits of 0.1
 
@@ -75,7 +76,7 @@ Every source, version and licence is in [NOTICE.md](NOTICE.md), and in the app u
 
 ## Licence
 
-The code is [AGPL-3.0-only](LICENSE). **The art and the character texts are not:** they keep their own licences, for non-commercial use only (CC BY-NC-SA 4.0 for DeepSeek 娘 and the texts; personal, non-commercial use for the eight downloaded characters).
+The code is [AGPL-3.0-only](LICENSE). **The art and the character texts are not:** they keep their own licences, for non-commercial use only (CC BY-NC-SA 4.0 for DeepSeek 娘, the cute pictures and the texts; personal, non-commercial use for the eight downloaded characters).
 
 ## Build it yourself
 

@@ -43,6 +43,8 @@ class Prompt(val system: String, val messages: List<ChatMessage>)
 data class ChatLine(val role: Role, val text: String, val message: ChatMessage?)
 
 data class ChatState(
+    /** Whose conversation this is. The CompanionBus may already name the next character. */
+    val characterId: String = "",
     val lines: List<ChatLine> = emptyList(),
     /** False until the character's history is loaded. */
     val ready: Boolean = false,
@@ -131,7 +133,7 @@ class Conversation(
         noting?.cancel()
         characterId = id
         show(CompanionState.IDLE)
-        mutable.update { it.copy(lines = emptyList(), ready = false, voiceError = null, note = "") }
+        mutable.update { it.copy(characterId = id, lines = emptyList(), ready = false, voiceError = null, note = "") }
         loading?.cancel()
         loading = scope.launch {
             val note = history.loadNote(id)

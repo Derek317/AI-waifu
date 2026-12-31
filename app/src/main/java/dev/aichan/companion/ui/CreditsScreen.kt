@@ -50,10 +50,10 @@ fun CreditsScreen(navigate: (Screen) -> Unit) {
         }
         val all = legal ?: return@LazyColumn
         if (all.downloaded.isNotEmpty()) {
-            item { Text(stringResource(R.string.credits_downloaded), style = MaterialTheme.typography.titleLarge) }
+            item { Heading(R.string.credits_downloaded) }
             items(all.downloaded) { Text("${it.first}\n${it.second}") }
         }
-        item { Text(stringResource(R.string.credits_licences), style = MaterialTheme.typography.titleLarge) }
+        item { Heading(R.string.credits_licences) }
         items(all.licences) { TextButton(onClick = { open = it }) { Text(it.first) } }
         items(all.notice) { line ->
             val level = line.takeWhile { it == '#' }.length

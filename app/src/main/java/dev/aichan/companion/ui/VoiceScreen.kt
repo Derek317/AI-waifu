@@ -15,7 +15,6 @@ import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Button
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
@@ -41,7 +40,6 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
-import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.PasswordVisualTransformation
@@ -73,7 +71,7 @@ fun VoiceScreen(navigate: (Screen) -> Unit) {
         verticalArrangement = Arrangement.spacedBy(8.dp),
     ) {
         Heading(R.string.voice_engine)
-        Column(Modifier.selectableGroup()) {
+        Group(Modifier.selectableGroup()) {
             listOf(EngineId.CLOUD, EngineId.IRODORI, EngineId.KOKORO, EngineId.SYSTEM).forEach { option ->
                 EngineRow(option, selected = option == engine) {
                     voices.selectEngine(option)
@@ -111,23 +109,24 @@ private fun characterName(id: String) = when (id) {
 }
 
 @Composable
-private fun Heading(@StringRes text: Int) = Text(
-    stringResource(text),
-    Modifier.padding(top = 8.dp).semantics { heading() },
-    style = MaterialTheme.typography.titleMedium,
-)
-
-@Composable
 private fun ErrorText(message: String) =
     Text(message, color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodyMedium)
 
+@StringRes
+internal fun voiceEngineName(engine: EngineId) = when (engine) {
+    EngineId.CLOUD -> R.string.voice_engine_cloud
+    EngineId.IRODORI -> R.string.voice_engine_irodori
+    EngineId.KOKORO -> R.string.voice_engine_kokoro
+    EngineId.SYSTEM -> R.string.voice_engine_system
+}
+
 @Composable
 private fun EngineRow(engine: EngineId, selected: Boolean, onSelect: () -> Unit) {
-    val (name, about) = when (engine) {
-        EngineId.CLOUD -> R.string.voice_engine_cloud to R.string.voice_engine_cloud_about
-        EngineId.IRODORI -> R.string.voice_engine_irodori to R.string.voice_engine_irodori_about
-        EngineId.KOKORO -> R.string.voice_engine_kokoro to R.string.voice_engine_kokoro_about
-        EngineId.SYSTEM -> R.string.voice_engine_system to R.string.voice_engine_system_about
+    val about = when (engine) {
+        EngineId.CLOUD -> R.string.voice_engine_cloud_about
+        EngineId.IRODORI -> R.string.voice_engine_irodori_about
+        EngineId.KOKORO -> R.string.voice_engine_kokoro_about
+        EngineId.SYSTEM -> R.string.voice_engine_system_about
     }
     Row(
         Modifier.fillMaxWidth().selectable(selected, role = Role.RadioButton, onClick = onSelect).padding(vertical = 8.dp),
@@ -136,7 +135,7 @@ private fun EngineRow(engine: EngineId, selected: Boolean, onSelect: () -> Unit)
     ) {
         RadioButton(selected, onClick = null)
         Column {
-            Text(stringResource(name))
+            Text(stringResource(voiceEngineName(engine)))
             Text(stringResource(about), style = MaterialTheme.typography.bodySmall)
         }
     }
@@ -167,7 +166,7 @@ private fun DownloadedModel(voices: Voices, engine: EngineId) {
             if (now is ModelState.Failed) {
                 ErrorText(now.message)
             }
-            Button(onClick = { voices.downloadModel(engine) }) { Text(stringResource(R.string.voice_download)) }
+            BrandButton(onClick = { voices.downloadModel(engine) }) { Text(stringResource(R.string.voice_download)) }
         }
         is ModelState.Downloading -> {
             KeepScreenOn()
@@ -222,7 +221,7 @@ private fun CloudAccount(voices: Voices) {
             visualTransformation = PasswordVisualTransformation(),
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password),
         )
-        Button(enabled = typed.isNotBlank(), onClick = {
+        BrandButton(enabled = typed.isNotBlank(), onClick = {
             scope.launch {
                 error = try {
                     withContext(Dispatchers.IO) { settings.cloudKey = typed }
@@ -261,7 +260,7 @@ private fun CloudAccount(voices: Voices) {
         singleLine = true,
         keyboardOptions = KeyboardOptions(autoCorrectEnabled = false),
     )
-    Button(enabled = urlOk && (url.trim() != savedUrl || model.trim() != savedModel), onClick = {
+    BrandButton(enabled = urlOk && (url.trim() != savedUrl || model.trim() != savedModel), onClick = {
         settings.cloudBaseUrl = url
         settings.cloudModel = model
         savedUrl = settings.cloudBaseUrl
@@ -383,7 +382,7 @@ private fun Audition(voices: Voices, engine: EngineId, character: String) {
 
     FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
         Mood.entries.forEach { mood ->
-            Button(onClick = {
+            BrandButton(onClick = {
                 error = null
                 queue.stop()
                 conversation.stop() // or two voices speak at once

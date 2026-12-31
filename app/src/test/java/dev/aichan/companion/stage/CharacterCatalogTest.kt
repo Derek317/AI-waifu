@@ -60,6 +60,14 @@ class CharacterCatalogTest {
     }
 
     @Test
+    fun `the home page has the catalogue's cute picture of every character`() {
+        for (entry in catalog) {
+            val file = entry.sources.flatMap { it.files }.first { it.to == "chibi/idle.webp" }
+            assertEquals(entry.id, file.sha256, sha256(File("src/main/assets/characters/${entry.id}/chibi/idle.webp").readBytes()))
+        }
+    }
+
+    @Test
     fun `a path that leaves the folder is refused`() {
         for (path in listOf("../a", "a/../../b", "/a", "C:/a", "a\\b", "", ".", "a//b", "a/./b", "a\u0000")) {
             assertThrows(path, IOException::class.java) { PackInstaller.target(folder.root, path) }

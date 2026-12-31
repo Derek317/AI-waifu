@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="launcher_background">#356CAE</color>
+    <!-- The same as Brand in ui/Theme.kt. -->
+    <color name="brand">#5E24D4</color>
 </resources>

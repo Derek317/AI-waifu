@@ -1,7 +1,7 @@
 package dev.aichan.companion.ui
 
-import android.graphics.Bitmap
 import android.text.format.Formatter
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -14,10 +14,10 @@ import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -25,17 +25,15 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.asImageBitmap
-import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
@@ -67,10 +65,8 @@ fun CharactersScreen(navigate: (Screen) -> Unit) {
     ) {
         items(store.catalog, key = { it.id }) { entry ->
             val here = entry.id in installed
-            val avatar by produceState<Bitmap?>(null, here) { value = if (here) store.avatar(entry.id) else null }
             CharacterCard(
                 entry,
-                avatar,
                 installed = here,
                 current = entry.id == snapshot.characterId,
                 download = downloads[entry.id],
@@ -113,7 +109,6 @@ fun CharactersScreen(navigate: (Screen) -> Unit) {
 @Composable
 private fun CharacterCard(
     entry: CharacterEntry,
-    avatar: Bitmap?,
     installed: Boolean,
     current: Boolean,
     download: PackDownload?,
@@ -125,21 +120,22 @@ private fun CharacterCard(
     val words = entry.text(LocalConfiguration.current.locales[0])
     fun size(bytes: Long) = Formatter.formatShortFileSize(context, bytes)
 
-    Card(onClick = onClick) {
+    Card(
+        onClick = onClick,
+        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
+        border = if (current) BorderStroke(2.dp, MaterialTheme.colorScheme.primary) else null,
+    ) {
         Column(
             Modifier.fillMaxWidth().padding(12.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(4.dp),
         ) {
-            val picture = Modifier.size(96.dp).clip(CircleShape)
-            if (avatar != null) {
-                Image(avatar.asImageBitmap(), contentDescription = null, picture, contentScale = ContentScale.Crop)
-            } else {
-                // Her art may not be shown before it is downloaded, so this is only her colour and initial.
-                Box(picture.background(Color(entry.accent.toColorInt())), contentAlignment = Alignment.Center) {
-                    Text(words.name.take(1), color = Color.White, style = MaterialTheme.typography.headlineLarge)
-                }
-            }
+            val side = 112.dp
+            val picture = cutePicture(entry.id, with(LocalDensity.current) { side.roundToPx() })
+            Box(
+                Modifier.size(side).background(Brush.radialGradient(listOf(Color(entry.accent.toColorInt()).copy(alpha = 0.35f), Color.Transparent))),
+                contentAlignment = Alignment.Center,
+            ) { picture?.let { Image(it, contentDescription = null) } }
             Text(words.name, style = MaterialTheme.typography.titleMedium)
             Text(words.tagline, style = MaterialTheme.typography.bodySmall, textAlign = TextAlign.Center)
 
@@ -170,7 +166,7 @@ private fun CharacterCard(
 }
 
 @Composable
-private fun DownloadDialog(entry: CharacterEntry, name: String, onDismiss: () -> Unit, onDownload: () -> Unit) {
+internal fun DownloadDialog(entry: CharacterEntry, name: String, onDismiss: () -> Unit, onDownload: () -> Unit) {
     val links = LocalUriHandler.current
     val size = Formatter.formatShortFileSize(LocalContext.current, entry.sizeBytes)
     AlertDialog(
@@ -188,7 +184,7 @@ private fun DownloadDialog(entry: CharacterEntry, name: String, onDismiss: () ->
                 }
             }
         },
-        confirmButton = { TextButton(onClick = onDownload) { Text(stringResource(R.string.character_download)) } },
+        confirmButton = { BrandButton(onClick = onDownload) { Text(stringResource(R.string.character_download)) } },
         dismissButton = { TextButton(onClick = onDismiss) { Text(stringResource(R.string.character_cancel)) } },
     )
 }

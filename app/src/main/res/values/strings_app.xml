@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="chat_input">Message</string>
+    <string name="home_title">Who do you want to talk to?</string>
+    <string name="home_input">Message %1$s</string>
+    <string name="home_hint">Double-tap to call her</string>
+    <string name="home_hint_download">Double-tap to call her · %1$s download</string>
+    <string name="home_call">Call %1$s</string>
+    <string name="home_next">Next companion</string>
+    <string name="home_previous">Previous companion</string>
+
+    <string name="chat_home">Choose a companion</string>
     <string name="chat_send">Send</string>
     <string name="chat_stop">Stop</string>
     <string name="chat_mute">Turn her voice off</string>
@@ -32,6 +40,10 @@
     <string name="character_delete_title">Delete %1$s?</string>
     <string name="character_delete_text">Her pictures are removed from this phone. Your conversation with her is kept.</string>
 
+    <string name="settings_companion">Companion</string>
+    <string name="settings_memory_about">What %1$s knows about you</string>
+    <string name="settings_chat">Chat</string>
+    <string name="settings_about">About</string>
     <string name="settings_pet">Corner pet</string>
     <string name="settings_pet_about">A small version of her stays on screen while you use other apps.</string>
     <string name="settings_pet_no_permission">Android does not allow this app to display over other apps yet, so the pet cannot appear.</string>

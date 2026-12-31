@@ -16,8 +16,6 @@ import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Button
-import androidx.compose.material3.Card
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
@@ -77,17 +75,13 @@ fun ModelsScreen(navigate: (Screen) -> Unit) {
         modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        @Composable
-        fun provider(kind: ProviderKind, @StringRes title: Int, @StringRes note: Int? = null) =
-            Choice(stringResource(title), note?.let { stringResource(it) }, choice.provider == kind) {
-                store.choose(choice.copy(provider = kind))
+        Group {
+            ProviderKind.entries.filter { it != ProviderKind.FAKE || BuildConfig.DEBUG }.forEach { kind ->
+                Choice(stringResource(providerName(kind)), providerNote(kind)?.let { stringResource(it) }, choice.provider == kind) {
+                    store.choose(choice.copy(provider = kind))
+                }
             }
-
-        provider(ProviderKind.ON_DEVICE, R.string.chat_provider_on_device, R.string.chat_provider_on_device_note)
-        provider(ProviderKind.DEEPSEEK, R.string.chat_provider_deepseek, R.string.chat_provider_deepseek_note)
-        provider(ProviderKind.CHATGPT, R.string.chat_provider_chatgpt, R.string.chat_provider_chatgpt_note)
-        provider(ProviderKind.CLAUDE, R.string.chat_provider_claude, R.string.chat_provider_claude_note)
-        if (BuildConfig.DEBUG) provider(ProviderKind.FAKE, R.string.chat_provider_fake)
+        }
 
         if (choice.provider in setOf(ProviderKind.DEEPSEEK, ProviderKind.CHATGPT, ProviderKind.CLAUDE)) {
             Text(stringResource(R.string.chat_cloud_safety), style = MaterialTheme.typography.bodySmall)
@@ -97,6 +91,24 @@ fun ModelsScreen(navigate: (Screen) -> Unit) {
         if (choice.provider == ProviderKind.CLAUDE) ClaudeSettings(store, choice)
         OnDeviceModels(store, choice)
     }
+}
+
+@StringRes
+internal fun providerName(kind: ProviderKind) = when (kind) {
+    ProviderKind.ON_DEVICE -> R.string.chat_provider_on_device
+    ProviderKind.DEEPSEEK -> R.string.chat_provider_deepseek
+    ProviderKind.CHATGPT -> R.string.chat_provider_chatgpt
+    ProviderKind.CLAUDE -> R.string.chat_provider_claude
+    ProviderKind.FAKE -> R.string.chat_provider_fake
+}
+
+@StringRes
+private fun providerNote(kind: ProviderKind) = when (kind) {
+    ProviderKind.ON_DEVICE -> R.string.chat_provider_on_device_note
+    ProviderKind.DEEPSEEK -> R.string.chat_provider_deepseek_note
+    ProviderKind.CHATGPT -> R.string.chat_provider_chatgpt_note
+    ProviderKind.CLAUDE -> R.string.chat_provider_claude_note
+    ProviderKind.FAKE -> null
 }
 
 @Composable
@@ -165,8 +177,8 @@ private fun ModelCard(
     var confirmDelete by remember { mutableStateOf(false) }
     val size = ModelStore.gigabytes(model.sizeBytes)
 
-    Card(Modifier.fillMaxWidth()) {
-        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+    Group {
+        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
             Choice(
                 title = model.name,
                 note = stringResource(R.string.chat_model_details, size, model.license, model.minRamGb),
@@ -193,8 +205,8 @@ private fun ModelCard(
                 when {
                     complete -> Unit
                     download?.running == true ->
-                        Button(enabled = !deleting, onClick = { store.pause(model) }) { Text(stringResource(R.string.chat_model_pause)) }
-                    else -> Button(enabled = !deleting, onClick = { store.download(model) }) {
+                        BrandButton(enabled = !deleting, onClick = { store.pause(model) }) { Text(stringResource(R.string.chat_model_pause)) }
+                    else -> BrandButton(enabled = !deleting, onClick = { store.download(model) }) {
                         val resume = download != null && download.bytes > 0
                         Text(stringResource(if (resume) R.string.chat_model_resume else R.string.chat_model_download))
                     }
@@ -314,7 +326,7 @@ private fun KeySettings(
         modifier = Modifier.fillMaxWidth(),
     )
     others()
-    Button(
+    BrandButton(
         enabled = valid && (key.isNotBlank() || changed),
         onClick = {
             onSave()
@@ -364,7 +376,7 @@ private fun ChatGptSettings(store: ModelStore, choice: ChatChoice) {
     }
     val noBrowser = stringResource(R.string.chatgpt_no_browser)
     fun signIn(another: Boolean) = account.signIn(another) { if (!openInBrowser(context, it)) throw Explained(noBrowser) }
-    if (!usable) Button(onClick = { signIn(false) }) { Text(stringResource(R.string.chatgpt_continue)) }
+    if (!usable) BrandButton(onClick = { signIn(false) }) { Text(stringResource(R.string.chatgpt_continue)) }
     if (!state.signedIn && state.known) TextButton(onClick = { signIn(true) }) { Text(stringResource(R.string.chatgpt_another)) }
     if (state.signedIn) Row {
         if (usable) TextButton(onClick = { openInBrowser(context, ChatGptAccount.USAGE_URL) }) { Text(stringResource(R.string.chatgpt_usage)) }

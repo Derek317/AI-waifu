@@ -621,6 +621,7 @@ class ConversationTest {
         assertEquals("[happy][nod]One. [shy]Two.", talk.state.value.lines.last().message!!.text)
 
         talk.select("kimi")
+        assertEquals("kimi" to false, talk.state.value.run { characterId to ready }) // the home page's message waits for both
         assertFalse(talk.send("too early"))
         runCurrent()
         assertEquals(emptyList<String>(), lines)

@@ -6,7 +6,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
@@ -76,7 +75,7 @@ fun MemoryScreen() {
         } else {
             Text(stringResource(R.string.memory_drops), style = MaterialTheme.typography.bodySmall)
         }
-        Button(enabled = chat.ready && typed.isNotEmpty() && forbidden.isEmpty() && fullness <= 1, onClick = {
+        BrandButton(enabled = chat.ready && typed.isNotEmpty() && forbidden.isEmpty() && fullness <= 1, onClick = {
             conversation.editNote(note)
             typed = emptyMap()
             saved = true

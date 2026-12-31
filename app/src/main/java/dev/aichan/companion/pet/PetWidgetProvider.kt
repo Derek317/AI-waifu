@@ -7,6 +7,7 @@ import android.content.ComponentName
 import android.content.Context
 import android.os.Bundle
 import android.widget.RemoteViews
+import androidx.annotation.StringRes
 import dev.aichan.companion.MainActivity
 import dev.aichan.companion.R
 import dev.aichan.companion.core.state.CompanionBus
@@ -62,7 +63,7 @@ class PetWidgetProvider : AppWidgetProvider() {
             PoseStore.load(context, snapshot.characterId, pose, width, height)
                 ?.let { views.setImageViewBitmap(R.id.pet_widget_image, it) }
             views.setTextViewText(R.id.pet_widget_name, PoseStore.name(context, snapshot.characterId))
-            views.setTextViewText(R.id.pet_widget_status, context.getString(status(snapshot.state)))
+            views.setTextViewText(R.id.pet_widget_status, context.getString(snapshot.state.label))
             views.setTextViewText(R.id.pet_widget_line, snapshot.lastLine.take(200))
             views.setOnClickPendingIntent(
                 android.R.id.background,
@@ -73,15 +74,18 @@ class PetWidgetProvider : AppWidgetProvider() {
             )
             manager.updateAppWidget(id, views)
         }
-
-        private fun status(state: CompanionState) = when (state) {
-            CompanionState.IDLE -> R.string.pet_status_idle
-            CompanionState.LISTENING -> R.string.pet_status_listening
-            CompanionState.THINKING -> R.string.pet_status_thinking
-            CompanionState.SPEAKING -> R.string.pet_status_speaking
-            CompanionState.HAPPY -> R.string.pet_status_happy
-            CompanionState.OOPS -> R.string.pet_status_oops
-            CompanionState.SLEEPING -> R.string.pet_status_sleeping
-        }
     }
 }
+
+/** What she is doing, in words. */
+@get:StringRes
+internal val CompanionState.label
+    get() = when (this) {
+        CompanionState.IDLE -> R.string.pet_status_idle
+        CompanionState.LISTENING -> R.string.pet_status_listening
+        CompanionState.THINKING -> R.string.pet_status_thinking
+        CompanionState.SPEAKING -> R.string.pet_status_speaking
+        CompanionState.HAPPY -> R.string.pet_status_happy
+        CompanionState.OOPS -> R.string.pet_status_oops
+        CompanionState.SLEEPING -> R.string.pet_status_sleeping
+    }
