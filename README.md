@@ -53,7 +53,7 @@ The eight downloads come straight from the artists' own repositories, after you 
 ## Known limits of 0.1
 
 - A spoken reply starts about 5 to 7 seconds after you send a message (Galaxy S26, Gemma E4B, warm phone).
-- Tested on one phone only, a Galaxy S26. Chat through ChatGPT, DeepSeek and Claude has not been tested with a real account. The widget and the cloud voice have not been tested on a phone.
+- Tested on one phone only, a Galaxy S26. Cloud chat has been tried only with a real Claude API key. Chat through ChatGPT and DeepSeek has not been tested with a real account. The widget and the cloud voice have not been tested on a phone.
 - The Japanese is made by the chat model and has small mistakes, most often in how your name is said.
 - She is a fictional character run by an AI and can be wrong. Do not use her for medical, legal or other serious advice.
 - Messages about self-harm get a fixed, caring answer instead of one from the model. The app misses many indirect hints, and no professional has reviewed these lines. **If you are in danger, call your local emergency number or someone you trust.**
